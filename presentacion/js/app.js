@@ -506,6 +506,20 @@
   $$('.cv-frost').forEach(function (f) { particles(f, 34); });
   $$('.rc-dust').forEach(function (d) { particles(d, 30, true); });
 
+  /* ---------- Final: galería infinita ----------
+     Cada fila se duplica una vez: la pista avanza exactamente la mitad de su
+     ancho y vuelve a empezar sin salto visible. La secuencia (fotos → velo →
+     mensaje) se reinicia en cada ingreso al slide. */
+  $$('.finale').forEach(function (fin) {
+    $$('.fx-track', fin).forEach(function (tr, r) {
+      var tiles = $$('.fx-t', tr);
+      tiles.forEach(function (t, i) { t.style.setProperty('--d', (((i * 7 + r * 4) % 11) * 0.15).toFixed(2) + 's'); });
+      tiles.forEach(function (t) { var c = t.cloneNode(true); c.setAttribute('aria-hidden', 'true'); tr.appendChild(c); });
+    });
+    fin.addEventListener('enter', function () { fin.classList.remove('play'); void fin.offsetWidth; fin.classList.add('play'); });
+    fin.addEventListener('leave', function () { fin.classList.remove('play'); });
+  });
+
   /* ---------- Inicio ---------- */
   if (/[?&]all\b/.test(location.search)) document.documentElement.classList.add('show-all');
   var start = slides.findIndex(function (s) { return '#' + s.id === location.hash; });
