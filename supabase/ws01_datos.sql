@@ -27,6 +27,7 @@ create trigger ws01_touch before insert or update on public.ws01_datos
 
 -- Acceso con la clave pública (anon): leer, crear y modificar. No se permite borrar filas.
 alter table public.ws01_datos enable row level security;
+grant select, insert, update on public.ws01_datos to anon, authenticated;
 
 drop policy if exists ws01_leer on public.ws01_datos;
 drop policy if exists ws01_crear on public.ws01_datos;

@@ -9,8 +9,8 @@
    Sesión: ?sesion=nombre en la URL (por defecto CONFIG_NUBE.SESION).
    ========================================================================= */
 var CONFIG_NUBE = {
-  SUPABASE_URL: '',        // https://xxxx.supabase.co  (Project Settings → API)
-  SUPABASE_ANON_KEY: '',   // clave pública «anon» (nunca la service_role)
+  SUPABASE_URL: 'https://iqbiwuzzrbwjrqzavwkk.supabase.co',      // https://xxxx.supabase.co  (Project Settings → API)
+  SUPABASE_ANON_KEY: 'sb_publishable_9fM4mO0vtoRiHzdGtEswbQ_WqrjBwFe',   // clave pública «anon» (nunca la service_role)
   SESION: 'ws01',          // sesión por defecto
   TABLA: 'ws01_datos',
   LIB: 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js'
