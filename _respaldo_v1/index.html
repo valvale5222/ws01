@@ -1,0 +1,2035 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alineamiento y Gestión Comercial 2027 · Friopacking</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/bloques.css">
+<link rel="stylesheet" href="css/identidad.css">
+</head>
+<body>
+
+<!-- ===================== SPRITE DE ICONOS Y DEFINICIONES ===================== -->
+<svg class="sprite" width="0" height="0" aria-hidden="true">
+  <defs>
+    <marker id="fl-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B4C7E"/></marker>
+    <marker id="fl-arrow-loop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#E8603C"/></marker>
+    <marker id="mk-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#12B3AE"/></marker>
+    <marker id="mk-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0E4DA4"/></marker>
+    <linearGradient id="g-bt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12B3AE"/><stop offset="1" stop-color="#0E4DA4"/></linearGradient>
+    <linearGradient id="g-tb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E4DA4"/><stop offset="1" stop-color="#12B3AE"/></linearGradient>
+    <radialGradient id="g-glow"><stop offset="0" stop-color="#35D6CC" stop-opacity=".45"/><stop offset="1" stop-color="#35D6CC" stop-opacity="0"/></radialGradient>
+  </defs>
+  <symbol id="i-snow" viewBox="0 0 600 630"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M330 8 L270 8 L245 95 L200 115 L125 75 L68 130 L105 210 L85 250 L8 280 L8 355 L85 385 L105 430 L68 505 L125 560 L200 520 L245 540 L270 628 L330 628 L330 436 A126 126 0 0 0 330 200 Z M382 318 A72 72 0 1 0 238 318 A72 72 0 1 0 382 318 Z"/><path fill="none" stroke="currentColor" stroke-width="40" stroke-linecap="butt" d="M330 96 L412 50 M330 540 L412 586 M372 280 L483 215 L590 152 M483 215 L483 108 M483 215 L590 275 M372 356 L483 421 L590 484 M483 421 L483 528 M483 421 L590 361"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.6 7.6"/><circle cx="11" cy="11" r="2"/></symbol>
+  <symbol id="i-cog" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></symbol>
+  <symbol id="i-hardhat" viewBox="0 0 24 24"><path d="M2 18h20v3H2z"/><path d="M4 18v-2a8 8 0 0 1 16 0v2"/><path d="M10 8V5h4v3"/><path d="M9 8.6V13M15 8.6V13"/></symbol>
+  <symbol id="i-truss" viewBox="0 0 24 24"><path d="M2 20h20M4 20V9M20 20V9M2 9h20M4 9l4 11 4-11 4 11 4-11"/><path d="M6 9l6-6 6 6"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 21h10"/><path d="M12 21v-9"/><path d="M12 12c0-4.4 3-7.5 8-7.5 0 5-3 7.5-8 7.5z"/><path d="M12 14.5c0-3-2.2-5.5-6.5-5.5 0 3.2 2.2 5.5 6.5 5.5z"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M2 21h20"/><path d="M3 21V11l6 4v-4l6 4V4h5v17"/><path d="M7 18h2M12 18h2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a7 7 0 0 1 14 0v1"/><path d="M16 3.1a4 4 0 0 1 0 7.8M22 21v-1a7 7 0 0 0-4-6.3"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></symbol>
+  <symbol id="i-hash" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16M10 3L8 21M16 3l-2 18"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><path d="M21.4 11.1l-9.2 9.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V3M4 4h13l-2.5 4.5L17 13H4"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.4A8.5 8.5 0 1 1 21 11.5z"/></symbol>
+  <symbol id="i-ear" viewBox="0 0 24 24"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 0 1-6.5 1.5"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 0 1 0 4"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M17 3a2.8 2.8 0 0 1 4 4L7.5 20.5 2 22l1.5-5.5z"/><path d="M15 5l4 4"/></symbol>
+  <symbol id="i-checkc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5M3 21v-5h5"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 4h14v12H1zM15 9h4l3 3v4h-7"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.7l5.7 5.6a8 8 0 1 1-11.4 0z"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M17.7 7.7A2.5 2.5 0 1 1 19.5 12H2M9.6 4.6A2 2 0 1 1 11 8H2M12.6 19.4A2 2 0 1 0 14 16H2"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4 19a2 2 0 0 0 1.7 3h12.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></symbol>
+  <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13L17 22l-5-3-5 3 1.5-9"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></symbol>
+  <symbol id="i-fs" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="i-chevl" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-chevr" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M16 8l-2 6-6 2 2-6z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.6z"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-plussq" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/><path d="M9 12h6M12 9v6"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16v5M16.5 18.5h5"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M6 13l3-3 3 2 5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.2-6.1"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M10 8l6 4-6 4z"/></symbol>
+  <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5L6.5 17M12 11.5l5.5 5.5"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+</svg>
+
+<!-- ============================== PRESENTACIÓN ============================== -->
+<div id="deck">
+  <!-- Logo corporativo: reemplazar el <span> por <img src="img/logo.svg" alt="Friopacking"> -->
+  <div id="brand" class="slot-logo" data-slot="logo"><img src="img/logos/comercial.png" alt="Comercial · Friopacking"></div>
+
+  <main id="slides">
+
+  <!-- =========================== PORTADA =========================== -->
+  <section class="slide dark cover" id="portada" data-block="0" data-title="Portada">
+    <!-- Foto de portada: insertar <img src="img/portada.jpg" alt=""> dentro del slot -->
+    <div class="cv-photo slot-photo" data-slot="foto-portada"><img src="img/fotos/equipo.jpg" alt=""></div>
+    <div class="cv-veil"></div>
+    <svg class="cv-rings" viewBox="0 0 900 900" aria-hidden="true">
+      <circle cx="450" cy="450" r="430" class="r1"/>
+      <circle cx="450" cy="450" r="350" class="r2"/>
+      <circle cx="450" cy="450" r="270" class="r3"/>
+      <circle cx="450" cy="450" r="190" class="r4"/>
+      <g class="cv-flake" transform="translate(450 450)"><image class="cv-iso" href="img/logos/isotipo.png" x="-150" y="-158" width="300" height="315"/></g>
+    </svg>
+    <div class="cv-frost" aria-hidden="true"></div>
+    <div class="cv-body">
+      <div class="slot-logo light rv" data-slot="logo-portada"><img src="img/logos/comercial.png" alt="Comercial · Friopacking"></div>
+      <p class="cv-eyebrow rv">Workshop Comercial · WS01</p>
+      <h1 class="cv-title rv">Alineamiento<br>y Gestión <span>Comercial</span></h1>
+      <div class="cv-year rv">2027</div>
+      <div class="cv-meta rv">
+        <div><small>Fecha</small><strong>10 de diciembre de 2026</strong></div>
+        <div><small>Expositor</small><strong>Misael Estrada</strong></div>
+        <div><small>Moderadora</small><strong>Valeria Rodríguez</strong></div>
+      </div>
+    </div>
+    <div class="cv-hint rv"><kbd>→</kbd> avanzar &nbsp;·&nbsp; <kbd>F</kbd> pantalla completa &nbsp;·&nbsp; <kbd>M</kbd> índice</div>
+  </section>
+
+  <!-- =========================== AGENDA =========================== -->
+  <section class="slide" id="agenda" data-block="0" data-title="Agenda temática">
+    <div class="hd">
+      <span class="kicker rv">Agenda temática</span>
+      <h2 class="h2 rv">Seis bloques, <em>un mismo propósito</em></h2>
+      <p class="sub rv">Alinear criterios, procesos y compromisos para gestionar juntos el 2027.</p>
+    </div>
+    <div class="bx ag">
+      <div class="ag-line rv"></div>
+      <button class="ag-item rv" data-goto="b1"><span class="ag-num">01</span><span class="ag-dot"><svg class="i"><use href="#i-snow"/></svg></span><strong>Universidad del Frío</strong><small>Lo que sabemos y cómo lo aplicamos frente al cliente.</small></button>
+      <button class="ag-item rv" data-goto="b2"><span class="ag-num">02</span><span class="ag-dot"><svg class="i"><use href="#i-route"/></svg></span><strong>Flujo comercial</strong><small>Cómo trabajamos juntos, de principio a fin.</small></button>
+      <button class="ag-item rv" data-goto="b3"><span class="ag-num">03</span><span class="ag-dot"><svg class="i"><use href="#i-chat"/></svg></span><strong>Conversación estratégica de ventas</strong><small>Cómo conversamos para generar valor.</small></button>
+      <button class="ag-item rv" data-goto="b4"><span class="ag-num">04</span><span class="ag-dot"><svg class="i"><use href="#i-monitor"/></svg></span><strong>Plataforma comercial</strong><small>Cómo registramos y gestionamos.</small></button>
+      <button class="ag-item rv" data-goto="b5"><span class="ag-num">05</span><span class="ag-dot"><svg class="i"><use href="#i-msg"/></svg></span><strong>Feedback</strong><small>Lo que escuchamos para mejorar.</small></button>
+      <button class="ag-item rv" data-goto="b6"><span class="ag-num">06</span><span class="ag-dot"><svg class="i"><use href="#i-award"/></svg></span><strong>Reconocimientos y cierre</strong><small>Lo que celebramos y acordamos.</small></button>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       BLOQUE 01 — UNIVERSIDAD DEL FRÍO
+       ====================================================================== -->
+  <section class="slide dark divider" id="b1" data-block="1" data-code="Bloque 01" data-title="Universidad del Frío">
+    <div class="dv-photo slot-photo" data-slot="foto-bloque-01"><img src="img/fotos/sala-maquinas.jpg" alt=""></div>
+    <div class="dv-num" aria-hidden="true">01</div>
+    <div class="dv-body">
+      <p class="dv-eyebrow rv">Bloque 01</p>
+      <h2 class="dv-title rv">Universidad<br>del <span>Frío</span></h2>
+      <p class="dv-text rv">Lo que conocemos del negocio, cómo gestionamos nuestras oportunidades y cómo lo aplicamos frente al cliente.</p>
+      <ol class="dv-list">
+        <li class="rv" data-goto="m1"><b>M1</b>Conociendo Friopacking y el negocio</li>
+        <li class="rv" data-goto="m2"><b>M2</b>Proceso comercial y gestión de oportunidades</li>
+        <li class="rv" data-goto="m3"><b>M3</b>Fundamentos técnico-comerciales</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ---------------- MÓDULO 1 ---------------- -->
+  <section class="slide mod" id="m1" data-block="1" data-code="Módulo 1" data-title="Conociendo Friopacking y el negocio">
+    <div class="md-big" aria-hidden="true">1</div>
+    <div class="md-left">
+      <span class="kicker rv">Universidad del Frío · Módulo 1</span>
+      <h2 class="md-title rv">Conociendo Friopacking <em>y el negocio</em></h2>
+      <p class="sub rv">Qué vendemos, a quién, cómo generamos valor y cuál es nuestro rol dentro de la empresa.</p>
+    </div>
+    <ol class="md-index">
+      <li class="rv" data-goto="m1-01"><span>01</span>¿Qué vendemos realmente?</li>
+      <li class="rv" data-goto="m1-02"><span>02</span>¿A quién le vendemos?</li>
+      <li class="rv" data-goto="m1-03"><span>03</span>Conocer al cliente es conocer su proceso</li>
+      <li class="rv" data-goto="m1-04"><span>04</span>Una cuenta, múltiples oportunidades</li>
+      <li class="rv" data-goto="m1-05"><span>05</span>Nuestra propuesta de valor</li>
+      <li class="rv" data-goto="m1-06"><span>06</span>Comercial es la bisagra</li>
+      <li class="rv" data-goto="m1-07"><span>07</span>Conceptos clave y canales de apoyo</li>
+    </ol>
+  </section>
+
+  <!-- M1.01 -->
+  <section class="slide" id="m1-01" data-block="1" data-code="M1.01" data-title="¿Qué vendemos realmente?">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M1.01</span>Conociendo Friopacking y el negocio</span>
+      <h2 class="h2 rv">¿Qué <em>vendemos</em> realmente?</h2>
+    </div>
+    <div class="bx m101">
+      <div class="m101-l">
+        <p class="statement rv">No vendemos equipos.<br>Vendemos <strong>soluciones que hacen posible la operación con frío</strong> de nuestros clientes.</p>
+        <div class="mode rv" data-mode="#orbit1">
+          <button class="on" data-m="int"><span class="mode-k">A</span><b>Solución integral EPC</b><small>Ingeniería, procura y construcción bajo una sola responsabilidad.</small></button>
+          <button data-m="ind"><span class="mode-k">B</span><b>Especialidades independientes</b><small>Cada especialidad también se ofrece por separado, según la necesidad.</small></button>
+        </div>
+      </div>
+      <div class="orbit rv s" id="orbit1">
+        <svg class="orbit-svg"></svg>
+        <div class="orbit-core"><small>Solución integral</small><strong>EPC</strong><span>Engineering · Procurement · Construction</span></div>
+        <div class="orbit-node"><i><svg class="i"><use href="#i-snow"/></svg></i>Refrigeración</div>
+        <div class="orbit-node"><i><svg class="i"><use href="#i-pen"/></svg></i>Arquitectura</div>
+        <div class="orbit-node"><i><svg class="i"><use href="#i-cog"/></svg></i>Ingeniería</div>
+        <div class="orbit-node"><i><svg class="i"><use href="#i-layers"/></svg></i>Panelería</div>
+        <div class="orbit-node"><i><svg class="i"><use href="#i-hardhat"/></svg></i>Obras civiles</div>
+        <div class="orbit-node"><i><svg class="i"><use href="#i-truss"/></svg></i>Estructuras</div>
+        <div class="orbit-node"><i><svg class="i"><use href="#i-bolt"/></svg></i>Electricidad</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M1.02 -->
+  <section class="slide" id="m1-02" data-block="1" data-code="M1.02" data-title="¿A quién le vendemos?">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M1.02</span>Conociendo Friopacking y el negocio</span>
+      <h2 class="h2 rv">¿A quién le <em>vendemos</em>?</h2>
+    </div>
+    <div class="bx m102">
+      <div class="mk-wrap">
+        <div class="mk agro rv l">
+          <span class="mk-ic"><svg class="i"><use href="#i-sprout"/></svg></span>
+          <h3>Agro</h3>
+          <p>Empresas de producción, procesamiento y agroexportación de alimentos. Un segmento donde concentramos amplia experiencia.</p>
+          <div class="tags"><span>Frutas</span><span>Packing</span><span>Procesamiento</span><span>Agroexportación</span></div>
+        </div>
+        <div class="mk-mid rv s"><span>Refrigeración<br>industrial</span></div>
+        <div class="mk noagro rv r">
+          <span class="mk-ic"><svg class="i"><use href="#i-factory"/></svg></span>
+          <h3>No Agro</h3>
+          <p>Industrias cuyos procesos también requieren refrigeración industrial para conservar productos y alimentos.</p>
+          <div class="tags"><span>Alimentos</span><span>Bebidas</span><span>Lácteos</span><span>Avícola</span><span>Cárnicos</span><span>Logística</span></div>
+        </div>
+      </div>
+      <div class="b2b rv">
+        <div class="b2b-tag"><small>Nuestra venta</small><strong>B2B</strong></div>
+        <div class="b2b-f"><svg class="i"><use href="#i-factory"/></svg><span>Organizaciones<br><b>medianas y grandes</b></span></div>
+        <div class="b2b-f"><svg class="i"><use href="#i-trend"/></svg><span>Proyectos de<br><b>alta inversión</b></span></div>
+        <div class="b2b-f"><svg class="i"><use href="#i-users"/></svg><span>Múltiples<br><b>decisores</b></span></div>
+        <div class="b2b-f"><svg class="i"><use href="#i-link"/></svg><span>Relaciones de<br><b>largo plazo</b></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M1.03 · PROTAGONISTA -->
+  <section class="slide hero" id="m1-03" data-block="1" data-code="M1.03" data-title="Conocer al cliente es conocer su proceso">
+    <svg class="hero-flake" viewBox="-160 -160 320 320" aria-hidden="true"><use href="#i-snow" x="-150" y="-150" width="300" height="300"/></svg>
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M1.03</span>Conociendo Friopacking y el negocio</span>
+      <h2 class="h2 rv">Conocer al cliente es <em>conocer su proceso</em></h2>
+    </div>
+    <div class="bx q5">
+      <svg class="q5-path" viewBox="0 0 1680 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M48,60 H1660"/>
+      </svg>
+      <div class="q5-i step"><span class="q5-n">1</span><h3>¿Qué produce?</h3><p>Producto, variedades y presentaciones.</p></div>
+      <div class="q5-i dn step"><span class="q5-n">2</span><h3>¿Cómo es su proceso?</h3><p>Etapas, flujo y forma de operar.</p></div>
+      <div class="q5-i step"><span class="q5-n">3</span><h3>¿Dónde necesita frío?</h3><p>Los puntos que requieren temperatura controlada.</p></div>
+      <div class="q5-i dn step"><span class="q5-n">4</span><h3>¿Qué capacidad requiere?</h3><p>Volúmenes, picos y crecimiento.</p></div>
+      <div class="q5-i step"><span class="q5-n">5</span><h3>¿Qué necesidad busca resolver?</h3><p>El problema real detrás del pedido.</p></div>
+      <div class="q5-msg step">
+        <span class="q5-msg-ic"><svg class="i"><use href="#i-snow"/></svg></span>
+        <p>No basta con saber que el cliente necesita frío. <strong>Mientras mejor entendamos su operación, mejor podremos identificar el alcance de la solución.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M1.04 -->
+  <section class="slide" id="m1-04" data-block="1" data-code="M1.04" data-title="Una cuenta, múltiples oportunidades">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M1.04</span>Conociendo Friopacking y el negocio</span>
+      <h2 class="h2 rv">Una cuenta, <em>múltiples oportunidades</em></h2>
+    </div>
+    <div class="bx m104" data-fan>
+      <div class="acc rv s">
+        <div class="acc-core" data-fan-from>
+          <svg class="i"><use href="#i-briefcase"/></svg>
+          <strong>Una cuenta</strong>
+          <span>Una relación que se construye proyecto a proyecto</span>
+        </div>
+        <div class="acc-stat"><b>≈97%</b><span>de nuestra facturación proviene de proyectos: el principal motor del negocio.</span></div>
+      </div>
+      <svg class="fan-svg" aria-hidden="true"></svg>
+      <ul class="fan">
+        <li class="rv r" data-fan-to><span class="fi"><svg class="i"><use href="#i-sparkles"/></svg></span><b>Proyectos nuevos</b><em>Nueva infraestructura de frío para la operación.</em></li>
+        <li class="rv r" data-fan-to><span class="fi"><svg class="i"><use href="#i-maximize"/></svg></span><b>Ampliaciones</b><em>Más capacidad sobre una operación existente.</em></li>
+        <li class="rv r" data-fan-to><span class="fi"><svg class="i"><use href="#i-plussq"/></svg></span><b>Adicionales</b><em>Alcances que se suman a un proyecto en curso.</em></li>
+        <li class="rv r" data-fan-to><span class="fi"><svg class="i"><use href="#i-wrench"/></svg></span><b>Servicios</b><em>Continuidad y soporte después de la venta.</em></li>
+        <li class="rv r" data-fan-to><span class="fi"><svg class="i"><use href="#i-trend"/></svg></span><b>Upselling</b><em>Mayor alcance o valor dentro de la misma solución.</em></li>
+        <li class="rv r" data-fan-to><span class="fi"><svg class="i"><use href="#i-shuffle"/></svg></span><b>Cross-selling</b><em>Otras especialidades para el mismo cliente.</em></li>
+        <li class="rv r" data-fan-to><span class="fi"><svg class="i"><use href="#i-network"/></svg></span><b>Sinergias con el Grupo</b><em>Capacidades del Grupo al servicio de la cuenta.</em></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- M1.05 -->
+  <section class="slide" id="m1-05" data-block="1" data-code="M1.05" data-title="Nuestra propuesta de valor">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M1.05</span>Conociendo Friopacking y el negocio</span>
+      <h2 class="h2 rv">Nuestra <em>propuesta de valor</em></h2>
+    </div>
+    <div class="bx temple">
+      <div class="tp-roof rv">Soluciones que podemos cumplir y ejecutar</div>
+      <div class="tp-cols">
+        <div class="tp-col"><div class="tp-shaft"><i><svg class="i"><use href="#i-heart"/></svg></i><b>Honestidad</b><small>Decimos lo que podemos cumplir.</small></div></div>
+        <div class="tp-col"><div class="tp-shaft"><i><svg class="i"><use href="#i-eye"/></svg></i><b>Transparencia</b><small>Información clara en cada etapa.</small></div></div>
+        <div class="tp-col"><div class="tp-shaft"><i><svg class="i"><use href="#i-link"/></svg></i><b>Confianza</b><small>Relaciones que trascienden el proyecto.</small></div></div>
+        <div class="tp-col"><div class="tp-shaft"><i><svg class="i"><use href="#i-cog"/></svg></i><b>Especialización en ingeniería</b><small>Criterio técnico detrás de cada propuesta.</small></div></div>
+        <div class="tp-col"><div class="tp-shaft"><i><svg class="i"><use href="#i-route"/></svg></i><b>Conocimiento del proceso</b><small>Entendemos cómo opera el cliente.</small></div></div>
+        <div class="tp-col"><div class="tp-shaft"><i><svg class="i"><use href="#i-leaf"/></svg></i><b>Sostenibilidad</b><small>Eficiencia y refrigerantes naturales.</small></div></div>
+      </div>
+      <div class="tp-base rv"><span>Venta consultiva B2B</span><i></i><span>Comienza entendiendo al cliente y termina en una solución que podamos cumplir</span></div>
+    </div>
+  </section>
+
+  <!-- M1.06 · PROTAGONISTA -->
+  <section class="slide hero" id="m1-06" data-block="1" data-code="M1.06" data-title="Comercial es la bisagra">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M1.06</span>Conociendo Friopacking y el negocio</span>
+      <h2 class="h2 rv">Comercial es <em>la bisagra</em></h2>
+    </div>
+    <div class="bx m106">
+      <svg class="hub rv s" viewBox="0 0 1040 680" aria-label="Comercial articula entre el cliente y las áreas">
+        <!-- conexiones -->
+        <g class="hub-lines">
+          <path class="hl main" d="M206,340 H372"/>
+          <path class="hl" d="M668,340 C750,340 760,96 846,96"/>
+          <path class="hl" d="M668,340 C750,340 760,218 846,218"/>
+          <path class="hl" d="M668,340 H846"/>
+          <path class="hl" d="M668,340 C750,340 760,462 846,462"/>
+          <path class="hl" d="M668,340 C750,340 760,584 846,584"/>
+          <path class="hl dash" d="M520,92 V186"/>
+          <path class="hl dash" d="M520,494 V588"/>
+        </g>
+        <circle cx="520" cy="340" r="215" fill="url(#g-glow)"/>
+        <circle class="hub-pulse" cx="520" cy="340" r="150"/>
+        <circle class="hub-pulse d2" cx="520" cy="340" r="150"/>
+        <!-- cliente -->
+        <g class="hub-cli">
+          <circle cx="118" cy="340" r="88"/>
+          <use href="#i-users" x="94" y="282" width="48" height="48" class="hub-ic"/>
+          <text x="118" y="368" text-anchor="middle">Cliente</text>
+        </g>
+        <!-- comercial -->
+        <g class="hub-core">
+          <circle cx="520" cy="340" r="150"/>
+          <text x="520" y="334" text-anchor="middle" class="t1">Comercial</text>
+          <text x="520" y="372" text-anchor="middle" class="t2">lidera y articula</text>
+        </g>
+        <!-- acompañamiento -->
+        <g class="hub-sup"><rect x="410" y="30" width="220" height="62" rx="31"/><use href="#i-calendar" x="432" y="46" width="30" height="30" class="hub-ic2"/><text x="474" y="70">Planner</text></g>
+        <g class="hub-sup"><rect x="410" y="588" width="220" height="62" rx="31"/><use href="#i-shield" x="432" y="604" width="30" height="30" class="hub-ic2"/><text x="474" y="628">Gerencia</text></g>
+        <text x="540" y="146" class="hub-note">acompañamiento</text>
+        <text x="540" y="548" class="hub-note">acompañamiento</text>
+        <!-- áreas -->
+        <g class="hub-area"><rect x="846" y="66" width="190" height="60" rx="14"/><use href="#i-pen" x="862" y="81" width="30" height="30" class="hub-ic3"/><text x="902" y="104">Arquitectura</text></g>
+        <g class="hub-area"><rect x="846" y="188" width="190" height="60" rx="14"/><use href="#i-calc" x="862" y="203" width="30" height="30" class="hub-ic3"/><text x="902" y="226">Presupuestos</text></g>
+        <g class="hub-area"><rect x="846" y="310" width="190" height="60" rx="14"/><use href="#i-cog" x="862" y="325" width="30" height="30" class="hub-ic3"/><text x="902" y="348">Ingeniería</text></g>
+        <g class="hub-area"><rect x="846" y="432" width="190" height="60" rx="14"/><use href="#i-hardhat" x="862" y="447" width="30" height="30" class="hub-ic3"/><text x="902" y="470">Operaciones</text></g>
+        <g class="hub-area"><rect x="846" y="554" width="190" height="60" rx="14"/><use href="#i-grid" x="862" y="569" width="30" height="30" class="hub-ic3"/><text x="902" y="583" class="sm">Otras</text><text x="902" y="603" class="sm">especialidades</text></g>
+      </svg>
+      <div class="m106-r">
+        <p class="m106-lead rv">No somos intermediarios que trasladan información. <strong>Lideramos la oportunidad.</strong></p>
+        <ul class="verbs">
+          <li class="rv"><span>01</span>Liderar la oportunidad</li>
+          <li class="rv"><span>02</span>Gestionar los equipos</li>
+          <li class="rv"><span>03</span>Conocer sus entregables</li>
+          <li class="rv"><span>04</span>Coordinar fechas</li>
+          <li class="rv"><span>05</span>Validar compromisos</li>
+        </ul>
+        <div class="vs rv">
+          <div class="vs-no"><svg class="i"><use href="#i-x"/></svg><s>Mensajero</s></div>
+          <svg class="i vs-arr"><use href="#i-arrow"/></svg>
+          <div class="vs-yes"><svg class="i"><use href="#i-check"/></svg>Articulador</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M1.07 -->
+  <section class="slide" id="m1-07" data-block="1" data-code="M1.07" data-title="Conceptos clave y canales de apoyo">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M1.07</span>Conociendo Friopacking y el negocio</span>
+      <h2 class="h2 rv">Conceptos clave y <em>canales de apoyo</em></h2>
+    </div>
+    <div class="bx m107">
+      <div class="gl" data-picker data-default="lead">
+        <p class="col-t rv">Nuestro vocabulario común <small>· selecciona un concepto</small></p>
+        <div class="gl-chips rv">
+          <button data-pk="lead" data-k="lead">Lead</button>
+          <button data-pk="opo" data-k="opo">Oportunidad</button>
+          <button data-pk="pipe" data-k="pipe">Pipeline</button>
+          <button data-pk="fore" data-k="fore">Forecast</button>
+          <button data-pk="prob" data-k="prob">Probabilidad</button>
+          <button data-pk="fecha" data-k="fecha">Fecha de cierre</button>
+          <button data-pk="dur" data-k="dur">Duración</button>
+          <button data-pk="est" data-k="est">Estados comerciales</button>
+        </div>
+        <div class="gl-panel rv">
+          <div class="gl-def" data-k="lead"><b>Lead</b><p>Contacto o empresa identificada como potencial cliente porque existe una necesidad o un potencial por explorar.</p></div>
+          <div class="gl-def" data-k="opo"><b>Oportunidad</b><p>Necesidad comercial que puede trabajarse y requiere seguimiento. Todo parte de entender la necesidad del cliente.</p></div>
+          <div class="gl-def" data-k="pipe"><b>Pipeline</b><p>Conjunto de leads y oportunidades en gestión del área comercial, sin importar su tamaño, zona o ejecutivo responsable.</p></div>
+          <div class="gl-def" data-k="fore"><b>Forecast</b><p>Proyección de las oportunidades que esperamos cerrar en un periodo. Solo es confiable si los datos que la alimentan lo son.</p></div>
+          <div class="gl-def" data-k="prob"><b>Probabilidad</b><p>Expresa qué tan avanzada y sustentada está una oportunidad. Se basa en información real, no en percepciones.</p></div>
+          <div class="gl-def" data-k="fecha"><b>Fecha de cierre</b><p>Mes probable en que el cliente tomará su decisión. Se actualiza cuando la realidad del proyecto cambia.</p></div>
+          <div class="gl-def" data-k="dur"><b>Duración</b><p>Tiempo estimado del proyecto, desde su desarrollo hasta su ejecución.</p></div>
+          <div class="gl-def" data-k="est"><b>Estados comerciales</b><p>Reflejan lo que realmente ocurre con la oportunidad.</p><div class="chips-st"><span>En negociación</span><span class="g">Ganada</span><span class="r">Perdida</span><span class="n">Cancelada</span><span class="a">Postergada</span></div></div>
+        </div>
+      </div>
+      <div class="sup">
+        <p class="col-t rv">¿A quién acudimos?</p>
+        <div class="sup-row rv"><span class="sup-q"><svg class="i"><use href="#i-briefcase"/></svg>Duda comercial</span><i></i><span class="sup-a">Equipo y jefatura comercial</span></div>
+        <div class="sup-row rv"><span class="sup-q"><svg class="i"><use href="#i-cog"/></svg>Duda técnica</span><i></i><span class="sup-a">Áreas especialistas<small>Arquitectura · Ingeniería · Presupuestos</small></span></div>
+        <div class="sup-row rv"><span class="sup-q"><svg class="i"><use href="#i-route"/></svg>Duda de proceso</span><i></i><span class="sup-a">Planner<small>Responsable del seguimiento del proceso</small></span></div>
+        <div class="sup-row rv"><span class="sup-q"><svg class="i"><use href="#i-shield"/></svg>Validación o decisión</span><i></i><span class="sup-a">Gerencia</span></div>
+        <p class="sup-msg rv">Ante una duda, no improvisamos: <strong>preguntamos a tiempo.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- MÓDULO 2 ---------------- -->
+  <section class="slide mod" id="m2" data-block="1" data-code="Módulo 2" data-title="Proceso comercial y gestión de oportunidades">
+    <div class="md-big" aria-hidden="true">2</div>
+    <div class="md-left">
+      <span class="kicker rv">Universidad del Frío · Módulo 2</span>
+      <h2 class="md-title rv">Proceso comercial y <em>gestión de oportunidades</em></h2>
+      <p class="sub rv">Criterio para calificar, registrar, priorizar y dar seguimiento a lo que gestionamos.</p>
+    </div>
+    <ol class="md-index">
+      <li class="rv" data-goto="m2-01"><span>01</span>Del lead a una oportunidad real</li>
+      <li class="rv" data-goto="m2-02"><span>02</span>La información comercial moviliza a toda la empresa</li>
+      <li class="rv" data-goto="m2-03"><span>03</span>Priorizar con criterio comercial</li>
+      <li class="rv" data-goto="m2-04"><span>04</span>El seguimiento debe generar movimiento</li>
+    </ol>
+  </section>
+
+  <!-- M2.01 -->
+  <section class="slide" id="m2-01" data-block="1" data-code="M2.01" data-title="Del lead a una oportunidad real">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M2.01</span>Proceso comercial y gestión de oportunidades</span>
+      <h2 class="h2 rv">Del lead a una <em>oportunidad real</em></h2>
+    </div>
+    <div class="bx m201" data-picker>
+      <div class="gates rv">
+        <span class="gates-t">Calificamos</span>
+        <div class="gate"><i><svg class="i"><use href="#i-target"/></svg></i><b>Necesidad</b><small>¿Existe un problema real por resolver?</small></div>
+        <div class="gate"><i><svg class="i"><use href="#i-maximize"/></svg></i><b>Alcance</b><small>¿Qué incluye la solución?</small></div>
+        <div class="gate"><i><svg class="i"><use href="#i-dollar"/></svg></i><b>CAPEX</b><small>¿Hay inversión prevista o aprobada?</small></div>
+        <div class="gate"><i><svg class="i"><use href="#i-clock"/></svg></i><b>Tiempo</b><small>¿Cuándo necesita la solución?</small></div>
+        <div class="gate"><i><svg class="i"><use href="#i-users"/></svg></i><b>Decisores</b><small>¿Quiénes participan en la decisión?</small></div>
+        <div class="gate"><i><svg class="i"><use href="#i-sprout"/></svg></i><b>Maduración</b><small>¿Qué tan definido está el proyecto?</small></div>
+      </div>
+      <div class="paths">
+        <div class="paths-sel rv">
+          <span>Nivel de definición</span>
+          <button data-pk="p1" data-k="p1">Bajo</button>
+          <button data-pk="p2" data-k="p2">Medio</button>
+          <button data-pk="p3" data-k="p3">Alto</button>
+        </div>
+        <div class="path rv" data-k="p1"><span class="path-n">1</span><b>Continuar levantando información</b><small>Faltan datos para dimensionar: volvemos al cliente con preguntas concretas.</small></div>
+        <div class="path rv" data-k="p2"><span class="path-n">2</span><b>Solicitar ratios</b><small>Una referencia económica para validar interés e inversión antes de detallar.</small></div>
+        <div class="path rv" data-k="p3"><span class="path-n">3</span><b>Desarrollar propuesta detallada</b><small>Hay información suficiente para movilizar recursos técnicos.</small></div>
+      </div>
+      <p class="band rv">No todo lead es una oportunidad <span>ni toda oportunidad justifica movilizar recursos técnicos.</span></p>
+    </div>
+  </section>
+
+  <!-- M2.02 -->
+  <section class="slide" id="m2-02" data-block="1" data-code="M2.02" data-title="La información comercial moviliza a toda la empresa">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M2.02</span>Proceso comercial y gestión de oportunidades</span>
+      <h2 class="h2 rv">La información comercial <em>moviliza a toda la empresa</em></h2>
+    </div>
+    <div class="bx m202">
+      <div class="cas">
+        <div class="cas-in rv l">
+          <span><svg class="i"><use href="#i-dollar"/></svg>Importe</span>
+          <span><svg class="i"><use href="#i-layers"/></svg>Etapa</span>
+          <span><svg class="i"><use href="#i-gauge"/></svg>Probabilidad</span>
+          <span><svg class="i"><use href="#i-calendar"/></svg>Fecha de cierre</span>
+        </div>
+        <svg class="cas-svg rv" viewBox="0 0 130 360" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0,39 C65,39 65,180 130,180M0,133 C65,133 65,180 130,180M0,227 C65,227 65,180 130,180M0,321 C65,321 65,180 130,180"/>
+        </svg>
+        <div class="cas-out">
+          <div class="co rv" style="--sz:170px"><b>Pipeline</b><small>Lo que gestionamos</small></div>
+          <svg class="i co-ar rv"><use href="#i-chevr"/></svg>
+          <div class="co rv" style="--sz:194px"><b>Forecast</b><small>Lo que proyectamos cerrar</small></div>
+          <svg class="i co-ar rv"><use href="#i-chevr"/></svg>
+          <div class="co rv" style="--sz:218px"><b>Planificación</b><small>Equipos, recursos y capacidad</small></div>
+          <svg class="i co-ar rv"><use href="#i-chevr"/></svg>
+          <div class="co big rv" style="--sz:244px"><b>Decisiones</b><small>Prioridades e inversión de la empresa</small></div>
+        </div>
+      </div>
+      <div class="evi rv">
+        <div class="evi-no"><small>Optimismo comercial</small><p>“El cliente está muy interesado, seguro cierra este mes.”</p></div>
+        <div class="evi-mid"><b>vs</b></div>
+        <div class="evi-yes"><small>Evidencia</small><p>“El cliente confirmó CAPEX, decisores y fecha de decisión.”</p></div>
+        <p class="evi-msg">La información debe responder a <strong>evidencias</strong>, no al optimismo comercial.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M2.03 -->
+  <section class="slide" id="m2-03" data-block="1" data-code="M2.03" data-title="Priorizar con criterio comercial">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M2.03</span>Proceso comercial y gestión de oportunidades</span>
+      <h2 class="h2 rv">Priorizar con <em>criterio comercial</em></h2>
+    </div>
+    <div class="bx m203">
+      <div class="foco">
+        <p class="col-t rv">Foco comercial <small>· dónde ponemos nuestra energía</small></p>
+        <div class="quad rv s">
+          <div><i><svg class="i"><use href="#i-dollar"/></svg></i><b>Importe</b><small>Peso económico de la oportunidad.</small></div>
+          <div><i><svg class="i"><use href="#i-layers"/></svg></i><b>Etapa</b><small>Qué tan avanzada y sustentada está.</small></div>
+          <div><i><svg class="i"><use href="#i-clock"/></svg></i><b>Tiempo</b><small>Fecha de decisión y compromisos.</small></div>
+          <div><i><svg class="i"><use href="#i-star"/></svg></i><b>Cliente</b><small>Relevancia estratégica de la cuenta.</small></div>
+          <span class="quad-c">4<br><small>criterios</small></span>
+        </div>
+      </div>
+      <div class="m203-div rv"><span>≠</span></div>
+      <div class="prio">
+        <p class="col-t rv">Prioridad operativa <small>· revisión semanal con las áreas</small></p>
+        <div class="lv rv r c1"><b>Crítico</b><span>Requiere atención inmediata por compromisos cercanos con el cliente.</span></div>
+        <div class="lv rv r c2"><b>Importante</b><span>Relevante, con un plazo que permite planificar.</span></div>
+        <div class="lv rv r c3"><b>Programado</b><span>Se atiende según la planificación acordada.</span></div>
+        <p class="prio-msg rv">La prioridad se conversa según entregas comprometidas y capacidad real del equipo. <strong>Cambiarla no modifica, por sí sola, la promesa hecha al cliente.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M2.04 -->
+  <section class="slide" id="m2-04" data-block="1" data-code="M2.04" data-title="El seguimiento debe generar movimiento">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M2.04</span>Proceso comercial y gestión de oportunidades</span>
+      <h2 class="h2 rv">El seguimiento debe <em>generar movimiento</em></h2>
+    </div>
+    <div class="bx m204">
+      <div class="fu">
+        <div class="fu-pas rv l">
+          <small>Seguimiento pasivo</small>
+          <p>“¿Alguna novedad sobre la propuesta?”</p>
+          <ul><li>Sin bloqueo identificado</li><li>Sin siguiente acción</li><li>Sin responsable ni fecha</li></ul>
+        </div>
+        <div class="fu-eff">
+          <small class="rv">Seguimiento efectivo</small>
+          <div class="chain">
+            <div class="ch rv"><b>Situación</b><span>El cliente revisa la propuesta con su directorio.</span></div>
+            <div class="ch rv"><b>Bloqueo</b><span>Falta confirmar la capacidad de la segunda cámara.</span></div>
+            <div class="ch rv"><b>Siguiente acción</b><span>Reunión técnica para validar capacidad.</span></div>
+            <div class="ch rv"><b>Responsable</b><span>Comercial, con apoyo de Ingeniería.</span></div>
+            <div class="ch rv"><b>Fecha</b><span>Compromiso con día definido.</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="dates rv">
+        <p class="dates-t">Tres fechas que no debemos confundir</p>
+        <div class="dl">
+          <div class="dl-line"></div>
+          <div class="dp"><span class="dp-dot"><svg class="i"><use href="#i-file"/></svg></span><b>Fecha interna de entrega</b><small>Cuando el área técnica nos entrega su avance.</small></div>
+          <div class="dp-gap"><span>margen para revisar y validar</span></div>
+          <div class="dp c"><span class="dp-dot"><svg class="i"><use href="#i-flag"/></svg></span><b>Fecha comprometida con el cliente</b><small>Cuando entregamos al cliente lo prometido.</small></div>
+          <div class="dp-gap"><span>el cliente analiza</span></div>
+          <div class="dp"><span class="dp-dot"><svg class="i"><use href="#i-calendar"/></svg></span><b>Fecha de seguimiento</b><small>Cuando volvemos al cliente con un objetivo claro.</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- MÓDULO 3 ---------------- -->
+  <section class="slide mod" id="m3" data-block="1" data-code="Módulo 3" data-title="Fundamentos técnico-comerciales">
+    <div class="md-big" aria-hidden="true">3</div>
+    <div class="md-left">
+      <span class="kicker rv">Universidad del Frío · Módulo 3</span>
+      <h2 class="md-title rv">Fundamentos <em>técnico-comerciales</em></h2>
+      <p class="sub rv">Lo técnico al servicio de una mejor preparación y una mejor conversación con el cliente.</p>
+    </div>
+    <ol class="md-index tight">
+      <li class="rv" data-goto="m3-01"><span>01</span>¿Para qué utilizamos la refrigeración?</li>
+      <li class="rv" data-goto="m3-02"><span>02</span>Postcosecha y cadena de frío</li>
+      <li class="rv" data-goto="m3-03"><span>03</span>Interpretar el proceso del cliente</li>
+      <li class="rv" data-goto="m3-04"><span>04</span>Tecnologías y criterio de inversión</li>
+      <li class="rv" data-goto="m3-05"><span>05</span>Una buena visita comienza antes de llegar</li>
+      <li class="rv" data-goto="m3-06"><span>06</span>Cómo levantar correctamente la necesidad</li>
+      <li class="rv" data-goto="m3-07"><span>07</span>Proyectos nuevos y ampliaciones</li>
+      <li class="rv" data-goto="m3-08"><span>08</span>Nuestra oportunidad puede ser más grande</li>
+      <li class="rv" data-goto="m3-09"><span>09</span>Los límites del rol comercial</li>
+      <li class="rv" data-goto="m3-10"><span>10</span>Errores de levantamiento y sus consecuencias</li>
+    </ol>
+  </section>
+
+  <!-- M3.01 -->
+  <section class="slide" id="m3-01" data-block="1" data-code="M3.01" data-title="¿Para qué utilizamos la refrigeración?">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.01</span>Fundamentos técnico-comerciales</span>
+      <h2 class="h2 rv">¿Para qué utilizamos <em>la refrigeración</em>?</h2>
+    </div>
+    <div class="bx m301">
+      <div class="temp-bar rv"><span>Temperatura de ingreso</span><span>Bajo cero</span></div>
+      <div class="verbs3">
+        <div class="v3 rv"><i><svg class="i"><use href="#i-thermo"/></svg></i><h3>Enfriar</h3><p>Retirar rápidamente el calor del producto para llevarlo a su temperatura objetivo.</p></div>
+        <div class="v3 rv"><i><svg class="i"><use href="#i-box"/></svg></i><h3>Conservar</h3><p>Mantener esa temperatura en el tiempo, de forma estable y controlada.</p></div>
+        <div class="v3 rv"><i><svg class="i"><use href="#i-snow"/></svg></i><h3>Congelar</h3><p>Llevar el producto bajo cero para preservarlo por periodos más largos.</p></div>
+      </div>
+      <div class="m301-out">
+        <svg class="m301-svg rv" viewBox="0 0 1680 70" preserveAspectRatio="none" aria-hidden="true"><path d="M280,0 C280,40 560,30 560,70 M840,0 V70 M1400,0 C1400,40 1120,30 1120,70"/></svg>
+        <div class="out2">
+          <div class="o2 rv"><i><svg class="i"><use href="#i-shield"/></svg></i><b>Protección del producto</b><small>Calidad, vida útil e inocuidad.</small></div>
+          <div class="o2 rv"><i><svg class="i"><use href="#i-refresh"/></svg></i><b>Continuidad operativa</b><small>La operación del cliente no se detiene.</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3.02 -->
+  <section class="slide" id="m3-02" data-block="1" data-code="M3.02" data-title="Postcosecha y cadena de frío">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.02</span>Fundamentos técnico-comerciales</span>
+      <h2 class="h2 rv">Postcosecha y <em>cadena de frío</em></h2>
+    </div>
+    <div class="bx m302">
+      <div class="pc">
+        <div class="pc-lev">
+          <p class="col-t rv">Lo que controlamos</p>
+          <div class="lever rv l"><i><svg class="i"><use href="#i-thermo"/></svg></i><b>Temperatura</b></div>
+          <div class="lever rv l"><i><svg class="i"><use href="#i-clock"/></svg></i><b>Tiempo</b></div>
+        </div>
+        <div class="pc-mid rv s">
+          <div class="pc-fruit"><span>El producto<br><b>sigue vivo</b><br>después de la cosecha</span></div>
+          <small>El frío desacelera su deterioro</small>
+        </div>
+        <div class="pc-pro">
+          <p class="col-t rv">Lo que desaceleramos</p>
+          <div class="pro rv r"><i><svg class="i"><use href="#i-wind"/></svg></i><div><b>Respiración</b><small>Consume reservas y genera calor.</small></div></div>
+          <div class="pro rv r"><i><svg class="i"><use href="#i-drop"/></svg></i><div><b>Deshidratación</b><small>Pierde agua, peso y firmeza.</small></div></div>
+          <div class="pro rv r"><i><svg class="i"><use href="#i-sprout"/></svg></i><div><b>Maduración</b><small>Avanza su evolución natural.</small></div></div>
+          <div class="pro rv r"><i><svg class="i"><use href="#i-flask"/></svg></i><div><b>Etileno</b><small>Gas que acelera la maduración.</small></div></div>
+        </div>
+      </div>
+      <div class="chainx rv">
+        <span class="cx-t">Cadena de frío</span>
+        <div class="cx"><span>Cosecha</span><span>Prefrío</span><span>Conservación</span><span>Transporte</span><span>Destino</span></div>
+        <p>Si un eslabón se rompe, <strong>se pierde la calidad ganada.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3.03 -->
+  <section class="slide" id="m3-03" data-block="1" data-code="M3.03" data-title="Interpretar el proceso del cliente">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.03</span>Fundamentos técnico-comerciales</span>
+      <h2 class="h2 rv">Interpretar <em>el proceso del cliente</em></h2>
+    </div>
+    <div class="bx m303" data-picker data-default="pf">
+      <p class="m303-hint rv">El flujograma productivo revela <strong>dónde aplicar frío y con qué objetivo.</strong> <small>Ejemplo referencial · selecciona una etapa</small></p>
+      <div class="proc rv">
+        <button class="pst" data-pk="rc" data-k="rc"><span class="pst-c"><svg class="i"><use href="#i-truck"/></svg></span>Recepción</button>
+        <button class="pst cold" data-pk="pf" data-k="pf"><span class="pst-c"><svg class="i"><use href="#i-snow"/></svg></span>Prefrío</button>
+        <button class="pst cold" data-pk="em" data-k="em"><span class="pst-c"><svg class="i"><use href="#i-box"/></svg></span>Selección y empaque</button>
+        <button class="pst cold" data-pk="cs" data-k="cs"><span class="pst-c"><svg class="i"><use href="#i-snow"/></svg></span>Conservación</button>
+        <button class="pst cold" data-pk="dp" data-k="dp"><span class="pst-c"><svg class="i"><use href="#i-truck"/></svg></span>Despacho</button>
+      </div>
+      <div class="m303-b">
+        <div class="pd-wrap rv">
+          <div class="pd" data-k="rc"><small>Punto de partida</small><b>Recepción</b><p><em>Aplicación:</em> ingreso del producto al flujo.</p><p><em>Preguntamos:</em> producto, presentación, volumen por hora y picos de campaña.</p></div>
+          <div class="pd" data-k="pf"><small>Punto de frío</small><b>Prefrío</b><p><em>Aplicación:</em> retirar rápidamente el calor de campo.</p><p><em>Preguntamos:</em> temperatura de ingreso y objetivo, tiempo de enfriamiento y capacidad por hora.</p></div>
+          <div class="pd" data-k="em"><small>Ambiente controlado</small><b>Selección y empaque</b><p><em>Aplicación:</em> sala de proceso climatizada.</p><p><em>Preguntamos:</em> temperatura de trabajo, personal, equipos y horas de operación.</p></div>
+          <div class="pd" data-k="cs"><small>Punto de frío</small><b>Conservación</b><p><em>Aplicación:</em> cámaras de mantenimiento del producto.</p><p><em>Preguntamos:</em> posiciones, temperatura, humedad, días de almacenamiento y rotación.</p></div>
+          <div class="pd" data-k="dp"><small>Punto de frío</small><b>Despacho</b><p><em>Aplicación:</em> antecámara y andén para no romper la cadena.</p><p><em>Preguntamos:</em> frecuencia de despacho, puertas y tiempos de carga.</p></div>
+        </div>
+        <div class="keys rv">
+          <p>Lo que debemos leer en cada punto</p>
+          <span><svg class="i"><use href="#i-box"/></svg>Producto</span>
+          <span><svg class="i"><use href="#i-gauge"/></svg>Capacidad</span>
+          <span><svg class="i"><use href="#i-thermo"/></svg>Temperaturas</span>
+          <span><svg class="i"><use href="#i-clock"/></svg>Tiempos</span>
+          <span><svg class="i"><use href="#i-target"/></svg>Aplicaciones</span>
+          <span><svg class="i"><use href="#i-pin"/></svg>Puntos de frío</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3.04 -->
+  <section class="slide" id="m3-04" data-block="1" data-code="M3.04" data-title="Tecnologías y criterio de inversión">
+    <div class="hd hd-tabs">
+      <div>
+        <span class="kicker rv"><span class="code">M3.04</span>Fundamentos técnico-comerciales</span>
+        <h2 class="h2 rv">Tecnologías y <em>criterio de inversión</em></h2>
+      </div>
+      <div class="tabs rv" data-steps>
+        <button data-tab="0" class="on">Refrigerantes</button>
+        <button data-tab="1">Componentes</button>
+        <button data-tab="2">CAPEX y OPEX</button>
+      </div>
+    </div>
+    <div class="bx m304">
+      <div class="tab-panel on" data-panel="0">
+        <div class="refs">
+          <div class="ref nat"><span class="ref-tag"><svg class="i"><use href="#i-leaf"/></svg>Natural</span><h3>Amoníaco <small>NH₃ · R717</small></h3><p>Alta eficiencia energética; referente en grandes instalaciones industriales.</p><p class="ref-c"><b>A considerar:</b> exige gestión de seguridad y personal calificado.</p></div>
+          <div class="ref nat"><span class="ref-tag"><svg class="i"><use href="#i-leaf"/></svg>Natural</span><h3>CO₂ <small>R744</small></h3><p>Mínimo impacto climático y buen desempeño en baja temperatura y sistemas en cascada.</p><p class="ref-c"><b>A considerar:</b> opera a altas presiones y requiere componentes específicos.</p></div>
+          <div class="ref syn"><span class="ref-tag">Sintético</span><h3>Refrigerantes sintéticos <small>HFC · HFO</small></h3><p>Amplia disponibilidad; frecuentes en instalaciones de menor escala.</p><p class="ref-c"><b>A considerar:</b> regulaciones crecientes por su potencial de calentamiento global.</p></div>
+        </div>
+      </div>
+      <div class="tab-panel" data-panel="1">
+        <div class="cyc">
+          <svg class="cyc-svg" viewBox="0 0 760 520" aria-hidden="true">
+            <rect x="80" y="60" width="600" height="400" rx="200" class="cyc-loop"/>
+            <path class="cyc-ar" d="M380,60 h2" marker-end="url(#mk-teal)"/>
+            <path class="cyc-ar" d="M680,262 v2" marker-end="url(#mk-teal)"/>
+            <path class="cyc-ar" d="M382,460 h-2" marker-end="url(#mk-teal)"/>
+            <path class="cyc-ar" d="M80,262 v-2" marker-end="url(#mk-teal)"/>
+            <text x="380" y="245" text-anchor="middle" class="cyc-c">Ciclo de</text>
+            <text x="380" y="290" text-anchor="middle" class="cyc-c">refrigeración</text>
+          </svg>
+          <div class="cp t"><b>Compresor</b><small>Eleva la presión y temperatura del refrigerante.</small></div>
+          <div class="cp r"><b>Condensador</b><small>Rechaza al exterior el calor retirado.</small></div>
+          <div class="cp b"><b>Válvula de expansión</b><small>Reduce la presión del refrigerante.</small></div>
+          <div class="cp l"><b>Evaporador</b><small>Absorbe el calor del espacio o del producto.</small></div>
+        </div>
+      </div>
+      <div class="tab-panel" data-panel="2">
+        <div class="co2">
+          <div class="cx-side capex"><small>CAPEX</small><b>Inversión inicial</b><p>Equipos, instalación, obras y puesta en marcha.</p></div>
+          <div class="scale">
+            <svg viewBox="0 0 520 360" aria-hidden="true">
+              <path class="sc-base" d="M260,330 V120 M190,330 H330"/>
+              <g class="sc-beam"><path d="M70,120 H450"/><path d="M70,120 L30,210 H110 Z M450,120 L410,190 H490 Z"/></g>
+              <circle cx="260" cy="120" r="12" class="sc-pivot"/>
+            </svg>
+            <span>Evaluamos el<br><b>ciclo de vida completo</b></span>
+          </div>
+          <div class="cx-side opex"><small>OPEX</small><b>Costo de operar</b><p>Energía, mantenimiento y reposición durante la vida útil.</p></div>
+        </div>
+      </div>
+      <p class="band rv"><svg class="i"><use href="#i-leaf"/></svg>Nos orientamos a <strong>refrigerantes naturales</strong>, según la necesidad de cada proyecto.</p>
+    </div>
+  </section>
+
+  <!-- M3.05 · PROTAGONISTA -->
+  <section class="slide hero" id="m3-05" data-block="1" data-code="M3.05" data-title="Una buena visita comienza antes de llegar al cliente">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.05</span>Fundamentos técnico-comerciales</span>
+      <h2 class="h2 rv">Una buena visita comienza <em>antes de llegar al cliente</em></h2>
+    </div>
+    <div class="bx m305" data-checklist>
+      <div class="road rv">
+        <svg class="road-svg" viewBox="0 0 1680 200" preserveAspectRatio="none" aria-hidden="true"><path class="road-bg" d="M0,100 H1680"/><path class="road-fill" d="M0,100 H1680"/></svg>
+      </div>
+      <div class="cks">
+        <button class="ck up rv"><span class="ck-dot"><svg class="i"><use href="#i-search"/></svg><svg class="i ok"><use href="#i-check"/></svg></span><span class="ck-t"><b>Investigar la empresa</b><small>Rubro, productos, plantas y novedades.</small></span></button>
+        <button class="ck rv"><span class="ck-dot"><svg class="i"><use href="#i-file"/></svg><svg class="i ok"><use href="#i-check"/></svg></span><span class="ck-t"><b>Revisar antecedentes</b><small>Historial, propuestas previas y contactos.</small></span></button>
+        <button class="ck up rv"><span class="ck-dot"><svg class="i"><use href="#i-user"/></svg><svg class="i ok"><use href="#i-check"/></svg></span><span class="ck-t"><b>Conocer al interlocutor</b><small>Cargo, rol en la decisión e intereses.</small></span></button>
+        <button class="ck rv"><span class="ck-dot"><svg class="i"><use href="#i-route"/></svg><svg class="i ok"><use href="#i-check"/></svg></span><span class="ck-t"><b>Anticipar el proceso productivo</b><small>Cómo opera y dónde podría necesitar frío.</small></span></button>
+        <button class="ck up rv"><span class="ck-dot"><svg class="i"><use href="#i-target"/></svg><svg class="i ok"><use href="#i-check"/></svg></span><span class="ck-t"><b>Definir el objetivo</b><small>Qué queremos lograr al salir de la reunión.</small></span></button>
+        <button class="ck rv"><span class="ck-dot"><svg class="i"><use href="#i-chat"/></svg><svg class="i ok"><use href="#i-check"/></svg></span><span class="ck-t"><b>Preparar preguntas y documentación</b><small>Guía de levantamiento, presentación y referencias.</small></span></button>
+        <div class="ck-goal rv"><span class="ck-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="rg-bg"/><circle cx="60" cy="60" r="52" class="rg-fg"/></svg><b class="ck-count">0/6</b></span><strong>Listos para<br>la visita</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3.06 · PROTAGONISTA -->
+  <section class="slide hero" id="m3-06" data-block="1" data-code="M3.06" data-title="Cómo levantar correctamente la necesidad">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.06</span>Cómo levantar correctamente la necesidad</span>
+      <h2 class="h2 rv">Conversar, <em>no interrogar</em></h2>
+    </div>
+    <div class="bx m306">
+      <div class="cyc4 rv s">
+        <svg viewBox="0 0 520 520" aria-hidden="true">
+          <circle cx="260" cy="260" r="190" class="c4-ring"/>
+          <circle cx="260" cy="260" r="190" class="c4-run"/>
+        </svg>
+        <div class="c4 n"><i><svg class="i"><use href="#i-ear"/></svg></i>Escuchar</div>
+        <div class="c4 e"><i><svg class="i"><use href="#i-help"/></svg></i>Preguntar</div>
+        <div class="c4 s"><i><svg class="i"><use href="#i-pencil"/></svg></i>Registrar</div>
+        <div class="c4 w"><i><svg class="i"><use href="#i-checkc"/></svg></i>Confirmar</div>
+        <p class="c4-c">Una conversación<br>que genera<br><b>información útil</b></p>
+      </div>
+      <div class="vars" data-vars>
+        <div class="vars-top rv">
+          <p class="col-t">Variables que debemos levantar <small>· clic para clasificar</small></p>
+          <div class="legend">
+            <span class="lg c"><i></i>Confirmado <b data-count="c">0</b></span>
+            <span class="lg s"><i></i>Supuesto <b data-count="s">0</b></span>
+            <span class="lg p"><i></i>Pendiente <b data-count="p">0</b></span>
+            <button class="lg-reset" title="Reiniciar"><svg class="i"><use href="#i-refresh"/></svg></button>
+          </div>
+        </div>
+        <div class="vgrid rv">
+          <button class="vr"><b>Producto</b><small>Tipo y características</small></button>
+          <button class="vr"><b>Presentación</b><small>Cajas, jabas, pallets, granel</small></button>
+          <button class="vr"><b>Proceso</b><small>Etapas y flujo</small></button>
+          <button class="vr"><b>Capacidad</b><small>Volúmenes por hora o día, picos</small></button>
+          <button class="vr"><b>Temperaturas</b><small>Ingreso, objetivo y ambiente</small></button>
+          <button class="vr"><b>Tiempos</b><small>Enfriamiento y almacenamiento</small></button>
+          <button class="vr"><b>Estacionalidad</b><small>Campañas y temporadas</small></button>
+          <button class="vr"><b>Infraestructura</b><small>Espacios, servicios, equipos</small></button>
+          <button class="vr"><b>Restricciones</b><small>Accesos, energía, normativas</small></button>
+          <button class="vr"><b>Inversión</b><small>CAPEX previsto y horizonte</small></button>
+        </div>
+        <p class="vars-msg rv">Diferenciamos lo <b class="tc">confirmado</b>, lo <b class="ts">supuesto</b> y lo <b class="tp">pendiente</b> antes de solicitar trabajo técnico.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3.07 -->
+  <section class="slide" id="m3-07" data-block="1" data-code="M3.07" data-title="Proyectos nuevos y ampliaciones">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.07</span>Fundamentos técnico-comerciales</span>
+      <h2 class="h2 rv">Proyectos nuevos <em>y ampliaciones</em></h2>
+    </div>
+    <div class="bx m307">
+      <div class="bp rv s">
+        <svg viewBox="0 0 720 600" aria-hidden="true">
+          <defs><pattern id="bp-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1"/></pattern></defs>
+          <rect width="720" height="600" rx="22" class="bp-bg"/>
+          <rect width="720" height="600" rx="22" fill="url(#bp-grid)"/>
+          <rect x="70" y="120" width="290" height="300" class="bp-ex"/>
+          <path d="M70,250 H360 M200,120 V250" class="bp-in"/>
+          <text x="90" y="160" class="bp-t">EXISTENTE</text>
+          <text x="90" y="190" class="bp-s">equipos · refrigerante · conexiones</text>
+          <rect x="360" y="120" width="190" height="300" class="bp-new"/>
+          <text x="380" y="160" class="bp-t n">AMPLIACIÓN</text>
+          <rect x="550" y="120" width="110" height="300" class="bp-st"/>
+          <text x="566" y="160" class="bp-t s">ETAPA 2</text>
+          <path d="M70,470 H660" class="bp-dim"/>
+          <path d="M70,460 V480 M360,460 V480 M550,460 V480 M660,460 V480" class="bp-dim"/>
+          <text x="360" y="520" text-anchor="middle" class="bp-s">crecimiento por etapas</text>
+          <circle cx="360" cy="330" r="22" class="bp-conn"/>
+          <text x="392" y="337" class="bp-s">conexión</text>
+        </svg>
+      </div>
+      <div class="m307-r">
+        <div class="pn rv r">
+          <h3><span class="dot n"></span>Proyecto nuevo</h3>
+          <ul><li>Capacidades requeridas hoy y a futuro</li><li>Espacios e infraestructura disponible</li><li>Crecimiento por etapas</li></ul>
+        </div>
+        <div class="pn rv r">
+          <h3><span class="dot a"></span>Ampliación</h3>
+          <ul><li>Infraestructura y equipos existentes</li><li>Refrigerante actual y capacidades</li><li>Espacios y conexiones con lo instalado</li><li>Continuidad operativa durante la obra</li></ul>
+        </div>
+        <p class="m307-msg rv">En una ampliación, <strong>la operación del cliente no puede detenerse.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3.08 -->
+  <section class="slide" id="m3-08" data-block="1" data-code="M3.08" data-title="Nuestra oportunidad puede ser más grande">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.08</span>Fundamentos técnico-comerciales</span>
+      <h2 class="h2 rv">Nuestra oportunidad <em>puede ser más grande</em></h2>
+    </div>
+    <div class="bx m308">
+      <div class="rings">
+        <div class="rg r4"><span>Sinergias con el Grupo</span></div>
+        <div class="rg r3"><span>Especialidades adicionales</span></div>
+        <div class="rg r2"><span>Necesidades complementarias</span></div>
+        <div class="rg r1"><span>Pedido<br>inicial</span></div>
+      </div>
+      <div class="m308-r">
+        <p class="statement rv">Escuchamos <strong>más allá del pedido inicial.</strong></p>
+        <p class="m308-ex rv">El cliente pide una cámara. Al entender su operación, descubrimos que también requiere antecámara, panelería, obras civiles, estructuras y electricidad.</p>
+        <div class="qs">
+          <p class="rv"><span>?</span>¿Qué más necesita su operación para funcionar?</p>
+          <p class="rv"><span>?</span>¿Qué especialidades intervienen en la solución?</p>
+          <p class="rv"><span>?</span>¿Qué podemos integrar como Grupo?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M3.09 · PROTAGONISTA -->
+  <section class="slide hero" id="m3-09" data-block="1" data-code="M3.09" data-title="Los límites del rol comercial">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.09</span>Fundamentos técnico-comerciales</span>
+      <h2 class="h2 rv">Los límites <em>del rol comercial</em></h2>
+    </div>
+    <div class="bx m309">
+      <div class="lim-do rv l">
+        <p class="col-t">Lo que sí hacemos</p>
+        <ul>
+          <li><svg class="i"><use href="#i-help"/></svg>Hacer mejores preguntas</li>
+          <li><svg class="i"><use href="#i-compass"/></svg>Explorar alternativas</li>
+          <li><svg class="i"><use href="#i-eye"/></svg>Anticipar necesidades</li>
+          <li><svg class="i"><use href="#i-pencil"/></svg>Registrar y escalar</li>
+        </ul>
+      </div>
+      <div class="lim-line rv"><span>Validación</span></div>
+      <div class="lim-no">
+        <p class="col-t rv">Lo que no comprometemos sin validar</p>
+        <div class="lm rv r"><svg class="i"><use href="#i-lock"/></svg><b>Técnicos</b><span>Capacidades, tecnologías y soluciones.</span></div>
+        <div class="lm rv r"><svg class="i"><use href="#i-lock"/></svg><b>Económicos</b><span>Precios, descuentos y condiciones.</span></div>
+        <div class="lm rv r"><svg class="i"><use href="#i-lock"/></svg><b>Contractuales</b><span>Garantías, penalidades y términos.</span></div>
+        <div class="lm rv r"><svg class="i"><use href="#i-lock"/></svg><b>De alcance</b><span>Lo que la propuesta incluye y excluye.</span></div>
+        <div class="lm rv r"><svg class="i"><use href="#i-lock"/></svg><b>De plazos</b><span>Fechas de entrega y de ejecución.</span></div>
+      </div>
+      <p class="quote rv">Nuestro conocimiento nos permite hacer <strong>mejores preguntas</strong>, pero no prometer soluciones <strong>sin validación.</strong></p>
+    </div>
+  </section>
+
+  <!-- M3.10 -->
+  <section class="slide" id="m3-10" data-block="1" data-code="M3.10" data-title="Errores de levantamiento y sus consecuencias">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">M3.10</span>Fundamentos técnico-comerciales</span>
+      <h2 class="h2 rv">Errores de levantamiento <em>y sus consecuencias</em></h2>
+    </div>
+    <div class="bx m310" data-picker data-links>
+      <div class="errs">
+        <p class="col-t rv">Error <small>· selecciona uno</small></p>
+        <button class="er rv l" data-pk="e1" data-k="e1" data-link="i1 i2 i4"><svg class="i"><use href="#i-alert"/></svg>Información incompleta</button>
+        <button class="er rv l" data-pk="e2" data-k="e2" data-link="i2 i3 i1"><svg class="i"><use href="#i-alert"/></svg>Dimensiones asumidas</button>
+        <button class="er rv l" data-pk="e3" data-k="e3" data-link="i3 i2 i5"><svg class="i"><use href="#i-alert"/></svg>Capacidades incorrectas</button>
+        <button class="er rv l" data-pk="e4" data-k="e4" data-link="i1 i3 i4"><svg class="i"><use href="#i-alert"/></svg>Desconocimiento de instalaciones</button>
+        <button class="er rv l" data-pk="e5" data-k="e5" data-link="i4 i5 i3"><svg class="i"><use href="#i-alert"/></svg>Compromisos sin validar</button>
+      </div>
+      <svg class="links-svg" aria-hidden="true"></svg>
+      <div class="imps">
+        <p class="col-t rv">Impacto</p>
+        <div class="im rv r" data-id="i1" data-k="e1 e2 e4"><b>Reprocesos</b><small>Trabajo técnico que se repite.</small></div>
+        <div class="im rv r" data-id="i2" data-k="e1 e2 e3"><b>Presupuestos</b><small>Versiones que no reflejan la realidad.</small></div>
+        <div class="im rv r" data-id="i3" data-k="e2 e3 e4 e5"><b>Costos</b><small>Desviaciones en la ejecución.</small></div>
+        <div class="im rv r" data-id="i4" data-k="e1 e4 e5"><b>Plazos</b><small>Entregas que se postergan.</small></div>
+        <div class="im rv r" data-id="i5" data-k="e3 e5"><b>Confianza del cliente</b><small>Lo más difícil de recuperar.</small></div>
+      </div>
+      <p class="band rv">Un dato mal levantado <span>se multiplica en cada área que lo utiliza.</span></p>
+    </div>
+  </section>
+
+  <!-- CIERRE UDF -->
+  <section class="slide" id="udf-cierre" data-block="1" data-code="Cierre UDF" data-title="Lo que nos llevamos de la Universidad del Frío">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">UDF</span>Cierre</span>
+      <h2 class="h2 rv">Tres módulos, <em>un mismo comercial</em></h2>
+    </div>
+    <div class="bx udfc">
+      <div class="venn rv s">
+        <div class="vc a"><small>Módulo 1</small><b>Negocio</b><span>Entendemos qué vendemos, a quién y cuál es nuestro rol.</span></div>
+        <div class="vc b"><small>Módulo 2</small><b>Gestión</b><span>Gestionamos oportunidades con evidencia y criterio.</span></div>
+        <div class="vc c"><small>Módulo 3</small><b>Técnico-comercial</b><span>Preparamos, levantamos y validamos con rigor.</span></div>
+        <div class="vcore">Entiende<br>gestiona<br>articula</div>
+      </div>
+      <div class="udfc-r">
+        <p class="statement rv">Un comercial que <strong>entiende la operación del cliente</strong>, gestiona con información confiable y <strong>articula a toda la empresa</strong> para cumplir lo que promete.</p>
+        <div class="udfc-k rv"><span>Proceso del cliente</span><span>Evidencia</span><span>Validación</span><span>Trazabilidad</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KAHOOT! -->
+  <section class="slide dark kahoot" id="kahoot" data-block="1" data-code="Kahoot!" data-title="¡Pongamos a prueba nuestros conocimientos!">
+    <div class="kh-shapes" aria-hidden="true">
+      <svg class="kh s1" viewBox="0 0 100 100"><path d="M50 8L94 88H6z"/></svg>
+      <svg class="kh s2" viewBox="0 0 100 100"><path d="M50 4L96 50 50 96 4 50z"/></svg>
+      <svg class="kh s3" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/></svg>
+      <svg class="kh s4" viewBox="0 0 100 100"><rect x="10" y="10" width="80" height="80" rx="6"/></svg>
+    </div>
+    <div class="kh-body">
+      <p class="kh-brand rv">Kahoot!</p>
+      <h2 class="kh-title rv">¡Pongamos a prueba<br>nuestros <span>conocimientos</span>!</h2>
+      <div class="kh-tiles rv">
+        <span class="t1"><svg viewBox="0 0 100 100"><path d="M50 12L90 84H10z"/></svg></span>
+        <span class="t2"><svg viewBox="0 0 100 100"><path d="M50 8L92 50 50 92 8 50z"/></svg></span>
+        <span class="t3"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40"/></svg></span>
+        <span class="t4"><svg viewBox="0 0 100 100"><rect x="14" y="14" width="72" height="72" rx="6"/></svg></span>
+      </div>
+      <p class="kh-sub rv">Ingresamos a <b>kahoot.it</b> e introducimos el PIN del juego.</p>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       BLOQUE 02 — FLUJO COMERCIAL
+       ====================================================================== -->
+  <section class="slide dark divider" id="b2" data-block="2" data-code="Bloque 02" data-title="Flujo comercial">
+    <div class="dv-photo slot-photo" data-slot="foto-bloque-02"><img src="img/fotos/visita-planta.jpg" alt=""></div>
+    <div class="dv-num" aria-hidden="true">02</div>
+    <div class="dv-body">
+      <p class="dv-eyebrow rv">Bloque 02</p>
+      <h2 class="dv-title rv">Flujo<br><span>comercial</span></h2>
+      <p class="dv-text rv">Presentamos, debatimos y ajustamos el flujo desde nuestra perspectiva comercial.</p>
+      <ol class="dv-list">
+        <li class="rv" data-goto="fc-01"><b>FC</b>Propósito y panorama general</li>
+        <li class="rv" data-goto="fc-03"><b>FC</b>Flujogramas oficiales</li>
+        <li class="rv" data-goto="fc-09"><b>FC</b>Debate, acuerdos y pendientes</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FC.01 -->
+  <section class="slide" id="fc-01" data-block="2" data-code="FC.01" data-title="Propósito del flujo comercial">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">FC.01</span>Flujo comercial</span>
+      <h2 class="h2 rv">¿Para qué tenemos <em>un flujo comercial</em>?</h2>
+    </div>
+    <div class="bx fc01">
+      <div class="chev">
+        <div class="cv rv"><i><svg class="i"><use href="#i-target"/></svg></i><b>Alineamiento</b></div>
+        <div class="cv rv"><i><svg class="i"><use href="#i-network"/></svg></i><b>Coordinación</b></div>
+        <div class="cv rv"><i><svg class="i"><use href="#i-users"/></svg></i><b>Responsabilidades</b></div>
+        <div class="cv rv"><i><svg class="i"><use href="#i-hash"/></svg></i><b>Trazabilidad</b></div>
+        <div class="cv last rv"><i><svg class="i"><use href="#i-flag"/></svg></i><b>Cumplimiento con el cliente</b></div>
+      </div>
+      <div class="chev-d">
+        <p class="rv">Todos entendemos el mismo proceso.</p>
+        <p class="rv">Cada área sabe cuándo interviene.</p>
+        <p class="rv">Quién entrega, quién valida y quién decide.</p>
+        <p class="rv">Cada solicitud queda registrada e identificada.</p>
+        <p class="rv">Compromisos que sí podemos cumplir.</p>
+      </div>
+      <p class="fc01-msg rv">Un flujo claro nos permite <strong>cumplir lo que prometemos al cliente.</strong></p>
+    </div>
+  </section>
+
+  <!-- FC.02 -->
+  <section class="slide" id="fc-02" data-block="2" data-code="FC.02" data-title="Panorama general: tres rutas">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">FC.02</span>Flujo comercial</span>
+      <h2 class="h2 rv">Panorama general: <em>tres rutas</em></h2>
+    </div>
+    <div class="bx fc02">
+      <div class="rt-ab">
+        <div class="rt a rv l">
+          <div class="rt-h"><span class="rt-k">A</span><b>Cliente con plano</b></div>
+          <ol><li>Lead</li><li>Validación de conversión</li><li>Arquitectura revisa plano</li><li>Comercial completa faltantes</li></ol>
+        </div>
+        <div class="rt b rv l">
+          <div class="rt-h"><span class="rt-k">B</span><b>Cliente sin plano</b></div>
+          <ol><li>Reunión y plantilla</li><li>Apoyo de Arquitectura</li><li>Plano</li><li>Revisión Comercial</li><li>Aceptación del cliente</li></ol>
+        </div>
+      </div>
+      <div class="rt-merge rv">
+        <svg viewBox="0 0 120 560" preserveAspectRatio="none" aria-hidden="true"><path d="M0,156 C70,156 50,280 120,280 M0,404 C70,404 50,280 120,280"/></svg>
+      </div>
+      <div class="rt c rv r">
+        <div class="rt-h"><span class="rt-k">C</span><b>Presupuesto, propuesta y cierre</b></div>
+        <ol class="v"><li>Plano conforme + requisitos</li><li>Validación</li><li>Presupuesto</li><li>Revisión y presentación</li><li>Decisión / ajustes</li></ol>
+      </div>
+      <p class="fc02-msg rv">Dos puntos de partida, <strong>un mismo camino hacia el cierre.</strong> <small>Esquema vigente según acuerdos previos; lo revisamos juntos.</small></p>
+    </div>
+  </section>
+
+  <!-- FC.03 · FLUJOGRAMA OFICIAL A -->
+  <section class="slide flowslide" id="fc-03" data-block="2" data-code="FC.03" data-title="Flujograma oficial · Flujo A">
+    <div class="hd hd-flow">
+      <div>
+        <span class="kicker rv"><span class="code">FC.03</span>Flujograma oficial</span>
+        <h2 class="h3 rv">Flujo A · <em>Calificación y conversión</em></h2>
+      </div>
+      <button class="zoom-btn rv" data-zoom><svg class="i"><use href="#i-expand"/></svg>Ampliar</button>
+    </div>
+    <div class="flow-wrap">
+      <div class="tab-panel on" data-panel="0">
+        <p class="flow-sub">Se conserva la lógica aprobada: el rechazo retorna a seguimiento; la aprobación crea una oportunidad con ID.</p>
+        <div class="flow" data-flow="A"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FC.04 · FLUJOGRAMA OFICIAL B -->
+  <section class="slide flowslide" id="fc-04" data-block="2" data-code="FC.04" data-title="Flujograma oficial · Flujo B">
+    <div class="hd hd-flow">
+      <div>
+        <span class="kicker rv"><span class="code">FC.04</span>Flujograma oficial</span>
+        <h2 class="h3 rv">Flujo B · <em>Arquitectura y plano</em></h2>
+      </div>
+      <div class="tabs rv" data-steps>
+        <button data-tab="0" class="on"><span>1</span>Preparación y reunión</button>
+        <button data-tab="1"><span>2</span>Admisión de Arquitectura</button>
+        <button data-tab="2"><span>3</span>Desarrollo y respuesta</button>
+      </div>
+      <button class="zoom-btn rv" data-zoom><svg class="i"><use href="#i-expand"/></svg>Ampliar</button>
+    </div>
+    <div class="flow-wrap">
+      <div class="tab-panel on" data-panel="0"><p class="flow-sub"><b>Preparación y reunión técnica.</b> La decisión de apoyo ocurre antes de la reunión con el cliente.</p><div class="flow" data-flow="B1"></div></div>
+      <div class="tab-panel" data-panel="1"><p class="flow-sub"><b>Admisión de Arquitectura.</b> El requerimiento incompleto se devuelve a Comercial; Planner controla la subsanación.</p><div class="flow" data-flow="B2"></div></div>
+      <div class="tab-panel" data-panel="2"><p class="flow-sub"><b>Desarrollo, control y respuesta del cliente.</b> Tres bucles: requisitos de entrada, validación interna/comercial y observaciones del cliente.</p><div class="flow" data-flow="B3"></div></div>
+    </div>
+  </section>
+
+  <!-- FC.05 · FLUJOGRAMA OFICIAL C -->
+  <section class="slide flowslide" id="fc-05" data-block="2" data-code="FC.05" data-title="Flujograma oficial · Flujo C">
+    <div class="hd hd-flow">
+      <div>
+        <span class="kicker rv"><span class="code">FC.05</span>Flujograma oficial</span>
+        <h2 class="h3 rv">Flujo C · <em>Presupuesto y cierre</em></h2>
+      </div>
+      <div class="tabs rv" data-steps>
+        <button data-tab="0" class="on"><span>1</span>Solicitud</button>
+        <button data-tab="1"><span>2</span>Asignación</button>
+        <button data-tab="2"><span>3</span>Presupuesto</button>
+        <button data-tab="3"><span>4</span>Oferta</button>
+        <button data-tab="4"><span>5</span>Modificaciones</button>
+      </div>
+      <button class="zoom-btn rv" data-zoom><svg class="i"><use href="#i-expand"/></svg>Ampliar</button>
+    </div>
+    <div class="flow-wrap">
+      <div class="tab-panel on" data-panel="0"><p class="flow-sub"><b>Solicitud, aprobación y admisión.</b> La solicitud incorpora información acumulada: plano conforme y datos pendientes de Presupuestos.</p><div class="flow" data-flow="C1"></div></div>
+      <div class="tab-panel" data-panel="1"><p class="flow-sub"><b>Asignación, metrados y partidas.</b> La asignación la coordina Planner; las jefaturas designan personal. El avance paralelo converge antes de consolidar.</p><div class="flow" data-flow="C2"></div></div>
+      <div class="tab-panel" data-panel="2"><p class="flow-sub"><b>Entrega del presupuesto y presentación.</b> Comercial debe dar conformidad al presupuesto antes de que Arquitectura prepare la presentación final.</p><div class="flow" data-flow="C3"></div></div>
+      <div class="tab-panel" data-panel="3"><p class="flow-sub"><b>Oferta al cliente y resultado.</b> Comercial envía la propuesta y mantiene el seguimiento; las modificaciones activan un nuevo ciclo.</p><div class="flow" data-flow="C4"></div></div>
+      <div class="tab-panel" data-panel="4"><p class="flow-sub"><b>Tres rutas de modificación del cliente.</b> Las rutas se separan en una sola decisión; tras cada ajuste se revalida y se vuelve a presentar.</p><div class="flow" data-flow="C5"></div></div>
+    </div>
+  </section>
+
+  <!-- FC.06 -->
+  <section class="slide" id="fc-06" data-block="2" data-code="FC.06" data-title="Del lead a la oportunidad">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">FC.06</span>Flujo comercial</span>
+      <h2 class="h2 rv">Del lead <em>a la oportunidad</em></h2>
+    </div>
+    <div class="bx fc06">
+      <div class="conv">
+        <div class="cn rv"><span class="cn-c"><svg class="i"><use href="#i-user"/></svg></span><b>Lead</b><small>Primer contacto y necesidad preliminar registrados.</small></div>
+        <svg class="i cn-ar rv"><use href="#i-arrow"/></svg>
+        <div class="cn hi rv"><span class="cn-c"><svg class="i"><use href="#i-file"/></svg></span><b>Matriz de bases</b><small>Sustenta la solicitud de conversión.</small></div>
+        <svg class="i cn-ar rv"><use href="#i-arrow"/></svg>
+        <div class="cn rv"><span class="cn-c"><svg class="i"><use href="#i-calendar"/></svg></span><b>Validación del Planner</b><small>Revisa la calificación y su trazabilidad.</small></div>
+        <svg class="i cn-ar rv"><use href="#i-arrow"/></svg>
+        <div class="cn rv"><span class="cn-c"><svg class="i"><use href="#i-shield"/></svg></span><b>Aprobación de Gerencia</b><small>Autoriza la conversión.</small></div>
+        <svg class="i cn-ar rv"><use href="#i-arrow"/></svg>
+        <div class="cn end rv"><span class="cn-c"><svg class="i"><use href="#i-hash"/></svg></span><b>Oportunidad</b><small>Creada con ID en plataforma.</small></div>
+      </div>
+      <div class="fc06-b">
+        <div class="mtx rv l">
+          <!-- Espacio para insertar la matriz oficial de bases: reemplazar .mtx-doc por <img src="img/matriz-bases.png" alt="Matriz de bases"> -->
+          <div class="mtx-doc slot-doc" data-slot="matriz-bases">
+            <div class="mtx-h"><svg class="i"><use href="#i-file"/></svg>Matriz de bases</div>
+            <div class="mtx-rows"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <p>Completamos la matriz con los campos definidos oficialmente. <strong>Sin bases, no hay conversión.</strong></p>
+        </div>
+        <div class="dec rv r">
+          <div class="dec-q">¿Se aprueba?</div>
+          <div class="dec-o no"><b>No</b><span>El lead permanece en seguimiento y Comercial subsana.</span></div>
+          <div class="dec-o yes"><b>Sí</b><span>Se autoriza la conversión y se crea la oportunidad con ID.</span></div>
+          <p class="dec-m">Ninguna solicitud técnica inicia sin autorización.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FC.07 · PROTAGONISTA -->
+  <section class="slide hero" id="fc-07" data-block="2" data-code="FC.07" data-title="Formalización y trazabilidad">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">FC.07</span>Formalización y trazabilidad</span>
+      <h2 class="h2 rv">Toda solicitud tiene <em>tres componentes</em></h2>
+    </div>
+    <div class="bx fc07">
+      <div class="eq">
+        <div class="eq-t rv s"><span class="eq-ic"><svg class="i"><use href="#i-mail"/></svg></span><b>CORREO</b><small>Comunica y formaliza la solicitud.</small></div>
+        <span class="eq-op rv">+</span>
+        <div class="eq-t rv s"><span class="eq-ic"><svg class="i"><use href="#i-hash"/></svg></span><b>ID DEL LEAD</b><small>Identifica el proyecto registrado en plataforma.</small></div>
+        <span class="eq-op rv">+</span>
+        <div class="eq-t rv s"><span class="eq-ic"><svg class="i"><use href="#i-clip"/></svg></span><b>ADJUNTOS</b><small>Sustento: plantillas, planos y documentación.</small></div>
+      </div>
+      <p class="eq-msg rv">Toda solicitud debe estar <span class="w1">formalizada</span>, <span class="w2">identificada</span> y <span class="w3">sustentada</span>.</p>
+    </div>
+  </section>
+
+  <!-- FC.08 -->
+  <section class="slide" id="fc-08" data-block="2" data-code="FC.08" data-title="Responsabilidades">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">FC.08</span>Flujo comercial</span>
+      <h2 class="h2 rv">Responsabilidades <em>a lo largo del flujo</em></h2>
+    </div>
+    <div class="bx fc08">
+      <div class="stg rv"><span></span><span>Flujo A<small>Calificación</small></span><span>Flujo B<small>Arquitectura y plano</small></span><span>Flujo C<small>Presupuesto y cierre</small></span></div>
+      <div class="lay com rv l">
+        <div class="lay-h"><svg class="i"><use href="#i-briefcase"/></svg><b>Comercial</b></div>
+        <div class="lay-b"><strong>Lidera la oportunidad y coordina los equipos.</strong><span>Solicita, completa, da conformidad, presenta y hace seguimiento con el cliente.</span></div>
+      </div>
+      <div class="lay pla rv l">
+        <div class="lay-h"><svg class="i"><use href="#i-calendar"/></svg><b>Planner</b></div>
+        <div class="lay-b"><strong>Seguimiento transversal al cumplimiento del proceso, fechas y entregables.</strong><span>Requisitos, asignaciones, plazos, bloqueos, versiones y correos.</span></div>
+        <div class="lay-trace" aria-hidden="true"></div>
+      </div>
+      <div class="lay ger rv l">
+        <div class="lay-h"><svg class="i"><use href="#i-shield"/></svg><b>Gerencia</b></div>
+        <div class="lay-b"><strong>Brinda soporte y validación.</strong><span>Valida solicitudes y aprueba la conversión de leads.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FC.09 -->
+  <section class="slide" id="fc-09" data-block="2" data-code="FC.09" data-title="Debate y ajustes">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">FC.09</span>Debate y ajustes</span>
+      <h2 class="h2 rv">Revisemos el flujo <em>desde Comercial</em></h2>
+    </div>
+    <div class="bx board" data-store="ws01-fc09">
+      <div class="bcol mantener rv" data-col="mantener">
+        <div class="bcol-h"><span><svg class="i"><use href="#i-check"/></svg></span><div><b>Mantener</b><small>Lo que funciona y sostenemos.</small></div></div>
+        <div class="notes"></div>
+        <button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button>
+      </div>
+      <div class="bcol modificar rv" data-col="modificar">
+        <div class="bcol-h"><span><svg class="i"><use href="#i-refresh"/></svg></span><div><b>Modificar</b><small>Lo que proponemos cambiar.</small></div></div>
+        <div class="notes"></div>
+        <button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button>
+      </div>
+      <div class="bcol aclarar rv" data-col="aclarar">
+        <div class="bcol-h"><span><svg class="i"><use href="#i-help"/></svg></span><div><b>Aclarar</b><small>Lo que necesita mayor precisión.</small></div></div>
+        <div class="notes"></div>
+        <button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button>
+      </div>
+      <p class="board-q rv"><span>¿Qué hacemos hoy?</span><span>¿Qué cambiaríamos?</span><span>¿Quién responde?</span></p>
+    </div>
+  </section>
+
+  <!-- FC.10 -->
+  <section class="slide" id="fc-10" data-block="2" data-code="FC.10" data-title="Acuerdos y pendientes">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">FC.10</span>Acuerdos y pendientes</span>
+      <h2 class="h2 rv">Lo que decidimos hoy <em>y lo que llevamos al WS02</em></h2>
+    </div>
+    <div class="bx board two" data-store="ws01-fc10">
+      <div class="bcol acuerdos rv l" data-col="acuerdos">
+        <div class="bcol-h"><span><svg class="i"><use href="#i-check"/></svg></span><div><b>Acuerdos internos de Comercial</b><small>Lo que decidimos y aplicamos desde ya.</small></div></div>
+        <div class="notes numbered"></div>
+        <div class="bcol-f"><button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button><button class="pull" data-from="ws01-fc09" data-cols="mantener modificar"><svg class="i"><use href="#i-download"/></svg>Traer de Mantener y Modificar</button></div>
+      </div>
+      <div class="bridge rv"><svg class="i"><use href="#i-arrow"/></svg><span>WS02</span><small>Áreas técnicas</small></div>
+      <div class="bcol ws02 rv r" data-col="ws02">
+        <div class="bcol-h"><span><svg class="i"><use href="#i-flag"/></svg></span><div><b>Pendientes para el WS02</b><small>Puntos a debatir con Arquitectura, Ingeniería y Presupuestos.</small></div></div>
+        <div class="notes numbered"></div>
+        <div class="bcol-f"><button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button><button class="pull" data-from="ws01-fc09" data-cols="aclarar"><svg class="i"><use href="#i-download"/></svg>Traer de Aclarar</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       BLOQUE 03 — CONVERSACIÓN ESTRATÉGICA DE VENTAS
+       (Segunda corrida: insertar las vistas del bloque después del divisor)
+       ====================================================================== -->
+  <section class="slide dark divider" id="b3" data-block="3" data-code="Bloque 03" data-title="Conversación estratégica de ventas">
+    <div class="dv-photo slot-photo" data-slot="foto-bloque-03"><img src="img/fotos/conversacion.jpg" alt=""></div>
+    <div class="dv-num" aria-hidden="true">03</div>
+    <div class="dv-body">
+      <p class="dv-eyebrow rv">Bloque 03</p>
+      <h2 class="dv-title rv">Conversación<br><span>estratégica</span> de ventas</h2>
+      <p class="dv-text rv">Cómo conversamos con el cliente para entender, generar valor y avanzar hacia el cierre.</p>
+      <div class="dv-hosts rv"><div><img src="img/equipo/misael.jpg" alt=""><span><small>Lidera</small><b>Misael Estrada</b></span></div><div><img src="img/equipo/valeria.jpg" alt=""><span><small>Modera</small><b>Valeria Rodríguez</b></span></div></div>
+    </div>
+  </section>
+  <!-- @@BLOQUE-03 -->
+
+  <!-- VC.01 -->
+  <section class="slide hero" id="vc-01" data-block="3" data-code="VC.01" data-title="¿Cómo estamos vendiendo?">
+    <svg class="hero-flake" viewBox="-160 -160 320 320" aria-hidden="true"><use href="#i-chat" x="-150" y="-150" width="300" height="300"/></svg>
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.01</span>Conversación estratégica de ventas</span>
+      <h2 class="h2 rv">¿Cómo <em>estamos vendiendo</em>?</h2>
+    </div>
+    <div class="bx vc01">
+      <div class="vc01-q ph step" style="--img:url(../img/fotos/equipos.jpg)"><span class="vc01-n">01</span><h3>¿A quién le vendemos?</h3><p>Pensemos en nuestros últimos clientes: <b>¿quién nos buscó, quién decidió y quién pagó?</b></p></div>
+      <div class="vc01-q ph step" style="--img:url(../img/fotos/tuneles.jpg)"><span class="vc01-n">02</span><h3>¿Qué problema solucionamos?</h3><p>Más allá del equipo o la cámara: <b>¿qué dejó de preocuparle al cliente gracias a nosotros?</b></p></div>
+      <div class="vc01-q ph step" style="--img:url(../img/fotos/campo.jpg)"><span class="vc01-n">03</span><h3>¿Qué nos hace diferentes?</h3><p>Si el cliente tuviera que explicarlo en una frase, <b>¿qué diría de Friopacking?</b></p></div>
+    </div>
+    <div class="band vc-band rv"><svg class="i"><use href="#i-ear"/></svg>Antes de hablar de técnicas, <span>&nbsp;escuchémonos: cada respuesta es una experiencia del equipo.</span></div>
+  </section>
+
+  <!-- VC.02 -->
+  <section class="slide" id="vc-02" data-block="3" data-code="VC.02" data-title="Nuestro perfil comercial">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.02</span>Conversación estratégica de ventas</span>
+      <h2 class="h2 rv">Nuestro perfil comercial: <em>de vender a asesorar</em></h2>
+    </div>
+    <div class="bx vc02">
+      <div class="pf tr rv l">
+        <div class="pf-h"><small>Modelo</small><b>Vendedor tradicional</b></div>
+        <div class="pf-col">
+          <div class="pf-seg" style="flex:10"><b>10%</b><span>Relación</span></div>
+          <div class="pf-seg" style="flex:20"><b>20%</b><span>Necesidades</span></div>
+          <div class="pf-seg" style="flex:30"><b>30%</b><span>Presentación del producto</span></div>
+          <div class="pf-seg" style="flex:40"><b>40%</b><span>Cierre y presión</span></div>
+        </div>
+        <p class="pf-foot">Habla del producto <b>y empuja el cierre.</b></p>
+      </div>
+      <div class="pf cs rv s">
+        <div class="pf-h"><small>Nuestro modelo</small><b><em>Vendedor consultivo</em></b></div>
+        <div class="pf-col">
+          <div class="pf-seg" style="flex:40"><b>40%</b><span>Confianza</span></div>
+          <div class="pf-seg" style="flex:30"><b>30%</b><span>Identificación de necesidades y problemas</span></div>
+          <div class="pf-seg" style="flex:20"><b>20%</b><span>Soluciones</span></div>
+          <div class="pf-seg" style="flex:12"><b>10%</b><span>Objeciones y cierre</span></div>
+        </div>
+        <p class="pf-foot">Cuando construimos confianza y entendemos el problema, <b>el cierre llega como consecuencia.</b></p>
+      </div>
+      <div class="err rv r">
+        <div class="err-h"><svg class="i"><use href="#i-alert"/></svg>Errores comerciales frecuentes</div>
+        <p class="err-q">¿Cuál nos ha pasado alguna vez?</p>
+        <ul>
+          <li><i>01</i>Hablamos más de lo que escuchamos.</li>
+          <li><i>02</i>Presentamos la solución antes de entender el problema.</li>
+          <li><i>03</i>Cotizamos sin conocer a quien decide.</li>
+          <li><i>04</i>Defendemos el precio en lugar del valor.</li>
+          <li><i>05</i>Salimos de la reunión sin un siguiente paso.</li>
+          <li><i>06</i>Dejamos enfriar el seguimiento.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.03 -->
+  <section class="slide dark phbg" style="--img:url(../img/fotos/feria-trux.jpg)" id="vc-03" data-block="3" data-code="VC.03" data-title="El proceso de la venta consultiva">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.03</span>Conversación estratégica de ventas</span>
+      <h2 class="h2 rv">El proceso de la <em>venta consultiva</em></h2>
+    </div>
+    <div class="bx vc03">
+      <div class="aida">
+        <div class="ai-row rv l"><span class="ai-l">A</span><span class="ai-t"><b>Atención</b><span>Contacto y presentación: abrimos la puerta.</span></span><span class="ai-ref"><strong>30</strong>cuentas</span></div>
+        <div class="ai-row rv l"><span class="ai-l">I</span><span class="ai-t"><b>Interés</b><span>Sondeo: preguntamos y escuchamos.</span></span><span class="ai-ref"><strong>10</strong>visitas</span></div>
+        <div class="ai-row rv l"><span class="ai-l">D</span><span class="ai-t"><b>Deseo</b><span>Argumentos y apoyo técnico.</span></span><span class="ai-ref"><strong>4</strong>oportunidades</span></div>
+        <div class="ai-row rv l"><span class="ai-l">A</span><span class="ai-t"><b>Acción</b><span>Objeciones y cierre.</span></span><span class="ai-ref"><strong>1.5</strong>ventas</span></div>
+        <p class="ai-note rv">Proporción de referencia del Taller de Negociación y Ventas 2024.</p>
+      </div>
+      <div class="cvc">
+        <div class="cvc-i rv r"><span class="ic"><svg class="i"><use href="#i-heart"/></svg></span><div><small>Atención · Interés</small><b>Confianza</b><span>Nos ganamos el derecho a preguntar.</span></div></div>
+        <div class="cvc-i rv r"><span class="ic"><svg class="i"><use href="#i-sparkles"/></svg></span><div><small>Interés · Deseo</small><b>Valor</b><span>El cliente ve su problema resuelto, no un equipo.</span></div></div>
+        <div class="cvc-i rv r"><span class="ic"><svg class="i"><use href="#i-flag"/></svg></span><div><small>Acción</small><b>Cierre</b><span>Acordamos un compromiso concreto.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.04 -->
+  <section class="slide" id="vc-04" data-block="3" data-code="VC.04" data-title="¿Con quién estamos hablando? Matriz DAN">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.04</span>Matriz DAN</span>
+      <h2 class="h2 rv">¿Con quién <em>estamos hablando</em>?</h2>
+    </div>
+    <div class="bx vc04" data-picker>
+      <div class="dan">
+        <div class="dan-i rv"><b>D</b><div><strong>Dinero</strong><span>¿Quién controla o aprueba la inversión?</span></div></div>
+        <div class="dan-i rv"><b>A</b><div><strong>Autoridad</strong><span>¿Quién tiene el poder de decisión?</span></div></div>
+        <div class="dan-i rv"><b>N</b><div><strong>Necesidad</strong><span>¿Quién necesita resolver el problema?</span></div></div>
+      </div>
+      <div class="pimw rv l">
+        <div class="pim">
+          <div class="pim-c">Mantener satisfecho<small>Alto poder · menor interés</small></div>
+          <div class="pim-c hot">Gestionar de cerca<small>Alto poder · alto interés</small></div>
+          <div class="pim-c">Monitorear<small>Menor poder · menor interés</small></div>
+          <div class="pim-c">Mantener informado<small>Menor poder · alto interés</small></div>
+          <span class="pim-dot" data-k="ger" style="left:64%;top:30%">Gerencia</span>
+          <span class="pim-dot" data-k="pro" style="left:86%;top:42%">Proyectos</span>
+          <span class="pim-dot" data-k="fin" style="left:24%;top:34%">Finanzas</span>
+          <span class="pim-dot" data-k="ope" style="left:72%;top:73%">Operaciones</span>
+          <span class="pim-dot" data-k="cal" style="left:58%;top:90%">Calidad</span>
+          <span class="pim-dot" data-k="man" style="left:86%;top:86%">Mantenimiento</span>
+        </div>
+        <span class="pim-ax y">Poder de decisión ↑</span>
+        <span class="pim-ax x">Interés en la solución →</span>
+      </div>
+      <div class="roles rv r">
+        <p class="roles-t">Adaptemos nuestro discurso</p>
+        <div class="roles-pk">
+          <button data-pk="ger" data-k="ger">Gerencia</button>
+          <button data-pk="fin" data-k="fin">Finanzas</button>
+          <button data-pk="ope" data-k="ope">Operaciones</button>
+          <button data-pk="man" data-k="man">Mantenimiento</button>
+          <button data-pk="cal" data-k="cal">Calidad</button>
+          <button data-pk="pro" data-k="pro">Proyectos</button>
+        </div>
+        <div class="role-card empty">Elijamos un interlocutor para ver qué le importa y cómo le hablamos.</div>
+        <div class="role-card" data-k="ger"><h4>Gerencia <em>D</em><em>A</em></h4><div class="role-kv"><b>Le importa</b><span>Rentabilidad, crecimiento y riesgo del negocio.</span><b>Le hablamos de</b><span>Impacto en la operación, retorno y respaldo de quien ejecuta.</span><b>Evitamos</b><span>Detalles técnicos sin conexión con el negocio.</span></div></div>
+        <div class="role-card" data-k="fin"><h4>Finanzas <em>D</em></h4><div class="role-kv"><b>Le importa</b><span>Inversión, flujo de caja, costo total y retorno.</span><b>Le hablamos de</b><span>CAPEX y OPEX, ejecución por fases y condiciones de pago.</span><b>Evitamos</b><span>Cifras sin sustento ni comparación de alternativas.</span></div></div>
+        <div class="role-card" data-k="ope"><h4>Operaciones <em>N</em></h4><div class="role-kv"><b>Le importa</b><span>Capacidad, continuidad y productividad en campaña.</span><b>Le hablamos de</b><span>Flujo del proceso, picos de producción y tiempos de enfriamiento.</span><b>Evitamos</b><span>Soluciones que detengan la operación.</span></div></div>
+        <div class="role-card" data-k="man"><h4>Mantenimiento <em>N</em></h4><div class="role-kv"><b>Le importa</b><span>Confiabilidad, repuestos y facilidad de mantener.</span><b>Le hablamos de</b><span>Equipos, accesibilidad, soporte y servicio posventa.</span><b>Evitamos</b><span>Tecnologías que no podrá operar o mantener.</span></div></div>
+        <div class="role-card" data-k="cal"><h4>Calidad <em>N</em></h4><div class="role-kv"><b>Le importa</b><span>Temperatura, inocuidad, trazabilidad y certificaciones.</span><b>Le hablamos de</b><span>Control, registro de temperaturas y cumplimiento normativo.</span><b>Evitamos</b><span>Promesas sin respaldo técnico.</span></div></div>
+        <div class="role-card" data-k="pro"><h4>Proyectos <em>A</em><em>N</em></h4><div class="role-kv"><b>Le importa</b><span>Alcance, plazos, interfaces y ejecución.</span><b>Le hablamos de</b><span>Cronograma, coordinación entre especialidades y riesgos de obra.</span><b>Evitamos</b><span>Alcances ambiguos o entregables sin definir.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.05 · PROTAGONISTA -->
+  <section class="slide hero" id="vc-05" data-block="3" data-code="VC.05" data-title="El arte de preguntar: metodología SPIN">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.05</span>Metodología SPIN</span>
+      <h2 class="h2 rv">El arte de <em>preguntar</em></h2>
+    </div>
+    <div class="bx vc05">
+      <div class="spin-rail rv"><span>Contexto</span><svg class="i"><use href="#i-arrow"/></svg><span>Dolor</span><svg class="i"><use href="#i-arrow"/></svg><span>Consecuencia</span><svg class="i"><use href="#i-arrow"/></svg><span>Valor</span></div>
+      <div class="tabs rv" data-steps>
+        <button class="on" data-tab="0"><span>S</span>Situación</button>
+        <button data-tab="1"><span>P</span>Problema</button>
+        <button data-tab="2"><span>I</span>Implicación</button>
+        <button data-tab="3"><span>N</span>Necesidad de solución</button>
+      </div>
+      <div class="tab-panel on" data-panel="0">
+        <div class="spin-big" style="--img:url(../img/fotos/planta.jpg)"><span class="lt">S</span><small>Situación</small><h3>Comprender el contexto</h3><p>Conocemos su operación antes de proponer. También nos ayuda a romper el hielo.</p><span class="goal"><svg class="i"><use href="#i-search"/></svg>Entender cómo opera hoy</span></div>
+        <div class="spin-qs"><small>Preguntas para refrigeración industrial</small>
+          <div class="spin-q">¿Cómo es hoy su proceso, desde la recepción hasta el despacho?</div>
+          <div class="spin-q">¿Qué volumen manejan en el pico de campaña?</div>
+          <div class="spin-q">¿Qué infraestructura de frío tienen y cuántos años tiene?</div>
+          <div class="spin-q">¿Tercerizan hoy parte del servicio de frío?</div>
+        </div>
+      </div>
+      <div class="tab-panel" data-panel="1">
+        <div class="spin-big" style="--img:url(../img/fotos/procesos.jpg)"><span class="lt">P</span><small>Problema</small><h3>Identificar necesidades</h3><p>Buscamos las necesidades no cubiertas que nuestra solución puede resolver.</p><span class="goal"><svg class="i"><use href="#i-target"/></svg>Encontrar el punto de dolor</span></div>
+        <div class="spin-qs"><small>Preguntas para refrigeración industrial</small>
+          <div class="spin-q">¿En qué etapa se forman cuellos de botella: túneles, cámaras o despacho?</div>
+          <div class="spin-q">¿Tienen rechazos o reclamos por temperatura o deshidratación?</div>
+          <div class="spin-q">¿Cómo se comportan sus costos de energía y mantenimiento?</div>
+          <div class="spin-q">¿Qué ocurre cuando un equipo falla en plena campaña?</div>
+        </div>
+      </div>
+      <div class="tab-panel" data-panel="2">
+        <div class="spin-big" style="--img:url(../img/fotos/camaras-pt.jpg)"><span class="lt">I</span><small>Implicación</small><h3>Descubrir las consecuencias</h3><p>Ayudamos al cliente a dimensionar lo que le cuesta no resolver el problema.</p><span class="goal"><svg class="i"><use href="#i-alert"/></svg>Hacer visible el impacto</span></div>
+        <div class="spin-qs"><small>Preguntas para refrigeración industrial</small>
+          <div class="spin-q">¿Cómo afecta a la calidad de su producto un enfriamiento más lento?</div>
+          <div class="spin-q">¿Cuánto le costaría seguir tercerizando frío si crece su producción?</div>
+          <div class="spin-q">¿Qué arriesga comercialmente si no llega a la capacidad requerida?</div>
+          <div class="spin-q">¿Cómo impacta una parada no programada en sus despachos?</div>
+        </div>
+      </div>
+      <div class="tab-panel" data-panel="3">
+        <div class="spin-big" style="--img:url(../img/fotos/tunel.jpg)"><span class="lt">N</span><small>Necesidad de solución</small><h3>Identificar el valor esperado</h3><p>El cliente expresa, con sus palabras, el beneficio que busca. Ahí está nuestra propuesta.</p><span class="goal"><svg class="i"><use href="#i-sparkles"/></svg>Que el cliente vea el valor</span></div>
+        <div class="spin-qs"><small>Preguntas para refrigeración industrial</small>
+          <div class="spin-q">Si redujéramos el tiempo de enfriamiento, ¿qué ganaría en calidad y en costo?</div>
+          <div class="spin-q">¿Qué valor tendría ampliar capacidad por fases, sin detener la operación?</div>
+          <div class="spin-q">¿Cuánto le aportaría una solución con menor consumo energético?</div>
+          <div class="spin-q">¿Qué necesitaría ver para tomar la decisión?</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.06 -->
+  <section class="slide" id="vc-06" data-block="3" data-code="VC.06" data-title="Construyamos mejores preguntas">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.06</span>Preguntas SPIN por sector</span>
+      <h2 class="h2 rv">Construyamos <em>mejores preguntas</em></h2>
+    </div>
+    <div class="bx vc06">
+      <div class="tabs rv">
+        <button class="on" data-tab="0"><svg class="i"><use href="#i-sprout"/></svg>Agroexportación</button>
+        <button data-tab="1"><svg class="i"><use href="#i-truck"/></svg>Centros logísticos</button>
+        <button data-tab="2"><svg class="i"><use href="#i-thermo"/></svg>Cárnicos y avícolas</button>
+        <button data-tab="3"><svg class="i"><use href="#i-drop"/></svg>Lácteos y bebidas</button>
+        <button data-tab="4"><svg class="i"><use href="#i-factory"/></svg>Otras industrias</button>
+      </div>
+      <div class="tab-panel on" data-panel="0">
+        <div class="sq-grid">
+          <div class="sq-ph" style="--img:url(../img/fotos/arandanos.jpg)"><b>Agroexportación</b></div>
+          <div class="sq"><b>S</b><small>Situación</small><p>¿Cuántas toneladas por día procesan en el pico de campaña y con qué productos?</p></div>
+          <div class="sq"><b>P</b><small>Problema</small><p>¿En qué momento la fruta espera frío más de lo que debería?</p></div>
+          <div class="sq"><b>I</b><small>Implicación</small><p>¿Cuánta vida poscosecha o precio pierde un lote que espera?</p></div>
+          <div class="sq"><b>N</b><small>Necesidad</small><p>¿Qué significaría para su campaña enfriar más rápido y despachar a tiempo?</p></div>
+        </div>
+        <div class="sq-own"><span><svg class="i"><use href="#i-pencil"/></svg>Nuestra pregunta</span><div data-edit="vc06-agro" data-ph="¿Qué pregunta agregaríamos desde nuestra experiencia en el sector?"></div></div>
+      </div>
+      <div class="tab-panel" data-panel="1">
+        <div class="sq-grid">
+          <div class="sq-ph" style="--img:url(../img/fotos/centro-logistico.jpg)"><b>Centros logísticos</b></div>
+          <div class="sq"><b>S</b><small>Situación</small><p>¿Cuántas posiciones y qué rangos de temperatura manejan hoy?</p></div>
+          <div class="sq"><b>P</b><small>Problema</small><p>¿Tienen congestión en andenes o variaciones de temperatura al cargar?</p></div>
+          <div class="sq"><b>I</b><small>Implicación</small><p>¿Qué costo tiene para ustedes un reclamo por ruptura de la cadena de frío?</p></div>
+          <div class="sq"><b>N</b><small>Necesidad</small><p>¿Qué valor tendría crecer en posiciones sin detener la operación?</p></div>
+        </div>
+        <div class="sq-own"><span><svg class="i"><use href="#i-pencil"/></svg>Nuestra pregunta</span><div data-edit="vc06-log" data-ph="¿Qué pregunta agregaríamos desde nuestra experiencia en el sector?"></div></div>
+      </div>
+      <div class="tab-panel" data-panel="2">
+        <div class="sq-grid">
+          <div class="sq-ph" style="--img:url(../img/fotos/puertas.jpg)"><b>Cárnicos y avícolas</b></div>
+          <div class="sq"><b>S</b><small>Situación</small><p>¿Cómo es su flujo de beneficio, enfriamiento y congelado?</p></div>
+          <div class="sq"><b>P</b><small>Problema</small><p>¿Cumplen hoy los tiempos de enfriamiento que exige su proceso?</p></div>
+          <div class="sq"><b>I</b><small>Implicación</small><p>¿Qué riesgo sanitario o de merma implica no cumplirlos?</p></div>
+          <div class="sq"><b>N</b><small>Necesidad</small><p>¿Qué ganarían con un sistema que asegure temperatura y trazabilidad?</p></div>
+        </div>
+        <div class="sq-own"><span><svg class="i"><use href="#i-pencil"/></svg>Nuestra pregunta</span><div data-edit="vc06-car" data-ph="¿Qué pregunta agregaríamos desde nuestra experiencia en el sector?"></div></div>
+      </div>
+      <div class="tab-panel" data-panel="3">
+        <div class="sq-grid">
+          <div class="sq-ph" style="--img:url(../img/fotos/logistica.jpg)"><b>Lácteos y bebidas</b></div>
+          <div class="sq"><b>S</b><small>Situación</small><p>¿En qué etapas requieren frío: proceso, almacenamiento o despacho?</p></div>
+          <div class="sq"><b>P</b><small>Problema</small><p>¿Hay picos de demanda que superan su capacidad de enfriamiento?</p></div>
+          <div class="sq"><b>I</b><small>Implicación</small><p>¿Cómo impacta en la vida útil del producto o en las devoluciones?</p></div>
+          <div class="sq"><b>N</b><small>Necesidad</small><p>¿Qué valor tendría una solución más eficiente en energía y agua?</p></div>
+        </div>
+        <div class="sq-own"><span><svg class="i"><use href="#i-pencil"/></svg>Nuestra pregunta</span><div data-edit="vc06-lac" data-ph="¿Qué pregunta agregaríamos desde nuestra experiencia en el sector?"></div></div>
+      </div>
+      <div class="tab-panel" data-panel="4">
+        <div class="sq-grid">
+          <div class="sq-ph" style="--img:url(../img/fotos/industria.jpg)"><b>Otras industrias</b></div>
+          <div class="sq"><b>S</b><small>Situación</small><p>¿En qué parte de su proceso la temperatura es crítica?</p></div>
+          <div class="sq"><b>P</b><small>Problema</small><p>¿Qué problemas operativos les genera hoy el control de temperatura?</p></div>
+          <div class="sq"><b>I</b><small>Implicación</small><p>¿Cómo afecta a su productividad, calidad o seguridad?</p></div>
+          <div class="sq"><b>N</b><small>Necesidad</small><p>¿Qué resultado esperarían de una solución bien dimensionada?</p></div>
+        </div>
+        <div class="sq-own"><span><svg class="i"><use href="#i-pencil"/></svg>Nuestra pregunta</span><div data-edit="vc06-otr" data-ph="¿Qué pregunta agregaríamos desde nuestra experiencia en el sector?"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.07 -->
+  <section class="slide hero" id="vc-07" data-block="3" data-code="VC.07" data-title="¿Qué motiva al cliente a comprarnos?">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.07</span>Motivaciones de compra</span>
+      <h2 class="h2 rv">¿Qué motiva al cliente <em>a comprarnos</em>?</h2>
+    </div>
+    <div class="bx" data-picker>
+      <div class="mot">
+        <div class="mot-core rv s" style="--img:url(../img/fotos/visita-equipo.jpg)">
+          <div class="df"><small>Cada cliente es distinto</small><h3>¿Qué valora este cliente?</h3><p>Identifiquémoslo y adaptemos nuestra propuesta a lo que realmente le importa.</p></div>
+          <div class="mc" data-k="din"><small>Motivación</small><h3>Dinero</h3><dl><dt>Cómo lo identificamos</dt><dd>Pregunta por costo total, retorno y consumo energético.</dd><dt>Cómo adaptamos la propuesta</dt><dd>Mostramos ahorro, fases de inversión y costo de operación.</dd></dl></div>
+          <div class="mc" data-k="tie"><small>Motivación</small><h3>Tiempo</h3><dl><dt>Cómo lo identificamos</dt><dd>Su campaña tiene fecha y no puede esperar.</dd><dt>Cómo adaptamos la propuesta</dt><dd>Cronograma claro, hitos y entregas por etapas.</dd></dl></div>
+          <div class="mc" data-k="cal"><small>Motivación</small><h3>Calidad</h3><dl><dt>Cómo lo identificamos</dt><dd>Habla de rechazos, temperatura y exigencias del mercado.</dd><dt>Cómo adaptamos la propuesta</dt><dd>Desempeño técnico, control y cuidado del producto.</dd></dl></div>
+          <div class="mc" data-k="seg"><small>Motivación</small><h3>Seguridad</h3><dl><dt>Cómo lo identificamos</dt><dd>Le preocupan las paradas, la normativa y los riesgos.</dd><dt>Cómo adaptamos la propuesta</dt><dd>Respaldo, redundancia, cumplimiento y servicio posventa.</dd></dl></div>
+          <div class="mc" data-k="cre"><small>Motivación</small><h3>Crecimiento</h3><dl><dt>Cómo lo identificamos</dt><dd>Proyecta más hectáreas, clientes o mercados.</dd><dt>Cómo adaptamos la propuesta</dt><dd>Soluciones escalables y ampliaciones planificadas.</dd></dl></div>
+          <div class="mc" data-k="con"><small>Motivación</small><h3>Confianza</h3><dl><dt>Cómo lo identificamos</dt><dd>Valora la relación, la experiencia y las referencias.</dd><dt>Cómo adaptamos la propuesta</dt><dd>Casos de éxito, visitas a obras y un equipo cercano.</dd></dl></div>
+        </div>
+        <button class="mot-i p1 rv l" data-pk="din" data-k="din"><span class="ic"><svg class="i"><use href="#i-dollar"/></svg></span><span><b>Dinero</b><span>Retorno, costo total y eficiencia.</span></span></button>
+        <button class="mot-i p2 rv l" data-pk="tie" data-k="tie"><span class="ic"><svg class="i"><use href="#i-clock"/></svg></span><span><b>Tiempo</b><span>Plazos y llegar a la campaña.</span></span></button>
+        <button class="mot-i p3 rv l" data-pk="cal" data-k="cal"><span class="ic"><svg class="i"><use href="#i-award"/></svg></span><span><b>Calidad</b><span>Producto y desempeño.</span></span></button>
+        <button class="mot-i p4 rv r" data-pk="seg" data-k="seg"><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><span><b>Seguridad</b><span>Continuidad y cumplimiento.</span></span></button>
+        <button class="mot-i p5 rv r" data-pk="cre" data-k="cre"><span class="ic"><svg class="i"><use href="#i-trend"/></svg></span><span><b>Crecimiento</b><span>Capacidad futura y escala.</span></span></button>
+        <button class="mot-i p6 rv r" data-pk="con" data-k="con"><span class="ic"><svg class="i"><use href="#i-heart"/></svg></span><span><b>Confianza</b><span>Experiencia y relación.</span></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.08 -->
+  <section class="slide" id="vc-08" data-block="3" data-code="VC.08" data-title="¿Cómo argumentamos nuestra solución?">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.08</span>Argumentación</span>
+      <h2 class="h2 rv">¿Cómo <em>argumentamos</em> nuestra solución?</h2>
+    </div>
+    <div class="bx vc08">
+      <div class="venn rv s">
+        <div class="venn-c lg"><small>Razón</small><b>Logos</b><span>Datos, cálculos y sustento técnico.</span></div>
+        <div class="venn-c pa"><small>Emoción</small><b>Pathos</b><span>Confianza y tranquilidad para el cliente.</span></div>
+        <div class="venn-c et"><small>Credibilidad</small><b>Ethos</b><span>Experiencia, respaldo y casos de éxito.</span></div>
+        <div class="venn-core">Un argumento que convence</div>
+      </div>
+      <div class="arg">
+        <div class="arg-steps rv r">
+          <div class="arg-s"><small>01</small><b>Introducción</b><span>Recordamos su situación y el problema que nos compartió.</span><em>Su realidad</em></div>
+          <div class="arg-s"><small>02</small><b>Desarrollo</b><span>Mostramos cómo nuestra solución resuelve ese problema y con qué evidencia.</span><em>Nuestra propuesta</em></div>
+          <div class="arg-s"><small>03</small><b>Cierre</b><span>Resumimos el valor y acordamos el siguiente paso.</span><em>El compromiso</em></div>
+        </div>
+        <div class="notonly rv r" style="--img:url(../img/fotos/dialogo.jpg)">
+          <h4>Nuestra presentación es más que planos, equipos y precios</h4>
+          <div class="row"><span class="x">Planos</span><span class="x">Equipos</span><span class="x">Precio</span><svg class="i arrow"><use href="#i-arrow"/></svg><span class="y">Problema</span><span class="y">Valor</span><span class="y">Evidencia</span><span class="y">Siguiente paso</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.09 -->
+  <section class="slide dark phbg" style="--img:url(../img/fotos/visita-jhon.jpg)" id="vc-09" data-block="3" data-code="VC.09" data-title="¿Cómo respondemos a las objeciones?">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.09</span>Objeciones</span>
+      <h2 class="h2 rv">¿Cómo respondemos <em>a las objeciones</em>?</h2>
+    </div>
+    <div class="bx vc09" data-picker>
+      <div class="obj-grid">
+        <button class="obj rv" data-pk="o1" data-k="o1"><small><svg class="i"><use href="#i-msg"/></svg>Objeción 01</small>«Tu competencia me ofrece un precio menor»</button>
+        <button class="obj rv" data-pk="o2" data-k="o2"><small><svg class="i"><use href="#i-msg"/></svg>Objeción 02</small>«Todavía no tenemos presupuesto»</button>
+        <button class="obj rv" data-pk="o3" data-k="o3"><small><svg class="i"><use href="#i-msg"/></svg>Objeción 03</small>«Necesito el proyecto en menos tiempo»</button>
+        <button class="obj rv" data-pk="o4" data-k="o4"><small><svg class="i"><use href="#i-msg"/></svg>Objeción 04</small>«Ya trabajo con otro proveedor»</button>
+        <button class="obj rv" data-pk="o5" data-k="o5"><small><svg class="i"><use href="#i-msg"/></svg>Objeción 05</small>«Envíame una cotización y después conversamos»</button>
+        <button class="obj rv" data-pk="o6" data-k="o6"><small><svg class="i"><use href="#i-msg"/></svg>Objeción 06</small>«Necesito un descuento adicional»</button>
+      </div>
+      <div class="obj-panel rv r">
+        <div class="obj-empty"><svg class="i"><use href="#i-chat"/></svg><h4>Elijamos una objeción que hayamos escuchado</h4><p>No buscamos una respuesta perfecta: compartimos cómo la hemos enfrentado y qué nos funcionó.</p></div>
+        <div class="obj-a" data-k="o1"><blockquote>«Tu competencia me ofrece un precio menor»</blockquote><small>Preguntas para el debate</small><ul>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Estamos comparando el mismo alcance?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Cómo mostramos el costo total y no solo el precio inicial?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué valor nuestro todavía no ha visto el cliente?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué nos funcionó en un caso parecido?</li></ul><p class="share">¿Quién ha vivido esta situación? ¿Cómo la enfrentamos?</p></div>
+        <div class="obj-a" data-k="o2"><blockquote>«Todavía no tenemos presupuesto»</blockquote><small>Preguntas para el debate</small><ul>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Es un tema de monto, de momento o de prioridad?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Quién define el presupuesto y cuándo se aprueba?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué información necesita para sustentarlo?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Podemos plantear una solución por fases?</li></ul><p class="share">¿Quién ha vivido esta situación? ¿Cómo la enfrentamos?</p></div>
+        <div class="obj-a" data-k="o3"><blockquote>«Necesito el proyecto en menos tiempo»</blockquote><small>Preguntas para el debate</small><ul>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué fecha es realmente crítica y por qué?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué parte del alcance puede adelantarse?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué riesgos asumimos si comprometemos un plazo menor?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Con quién lo validamos antes de responder?</li></ul><p class="share">¿Quién ha vivido esta situación? ¿Cómo la enfrentamos?</p></div>
+        <div class="obj-a" data-k="o4"><blockquote>«Ya trabajo con otro proveedor»</blockquote><small>Preguntas para el debate</small><ul>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué valora de su proveedor actual?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué no le está resolviendo hoy?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Dónde podemos sumar sin reemplazarlo todo?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Cómo generamos una primera experiencia con nosotros?</li></ul><p class="share">¿Quién ha vivido esta situación? ¿Cómo la enfrentamos?</p></div>
+        <div class="obj-a" data-k="o5"><blockquote>«Envíame una cotización y después conversamos»</blockquote><small>Preguntas para el debate</small><ul>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Tenemos la información suficiente para cotizar bien?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Cómo conseguimos una reunión para entender el alcance?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Quién más participa en la decisión?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué siguiente paso acordamos antes de enviarla?</li></ul><p class="share">¿Quién ha vivido esta situación? ¿Cómo la enfrentamos?</p></div>
+        <div class="obj-a" data-k="o6"><blockquote>«Necesito un descuento adicional»</blockquote><small>Preguntas para el debate</small><ul>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué está pidiendo realmente: precio, condiciones o seguridad?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué podemos ajustar en alcance, plazo o pago antes que el precio?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Qué pedimos a cambio?</li>
+          <li><svg class="i"><use href="#i-help"/></svg>¿Cuál es nuestro límite y quién lo valida?</li></ul><p class="share">¿Quién ha vivido esta situación? ¿Cómo la enfrentamos?</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.10 -->
+  <section class="slide" id="vc-10" data-block="3" data-code="VC.10" data-title="Negociar no significa bajar el precio">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.10</span>Negociación</span>
+      <h2 class="h2 rv">Negociar <em>no significa bajar el precio</em></h2>
+    </div>
+    <div class="bx vc10">
+      <div class="neg di rv l">
+        <small>Negociación</small><h3>Distributiva</h3>
+        <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="80" fill="#E7EFFA" stroke="#C4D6EE" stroke-width="3"/><path d="M100 100 L100 20 A80 80 0 0 1 169 140 Z" fill="#E8603C" opacity=".85"/><line x1="100" y1="16" x2="100" y2="100" stroke="#fff" stroke-width="4"/><line x1="100" y1="100" x2="172" y2="142" stroke="#fff" stroke-width="4"/><text x="72" y="128" font-family="Montserrat" font-weight="800" font-size="16" fill="#2B3D58" text-anchor="middle">Cliente</text><text x="140" y="92" font-family="Montserrat" font-weight="800" font-size="14" fill="#fff" text-anchor="middle">Nosotros</text></svg>
+        <p>Repartimos un mismo pastel: lo que uno gana, el otro lo pierde. Solo se discute el precio.</p>
+        <span class="res">Ganar / perder</span>
+      </div>
+      <div class="neg in rv s">
+        <small>Negociación</small><h3>Integrativa</h3>
+        <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="rgba(63,214,203,.18)" stroke="#3FD6CB" stroke-width="3"/><circle cx="100" cy="100" r="58" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="2" stroke-dasharray="5 6"/><path d="M100 30 V10 M100 170 V190 M30 100 H10 M170 100 H190" stroke="#3FD6CB" stroke-width="3" stroke-linecap="round"/><text x="100" y="106" font-family="Montserrat" font-weight="900" font-size="20" fill="#fff" text-anchor="middle">+ valor</text></svg>
+        <p>Ampliamos el pastel: encontramos valor en las diferencias de intereses de ambas partes.</p>
+        <span class="res">Ganar / ganar</span>
+      </div>
+      <div class="ngv rv r">
+        <h4>Antes de tocar el precio, <em>exploremos otras variables</em></h4>
+        <div class="var"><span class="ic"><svg class="i"><use href="#i-layers"/></svg></span><div><b>Alcance</b><span>Qué incluimos y qué no.</span></div></div>
+        <div class="var"><span class="ic"><svg class="i"><use href="#i-dollar"/></svg></span><div><b>Condiciones de pago</b><span>Adelantos, hitos y plazos de pago.</span></div></div>
+        <div class="var"><span class="ic"><svg class="i"><use href="#i-route"/></svg></span><div><b>Ejecución por fases</b><span>Invertir según el crecimiento.</span></div></div>
+        <div class="var"><span class="ic"><svg class="i"><use href="#i-calendar"/></svg></span><div><b>Plazos</b><span>Fechas y entregas por etapas.</span></div></div>
+        <div class="var"><span class="ic"><svg class="i"><use href="#i-wrench"/></svg></span><div><b>Servicios</b><span>Mantenimiento, capacitación y posventa.</span></div></div>
+        <div class="var"><span class="ic"><svg class="i"><use href="#i-shuffle"/></svg></span><div><b>Alternativas tecnológicas</b><span>Otras soluciones para el mismo objetivo.</span></div></div>
+        <p class="lock"><svg class="i"><use href="#i-lock"/></svg>Siempre con las validaciones de Ingeniería, Presupuestos y Gerencia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.11 · CROSS SELLING · GRUPO FRIOPACKING -->
+  <section class="slide hero" id="vc-11" data-block="3" data-code="VC.11" data-title="Vendamos como Grupo: cross selling">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.11</span>Cross selling · Grupo Friopacking</span>
+      <h2 class="h2 rv">Una cuenta, <em>cinco capacidades</em></h2>
+    </div>
+    <div class="bx vcx" data-picker>
+      <div class="gx rv s">
+        <svg class="gx-lines" viewBox="0 0 860 718" aria-hidden="true">
+          <path d="M430 370 L430 95"/><path d="M430 370 L722 300"/><path d="M430 370 L612 612"/><path d="M430 370 L248 612"/><path d="M430 370 L138 300"/>
+        </svg>
+        <div class="gx-core"><img src="img/logos/grupo.png" alt="Grupo Friopacking"><b>Nuestro cliente</b><span>Una relación que el Grupo puede atender completa</span></div>
+        <button class="gx-n" data-pk="fp" data-k="fp" style="left:430px;top:95px"><img src="img/logos/friopacking.png" alt="Friopacking"><small>Refrigeración industrial</small></button>
+        <button class="gx-n" data-pk="he" data-k="he" style="left:722px;top:300px"><img src="img/logos/hermetica.png" alt="Hermética"><small>Puertas y andenes</small></button>
+        <button class="gx-n" data-pk="ft" data-k="ft" style="left:612px;top:612px"><img src="img/logos/frioteam.png" alt="Frioteam"><small>Servicio y mantenimiento</small></button>
+        <button class="gx-n" data-pk="sc" data-k="sc" style="left:248px;top:612px"><img src="img/logos/smartcold.png" alt="Smartcold"><small>Equipos de refrigeración</small></button>
+        <button class="gx-n" data-pk="fm" data-k="fm" style="left:138px;top:300px"><img src="img/logos/friomamut.png" alt="Friomamut"><small>Telemetría y monitoreo</small></button>
+      </div>
+      <div class="gx-panel rv r">
+        <div class="gx-empty">
+          <span class="gx-big">1 + 4</span>
+          <h4>Cada visita puede abrir una oportunidad para el Grupo</h4>
+          <p>Cuando entendemos la operación completa del cliente, descubrimos necesidades que otras empresas del Grupo pueden resolver.</p>
+          <p class="gx-tip"><svg class="i"><use href="#i-sparkles"/></svg>Elijamos una empresa para ver qué preguntas abren la conversación.</p>
+        </div>
+        <div class="gx-d" data-k="fp"><div class="gx-ph" style="--img:url(../img/fotos/planta.jpg)"><img src="img/logos/friopacking.png" alt=""></div><div class="gx-b"><small>Lo que sumamos</small><p>Ingeniería, procura y construcción de soluciones de frío: proyectos nuevos y ampliaciones.</p><small>Preguntas que abren la conversación</small><ul><li>¿Qué capacidad de frío necesitará en su próxima campaña?</li><li>¿Qué parte de su operación quisiera ampliar?</li></ul></div></div>
+        <div class="gx-d" data-k="he"><div class="gx-ph" style="--img:url(../img/fotos/hermetica.jpg)"><img src="img/logos/hermetica.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Puertas, cerramientos y equipamiento de andenes que cuidan la temperatura en cada acceso.</p><small>Preguntas que abren la conversación</small><ul><li>¿Cómo están hoy sus puertas y andenes de carga?</li><li>¿Pierden frío en los accesos o al despachar?</li></ul></div></div>
+        <div class="gx-d" data-k="ft"><div class="gx-ph" style="--img:url(../img/fotos/frioteam.jpg)"><img src="img/logos/frioteam.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Servicio técnico y mantenimiento para que la operación no se detenga.</p><small>Preguntas que abren la conversación</small><ul><li>¿Cómo gestionan hoy el mantenimiento de su sistema de frío?</li><li>¿Qué pasa cuando tienen una falla en plena campaña?</li></ul></div></div>
+        <div class="gx-d" data-k="sc"><div class="gx-ph" style="--img:url(../img/fotos/smartcold.jpg)"><img src="img/logos/smartcold.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Equipos de refrigeración para nuevas instalaciones, reemplazos y ampliaciones.</p><small>Preguntas que abren la conversación</small><ul><li>¿Qué equipos requieren reemplazo o más capacidad?</li><li>¿Cuánta antigüedad tienen sus equipos actuales?</li></ul></div></div>
+        <div class="gx-d" data-k="fm"><div class="gx-ph logo-only"><img src="img/logos/friomamut.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Telemetría: monitoreo en vivo de temperaturas y equipos, con alertas a tiempo.</p><small>Preguntas que abren la conversación</small><ul><li>¿Cómo monitorean hoy la temperatura de sus cámaras?</li><li>¿Se enteran a tiempo cuando algo falla fuera de horario?</li></ul></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.12 -->
+  <section class="slide" id="vc-12" data-block="3" data-code="VC.12" data-title="Prepararnos para negociar">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.12</span>Preparación</span>
+      <h2 class="h2 rv">Prepararnos <em>para negociar</em></h2>
+    </div>
+    <div class="bx vc11">
+      <div class="prep">
+        <div class="pq step"><b>01</b><h4>¿Qué queremos conseguir?</h4><span>Nuestro objetivo ideal y el mínimo aceptable.</span></div>
+        <div class="pq step"><b>02</b><h4>¿Qué quiere conseguir el cliente?</h4><span>Su interés real, no solo lo que pide.</span><span class="tag-m">Intereses</span></div>
+        <div class="pq step"><b>03</b><h4>¿Qué podemos negociar?</h4><span>Alcance, pago, fases, plazos, servicios, tecnología.</span></div>
+        <div class="pq step"><b>04</b><h4>¿Cuáles son nuestros límites?</h4><span>Margen, riesgos y validaciones internas.</span></div>
+        <div class="pq step"><b>05</b><h4>¿Qué alternativas podemos ofrecer?</h4><span>Opciones que creen valor para ambos.</span></div>
+        <div class="pq mapan step"><b>06</b><h4>¿Qué haremos si no alcanzamos un acuerdo?</h4><span>Nuestra mejor alternativa fuera de la mesa.</span><span class="tag-m">MAPAN</span></div>
+      </div>
+      <div class="ice rv r">
+        <div class="ice-box">
+          <svg viewBox="0 0 300 500" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M150 20 L195 85 L218 155 L82 155 L108 80 Z" fill="#fff" stroke="#0E4DA4" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M82 155 L218 155 L272 265 L252 395 L172 470 L80 432 L28 300 Z" fill="rgba(63,214,203,.22)" stroke="#3FD6CB" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+          <div class="ice-t top"><small>Posición</small><b>Lo que pide</b><span>«Necesito un 10% menos».</span></div>
+          <div class="ice-t bot"><small>Interés</small><b>Por qué lo pide</b><span>Presupuesto, plazo de campaña, aprobación interna… Negociemos intereses, no posiciones.</span></div>
+        </div>
+        <div class="mapan-c"><b>MAPAN<small>Mejor alternativa a un acuerdo negociado</small></b><span>Conocerla nos da claridad y tranquilidad: sabemos hasta dónde llegar.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.13 -->
+  <section class="slide" id="vc-13" data-block="3" data-code="VC.13" data-title="Aprendamos de nuestras propias ventas">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.13</span>Experiencias del equipo</span>
+      <h2 class="h2 rv">Aprendamos de <em>nuestras propias ventas</em></h2>
+    </div>
+    <div class="bx vc12">
+      <div class="ex rv">
+        <div class="ex-h"><div class="ex-ph" data-slot="foto-victor-ramirez"><img src="img/equipo/victor.jpg" alt=""></div><div><b>Víctor Ramírez</b><span>Zona Norte</span></div></div>
+        <div class="cs w"><p class="cs-h"><svg class="i"><use href="#i-checkc"/></svg>Una venta ganada</p><div data-edit="vc12-vr-g" data-ph="Cliente y proyecto · qué hicimos bien · qué aprendimos"></div></div>
+        <div class="cs l"><p class="cs-h"><svg class="i"><use href="#i-x"/></svg>Una venta perdida</p><div data-edit="vc12-vr-p" data-ph="Cliente y proyecto · por qué la perdimos · qué haríamos distinto"></div></div>
+        <div class="cs v"><p class="cs-h"><svg class="i"><use href="#i-target"/></svg>Una oportunidad vigente</p><div data-edit="vc12-vr-v" data-ph="Cliente y proyecto · siguiente paso · cómo podemos apoyarnos"></div></div>
+      </div>
+      <div class="ex rv">
+        <div class="ex-h"><div class="ex-ph" data-slot="foto-jhon-rojas"><img src="img/equipo/jhon.jpg" alt=""></div><div><b>Jhon Rojas</b><span>Zona Sur</span></div></div>
+        <div class="cs w"><p class="cs-h"><svg class="i"><use href="#i-checkc"/></svg>Una venta ganada</p><div data-edit="vc12-jr-g" data-ph="Cliente y proyecto · qué hicimos bien · qué aprendimos"></div></div>
+        <div class="cs l"><p class="cs-h"><svg class="i"><use href="#i-x"/></svg>Una venta perdida</p><div data-edit="vc12-jr-p" data-ph="Cliente y proyecto · por qué la perdimos · qué haríamos distinto"></div></div>
+        <div class="cs v"><p class="cs-h"><svg class="i"><use href="#i-target"/></svg>Una oportunidad vigente</p><div data-edit="vc12-jr-v" data-ph="Cliente y proyecto · siguiente paso · cómo podemos apoyarnos"></div></div>
+      </div>
+      <div class="ex rv">
+        <div class="ex-h"><div class="ex-ph" data-slot="foto-hugo-escobar"><img src="img/equipo/hugo.png" alt=""></div><div><b>Hugo Escobar</b><span>Zona Centro</span></div></div>
+        <div class="cs w"><p class="cs-h"><svg class="i"><use href="#i-checkc"/></svg>Una venta ganada</p><div data-edit="vc12-he-g" data-ph="Cliente y proyecto · qué hicimos bien · qué aprendimos"></div></div>
+        <div class="cs l"><p class="cs-h"><svg class="i"><use href="#i-x"/></svg>Una venta perdida</p><div data-edit="vc12-he-p" data-ph="Cliente y proyecto · por qué la perdimos · qué haríamos distinto"></div></div>
+        <div class="cs v"><p class="cs-h"><svg class="i"><use href="#i-target"/></svg>Una oportunidad vigente</p><div data-edit="vc12-he-v" data-ph="Cliente y proyecto · siguiente paso · cómo podemos apoyarnos"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.14 -->
+  <section class="slide" id="vc-14" data-block="3" data-code="VC.14" data-title="Simulación comercial">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.14</span>Simulación comercial</span>
+      <h2 class="h2 rv">Pongamos en práctica <em>lo conversado</em></h2>
+    </div>
+    <div class="bx vc13">
+      <div class="case rv l">
+        <small>Caso ilustrativo</small>
+        <h3>Una agroexportadora que quiere crecer</h3>
+        <p>Proyecta incrementar su producción para la próxima campaña. Hoy terceriza parte del servicio de frío y tiene restricciones de capacidad. Nos solicita una cotización, pero todavía no ha definido el alcance ni confirmado su CAPEX.</p>
+        <div class="tags"><span>Crecimiento de producción</span><span>Frío tercerizado</span><span>Capacidad limitada</span><span>Alcance sin definir</span><span>CAPEX sin confirmar</span></div>
+        <p class="ill">Caso ilustrativo para la práctica: no corresponde a un cliente real.</p>
+      </div>
+      <div class="sim" style="grid-template-rows:repeat(3,1fr)">
+        <div class="sq2 step"><b>1</b><div><h4>¿Qué investigaríamos antes de la reunión?</h4><span>Campaña, capacidad actual, proveedores de frío e historial con nosotros.</span></div></div>
+        <div class="sq2 step"><b>2</b><div><h4>¿Qué preguntas SPIN realizaríamos?</h4><span><em>S · P · I · N</em> para pasar del pedido al problema real.</span></div></div>
+        <div class="sq2 step"><b>3</b><div><h4>¿Cómo identificaríamos a los actores DAN?</h4><span>¿Quién aprueba el CAPEX, quién decide y quién vive el problema?</span></div></div>
+        <div class="sq2 step"><b>4</b><div><h4>¿Qué información necesitamos?</h4><span>Volúmenes, alcance, plazos, presupuesto y criterios de decisión.</span></div></div>
+        <div class="sq2 step"><b>5</b><div><h4>¿Cómo transmitiríamos nuestra propuesta de valor?</h4><span><em>Logos · Pathos · Ethos</em> aplicados a su campaña.</span></div></div>
+        <div class="sq2 last step"><b>6</b><div><h4>¿Con qué compromiso cerraríamos la reunión?</h4><span>Un siguiente paso concreto, con fecha y responsable.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VC.15 -->
+  <section class="slide" id="vc-15" data-block="3" data-code="VC.15" data-title="Aprendizajes comerciales">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">VC.15</span>Cierre de la conversación</span>
+      <h2 class="h2 rv">Lo que <em>nos llevamos</em></h2>
+    </div>
+    <div class="bx board vc14" data-store="ws01-vc14">
+      <div class="lrn phpanel rv l" style="--img:url(../img/fotos/conversacion.jpg)">
+        <p class="statement">Las mejores prácticas ya están en el equipo. <strong>Hoy las compartimos y las hacemos nuestras.</strong></p>
+        <div class="lrn-t"><span>Confianza</span><span>SPIN</span><span>DAN</span><span>Motivaciones</span><span>Argumentos</span><span>Objeciones</span><span>Negociación</span><span>MAPAN</span></div>
+      </div>
+      <div class="bcol rv r" data-col="practicas">
+        <div class="bcol-h"><span style="background:linear-gradient(135deg,#0E4DA4,#12B3AE)"><svg class="i"><use href="#i-sparkles"/></svg></span><div><b>Buenas prácticas que incorporamos</b><small>Lo que aplicaremos desde nuestra próxima visita.</small></div></div>
+        <div class="notes numbered"></div>
+        <button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================================
+       BLOQUE 04 — PLATAFORMA COMERCIAL
+       ====================================================================== -->
+  <section class="slide dark divider" id="b4" data-block="4" data-code="Bloque 04" data-title="Plataforma comercial">
+    <div class="dv-photo slot-photo" data-slot="foto-bloque-04"><img src="img/fotos/reunion.jpg" alt=""></div>
+    <div class="dv-num" aria-hidden="true">04</div>
+    <div class="dv-body">
+      <p class="dv-eyebrow rv">Bloque 04</p>
+      <h2 class="dv-title rv">Plataforma<br><span>comercial</span></h2>
+      <p class="dv-text rv">Cómo registramos, gestionamos y damos visibilidad a nuestras oportunidades.</p>
+    </div>
+  </section>
+  <!-- @@BLOQUE-04 -->
+
+  <!-- PL.01 -->
+  <section class="slide dark phbg" style="--img:url(../img/fotos/presentacion.jpg)" id="pl-01" data-block="4" data-code="PL.01" data-title="Una nueva forma de gestionar nuestro trabajo">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">PL.01</span>Plataforma comercial</span>
+      <h2 class="h2 rv">Una nueva forma de <em>gestionar nuestro trabajo</em></h2>
+    </div>
+    <div class="bx pl01">
+      <div class="pl-core rv s"><img class="pl-logo" src="img/logos/comercial.png" alt="Comercial"><h3>Una herramienta de todo el equipo</h3><p>La usamos todos los días para trabajar mejor, no para reportar más.</p></div>
+      <div class="pl-p a1 rv l"><span class="ic"><svg class="i"><use href="#i-layers"/></svg></span><div><b>Centralizar</b><span>Toda la información comercial en un solo lugar.</span></div></div>
+      <div class="pl-p a2 rv l"><span class="ic"><svg class="i"><use href="#i-link"/></svg></span><div><b>Coordinar</b><span>Comercial, Arquitectura y Presupuestos conectados.</span></div></div>
+      <div class="pl-p a3 rv l"><span class="ic"><svg class="i"><use href="#i-calendar"/></svg></span><div><b>Planificar</b><span>Nuestra agenda y prioridades a la vista.</span></div></div>
+      <div class="pl-p a4 rv r"><span class="ic"><svg class="i"><use href="#i-briefcase"/></svg></span><div><b>Gestionar</b><span>Cada lead y oportunidad con un responsable.</span></div></div>
+      <div class="pl-p a5 rv r"><span class="ic"><svg class="i"><use href="#i-route"/></svg></span><div><b>Dar trazabilidad</b><span>El historial completo de cada cliente.</span></div></div>
+      <div class="pl-p a6 rv r"><span class="ic"><svg class="i"><use href="#i-compass"/></svg></span><div><b>Tomar decisiones</b><span>Información confiable para decidir a tiempo.</span></div></div>
+    </div>
+  </section>
+
+  <!-- PL.02 -->
+  <section class="slide" id="pl-02" data-block="4" data-code="PL.02" data-title="Nuestro ecosistema de gestión comercial">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">PL.02</span>Plataforma comercial</span>
+      <h2 class="h2 rv">Nuestro <em>ecosistema</em> de gestión comercial</h2>
+    </div>
+    <div class="bx pl02">
+      <div class="pl-hub rv s"><span class="ic"><svg class="i"><use href="#i-home"/></svg></span><div><b>Inicio</b><span>Nuestro punto de partida: lo pendiente, lo prioritario y el estado del equipo en una sola vista.</span></div></div>
+      <div class="bus rv"><svg viewBox="0 0 1680 80" preserveAspectRatio="none" aria-hidden="true"><path d="M840 0 V30 M160 30 H1520 M160 30 V80 M500 30 V80 M840 30 V80 M1180 30 V80 M1520 30 V80"/></svg></div>
+      <div class="mods">
+        <div class="modc rv"><span class="ic"><svg class="i"><use href="#i-user"/></svg></span><b>Mi gestión</b><span>Nuestras tareas, agenda y compromisos de la semana.</span><em>Planificar</em></div>
+        <div class="modc rv"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><b>Leads y visitas</b><span>Prospectos, reportes de visita y solicitudes de conversión.</span><em>Prospectar</em></div>
+        <div class="modc rv"><span class="ic"><svg class="i"><use href="#i-target"/></svg></span><b>Oportunidades</b><span>Cada oportunidad con su etapa, historial y responsable.</span><em>Gestionar</em></div>
+        <div class="modc rv"><span class="ic"><svg class="i"><use href="#i-refresh"/></svg></span><b>Revisión semanal</b><span>Avances, bloqueos y siguientes pasos en equipo.</span><em>Dar seguimiento</em></div>
+        <div class="modc rv"><span class="ic"><svg class="i"><use href="#i-gauge"/></svg></span><b>Carga laboral</b><span>La carga de Arquitectura y Presupuestos para priorizar juntos.</span><em>Coordinar</em></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PL.03 -->
+  <section class="slide dark pl03" id="pl-03" data-block="4" data-code="PL.03" data-title="Conozcamos nuestra plataforma">
+    <div class="pl03-body">
+      <p class="eb rv">Demostración en vivo</p>
+      <h2 class="rv">Conozcamos<br>nuestra <span>plataforma</span></h2>
+      <p class="rv">Recorramos juntos cómo registramos, gestionamos y damos seguimiento a nuestro trabajo.</p>
+      <a class="pl-btn rv" id="pl-link" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-play"/></svg>Ingresar a la plataforma</a>
+      <span class="pl-pend rv">Enlace por incorporar</span>
+    </div>
+    <div class="pl-mon rv r">
+      <div class="scr">
+        <i style="left:28px;top:28px;width:180px;height:414px"></i>
+        <i style="left:232px;top:28px;right:28px;height:70px;animation-delay:.4s"></i>
+        <i style="left:232px;top:122px;width:250px;height:150px;animation-delay:.8s"></i>
+        <i style="left:506px;top:122px;right:28px;height:150px;animation-delay:1.2s"></i>
+        <i style="left:232px;top:296px;right:28px;height:146px;animation-delay:1.6s"></i>
+        <span class="play"><svg class="i"><use href="#i-play"/></svg></span>
+      </div>
+      <div class="stand"></div>
+    </div>
+  </section>
+
+  <!-- PL.04 -->
+  <section class="slide" id="pl-04" data-block="4" data-code="PL.04" data-title="Nuestro compromiso de uso">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">PL.04</span>Plataforma comercial</span>
+      <h2 class="h2 rv">Nuestro <em>compromiso de uso</em></h2>
+    </div>
+    <div class="bx pl04">
+      <div class="pl04-l phpanel rv l" style="--img:url(../img/fotos/reunion.jpg)">
+        <p class="pq4">Lo que registramos hoy es <em>lo que gestionamos juntos mañana.</em></p>
+        <p>La plataforma vale por la calidad de la información que ponemos en ella. Ese es nuestro compromiso como equipo.</p>
+      </div>
+      <div class="cmt">
+        <button class="cm rv r"><span class="ic"><svg class="i"><use href="#i-refresh"/></svg></span><span><b>Información actualizada</b><span>Datos de clientes y oportunidades al día.</span></span><span class="ck2"><svg class="i"><use href="#i-check"/></svg></span></button>
+        <button class="cm rv r"><span class="ic"><svg class="i"><use href="#i-calendar"/></svg></span><span><b>Agenda comercial</b><span>Nuestras visitas y actividades planificadas.</span></span><span class="ck2"><svg class="i"><use href="#i-check"/></svg></span></button>
+        <button class="cm rv r"><span class="ic"><svg class="i"><use href="#i-file"/></svg></span><span><b>Reporte de visitas</b><span>Lo que conversamos y acordamos, registrado.</span></span><span class="ck2"><svg class="i"><use href="#i-check"/></svg></span></button>
+        <button class="cm rv r"><span class="ic"><svg class="i"><use href="#i-shuffle"/></svg></span><span><b>Solicitudes de conversión</b><span>De lead a oportunidad con la información mínima.</span></span><span class="ck2"><svg class="i"><use href="#i-check"/></svg></span></button>
+        <button class="cm rv r"><span class="ic"><svg class="i"><use href="#i-trend"/></svg></span><span><b>Seguimiento</b><span>Cada oportunidad con su siguiente paso.</span></span><span class="ck2"><svg class="i"><use href="#i-check"/></svg></span></button>
+        <button class="cm rv r"><span class="ic"><svg class="i"><use href="#i-route"/></svg></span><span><b>Trazabilidad</b><span>El historial completo, sin depender de la memoria.</span></span><span class="ck2"><svg class="i"><use href="#i-check"/></svg></span></button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================================
+       BLOQUE 05 — FEEDBACK
+       ====================================================================== -->
+  <section class="slide dark divider" id="b5" data-block="5" data-code="Bloque 05" data-title="Feedback">
+    <div class="dv-photo slot-photo" data-slot="foto-bloque-05"><img src="img/fotos/dialogo.jpg" alt=""></div>
+    <div class="dv-num" aria-hidden="true">05</div>
+    <div class="dv-body">
+      <p class="dv-eyebrow rv">Bloque 05</p>
+      <h2 class="dv-title rv"><span>Feedback</span></h2>
+      <p class="dv-text rv">Lo que escuchamos, lo que aprendimos y lo que vamos a mejorar juntos.</p>
+    </div>
+  </section>
+  <!-- @@BLOQUE-05 -->
+
+  <!-- FB.01 -->
+  <section class="slide dark phbg" style="--img:url(../img/fotos/equipo-campo.jpg)" id="fb-01" data-block="5" data-code="FB.01" data-title="Reflexión del equipo">
+    <div class="hd">
+      <span class="kicker rv"><span class="code">FB.01</span>Feedback</span>
+      <h2 class="h2 rv">Escuchémonos <em>para mejorar juntos</em></h2>
+    </div>
+    <div class="bx board fb" data-store="ws01-feedback">
+      <div class="bcol mant step" data-col="mantener">
+        <div class="bcol-h"><span><svg class="i"><use href="#i-check"/></svg></span><div><b>¿Qué debemos mantener?</b><small>Lo que hoy nos funciona como equipo.</small></div></div>
+        <div class="notes"></div>
+        <button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button>
+      </div>
+      <div class="bcol mej step" data-col="mejorar">
+        <div class="bcol-h"><span><svg class="i"><use href="#i-refresh"/></svg></span><div><b>¿Qué debemos mejorar?</b><small>Lo que podemos hacer mejor desde ya.</small></div></div>
+        <div class="notes"></div>
+        <button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button>
+      </div>
+      <div class="bcol com step" data-col="comprometemos">
+        <div class="bcol-h"><span><svg class="i"><use href="#i-flag"/></svg></span><div><b>¿A qué nos comprometemos?</b><small>Lo que asumimos de cara al 2027.</small></div></div>
+        <div class="notes numbered"></div>
+        <button class="add"><svg class="i"><use href="#i-plus"/></svg>Agregar</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================================
+       BLOQUE 06 — RECONOCIMIENTOS Y CIERRE
+       ====================================================================== -->
+  <section class="slide dark divider gold" id="b6" data-block="6" data-code="Bloque 06" data-title="Reconocimientos y cierre">
+    <div class="dv-photo slot-photo" data-slot="foto-bloque-06"><img src="img/fotos/stand.jpg" alt=""></div>
+    <div class="dv-num" aria-hidden="true">06</div>
+    <div class="dv-body">
+      <p class="dv-eyebrow rv">Bloque 06</p>
+      <h2 class="dv-title rv">Reconocimientos<br><span>y cierre</span></h2>
+      <p class="dv-text rv">Lo que celebramos, lo que acordamos y cómo seguimos en 2027.</p>
+    </div>
+  </section>
+  <!-- @@BLOQUE-06 -->
+
+  <!-- RC.01 -->
+  <section class="slide dark gold rc01" id="rc01" data-block="6" data-code="RC.01" data-title="Reconocimientos comerciales 2026">
+    <div class="rc-rays"></div><div class="rc-dust"></div>
+    <div class="rc01-body">
+      <svg class="laurel rv s" viewBox="0 0 240 140" aria-hidden="true">
+        <path d="M112 132 C70 126 38 96 34 50"/><path d="M128 132 C170 126 202 96 206 50"/>
+        <path d="M44 104 c-14 -2 -22 -10 -24 -20 c12 0 20 8 24 20z M36 80 c-13 -5 -18 -14 -18 -24 c11 2 17 11 18 24z M36 56 c-11 -7 -14 -17 -12 -27 c10 4 14 14 12 27z M60 120 c-12 3 -22 -1 -28 -9 c11 -3 21 1 28 9z M84 130 c-10 6 -21 5 -28 -1 c9 -6 20 -5 28 1z"/>
+        <path d="M196 104 c14 -2 22 -10 24 -20 c-12 0 -20 8 -24 20z M204 80 c13 -5 18 -14 18 -24 c-11 2 -17 11 -18 24z M204 56 c11 -7 14 -17 12 -27 c-10 4 -14 14 -12 27z M180 120 c12 3 22 -1 28 -9 c-11 -3 -21 1 -28 9z M156 130 c10 6 21 5 28 -1 c-9 -6 -20 -5 -28 1z"/>
+        <circle cx="120" cy="58" r="22"/><path d="M110 76 l-6 30 16 -8 16 8 -6 -30"/>
+      </svg>
+      <p class="eb rv">Gerencia Comercial · Friopacking</p>
+      <h2 class="rv">Reconocimientos<span class="yr">2026</span></h2>
+      <p class="rv">Celebramos <b>el esfuerzo que construye nuestros resultados.</b></p>
+      <div class="gline rv"></div>
+      <img class="rc-logo rv" src="img/logos/comercial.png" alt="Comercial · Friopacking">
+    </div>
+  </section>
+
+  <!-- RC.02 · plantilla reutilizable: js/bloques.js crea una vista por reconocimiento (configurar RECONOCIMIENTOS) -->
+  <template id="rc02-tpl">
+    <section class="slide dark gold rc02" data-block="6">
+      <div class="rc-rays"></div><div class="rc-dust"></div>
+      <div class="rc02-cat"><small class="rv" data-f="num"></small><h2 class="rv gtx" data-f="cat"></h2><div class="gline rv"></div></div>
+      <div class="rc02-stage">
+        <div class="rc-frame rc-reveal step">
+          <div class="ph"><svg class="sil" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="36" r="18"/><path d="M14 100c0-22 16-36 36-36s36 14 36 36z"/></svg><span class="ph-note">Fotografía por incorporar</span></div>
+          <div class="rc-veil">?</div>
+          <div class="rc-flash"></div>
+          <div class="bd"></div>
+        </div>
+        <div class="rc-info">
+          <p class="wait rv"><svg class="i"><use href="#i-award"/></svg>Y el reconocimiento es para…</p>
+          <div class="rc-nm step"><small>Reconocimiento para</small><h3 data-f="nombre"></h3></div>
+          <div class="rc-lg step"><small>Logro alcanzado</small><p data-f="logro"></p></div>
+          <div class="rc-sus step"><small>Sustento</small><p data-f="sustento"></p></div>
+        </div>
+      </div>
+      <p class="rc-hint">→ revelar</p>
+    </section>
+  </template>
+
+  <!-- RC.03 -->
+  <section class="slide dark gold rc03" id="rc03" data-block="6" data-code="RC.03" data-title="Reconocimiento colectivo">
+    <div class="rc-dust"></div>
+    <div class="rc03-ph rv l slot-photo-group" data-slot="foto-equipo-comercial"><img src="img/fotos/equipo-feria.jpg" alt="Equipo comercial"></div>
+    <div class="rc03-tx">
+      <small class="rv">Reconocimiento colectivo</small>
+      <h2 class="rv">Los resultados <span class="gtx">son del equipo</span></h2>
+      <div class="gline rv"></div>
+      <p class="rv">Cada visita, cada propuesta y cada seguimiento suman. Gracias a quienes hicieron posible nuestro 2026.</p>
+    </div>
+  </section>
+
+  <!-- RC.04 -->
+  <section class="slide dark gold rc04" id="rc04" data-block="6" data-code="RC.04" data-title="Cierre institucional">
+    <div class="rc-rays"></div><div class="rc-dust"></div>
+    <div class="rc04-yr" aria-hidden="true">2027</div>
+    <div class="rc04-body">
+      <div class="yr2 rv"><span class="gtx">2027</span></div>
+      <h2 class="rv">Un equipo alineado, preparado y enfocado en generar valor.</h2>
+      <div class="rc04-trio">
+        <div class="step">Conocer mejor.</div>
+        <div class="step">Vender mejor.</div>
+        <div class="step">Trabajar mejor juntos.</div>
+      </div>
+      <div class="rc04-logos rv"><img src="img/logos/comercial.png" alt="Comercial"><i></i><img src="img/logos/grupo.png" alt="Grupo Friopacking"></div>
+    </div>
+  </section>
+
+
+  </main>
+
+  <!-- ============================ CONTROLES ============================ -->
+  <footer id="chrome">
+    <div class="blk"><b id="ch-num"></b><span id="ch-name"></span></div>
+    <div id="progress"></div>
+    <div class="ctr" id="ch-ctr"></div>
+    <div class="ch-btns">
+      <button id="bt-prev" title="Anterior (←)"><svg class="i"><use href="#i-chevl"/></svg></button>
+      <button id="bt-next" title="Siguiente (→)"><svg class="i"><use href="#i-chevr"/></svg></button>
+      <button id="bt-menu" title="Índice (M)"><svg class="i"><use href="#i-grid"/></svg></button>
+      <button id="bt-fs" title="Pantalla completa (F)"><svg class="i"><use href="#i-fs"/></svg></button>
+    </div>
+  </footer>
+
+  <!-- Índice / navegación por bloque -->
+  <div id="menu" aria-hidden="true">
+    <div class="mn-l">
+      <p class="mn-t">Alineamiento y Gestión Comercial 2027</p>
+      <div id="mn-blocks"></div>
+      <p class="mn-keys"><kbd>←</kbd><kbd>→</kbd> navegar · <kbd>1</kbd>–<kbd>6</kbd> bloques · <kbd>0</kbd> agenda · <kbd>F</kbd> pantalla completa · <kbd>Esc</kbd> cerrar</p>
+    </div>
+    <div class="mn-r" id="mn-slides"></div>
+    <button class="mn-x" id="mn-close" title="Cerrar"><svg class="i"><use href="#i-x"/></svg></button>
+  </div>
+
+  <!-- Visor ampliado de flujogramas -->
+  <div id="zoom" aria-hidden="true">
+    <div class="zm-bar">
+      <strong class="zm-title"></strong>
+      <div class="zm-tools">
+        <button data-z="out" title="Reducir">−</button>
+        <button data-z="fit" title="Ajustar">Ajustar</button>
+        <button data-z="in" title="Ampliar">+</button>
+        <button data-z="close" title="Cerrar (Esc)"><svg class="i"><use href="#i-x"/></svg></button>
+      </div>
+    </div>
+    <div class="zm-stage"><div class="zm-canvas"></div></div>
+    <p class="zm-help">Rueda del mouse o +/− para ampliar · arrastrar para desplazar · Esc para cerrar</p>
+  </div>
+</div>
+
+<script src="js/flujos.js"></script>
+<script src="js/bloques.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

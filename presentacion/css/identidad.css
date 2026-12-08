@@ -1,0 +1,127 @@
+/* =========================================================================
+   TERCERA PASADA · identidad Comercial, fotografía real y Grupo Friopacking
+   Se carga después de styles.css y bloques.css.
+   ========================================================================= */
+/* Marca y portada */
+#brand { height: 46px; }
+#brand img { height: 46px; width: auto; transition: filter .4s; }
+.deck-dark #brand img { filter: brightness(0) invert(1); }
+.deck-gold #brand img { filter: brightness(0) invert(1) sepia(1) saturate(2.2) hue-rotate(5deg) brightness(.92); }
+.cv-body .slot-logo { height: 78px; }
+.cv-body .slot-logo img { filter: brightness(0) invert(1); }
+.cv-photo img { filter: saturate(1.05); }
+.dv-photo img { filter: saturate(1.05) contrast(1.03); }
+.gold .dv-photo img { filter: sepia(.35) saturate(1.1) brightness(.85); }
+
+/* Anfitriones del bloque 03 */
+.dv-hosts { display: flex; gap: 18px; margin-top: 44px; }
+.dv-hosts > div { display: flex; align-items: center; gap: 16px; padding: 12px 26px 12px 12px; border-radius: 60px; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .16); backdrop-filter: blur(8px); }
+.dv-hosts img { width: 74px; height: 74px; border-radius: 50%; object-fit: cover; object-position: top; box-shadow: 0 0 0 3px var(--teal2); }
+.dv-hosts small { display: block; font: 700 15px var(--fb); letter-spacing: .2em; text-transform: uppercase; color: var(--teal2); }
+.dv-hosts b { font: 800 25px var(--fd); color: #fff; }
+
+/* VC.01 · tarjetas fotográficas */
+.vc01-q.ph { border: 0; background: linear-gradient(180deg, rgba(6, 26, 58, .1) 0%, rgba(6, 26, 58, .45) 38%, rgba(6, 26, 58, .95) 74%), var(--img) center/cover; box-shadow: 0 34px 60px -34px rgba(6, 26, 58, .7); }
+.vc01-q.ph h3 { margin-top: auto; color: #fff; font-size: 54px; text-shadow: 0 4px 24px rgba(0, 0, 0, .35); }
+.vc01-q.ph p { margin-top: 18px; color: rgba(255, 255, 255, .84); }
+.vc01-q.ph p b { color: var(--teal2); }
+.vc01-q.ph::after { -webkit-text-stroke-color: rgba(255, 255, 255, .2); top: -40px; bottom: auto; }
+
+/* VC.05 · SPIN con fotografía */
+.spin-big[style] { background: linear-gradient(180deg, rgba(11, 42, 91, .2) 0%, rgba(6, 26, 58, .62) 42%, rgba(6, 26, 58, .95) 78%), var(--img) center/cover; }
+
+/* VC.06 · foto del sector */
+.sq-grid { grid-template-columns: 1.05fr repeat(4, 1fr); }
+.sq-ph { border-radius: 26px; display: flex; align-items: flex-end; padding: 26px; background: linear-gradient(180deg, transparent 35%, rgba(6, 26, 58, .9) 100%), var(--img) center/cover; animation: fadeUp .5s var(--ease) both; }
+.sq-ph b { font: 900 30px/1.1 var(--fd); color: #fff; }
+.sq p { font-size: 23px; }
+
+/* VC.13 · retratos */
+.ex-ph { width: 112px; height: 112px; }
+.ex-ph img { object-position: center 18%; }
+
+/* VC.14 · caso con fotografía */
+.case { background: linear-gradient(165deg, rgba(14, 77, 164, .9) 0%, rgba(6, 26, 58, .94) 58%, rgba(6, 26, 58, .98) 100%), url(../img/fotos/agro-aerea.jpg) center/cover; }
+
+/* VC.11 · CROSS SELLING · GRUPO FRIOPACKING */
+.vcx { display: grid; grid-template-columns: 860px 1fr; gap: 44px; }
+.gx { position: relative; }
+.gx-lines { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gx-lines path { fill: none; stroke: #12B3AE; stroke-width: 2.5; stroke-dasharray: 6 10; opacity: .55; animation: dashm 1.6s linear infinite; }
+.gx-core { position: absolute; left: 275px; top: 215px; width: 310px; height: 310px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 30px; background: radial-gradient(circle at 35% 30%, #0E4DA4, #061A3A 75%); color: #fff; box-shadow: 0 0 0 16px rgba(18, 179, 174, .08), 0 30px 60px -30px rgba(6, 26, 58, .8); }
+.gx-core img { height: 64px; width: auto; filter: brightness(0) invert(1); }
+.gx-core b { margin-top: 16px; font: 900 30px var(--fd); }
+.gx-core span { margin-top: 6px; font: 400 16px/1.4 var(--fb); color: rgba(255, 255, 255, .8); }
+.gx-n { position: absolute; transform: translate(-50%, -50%); width: 270px; height: 128px; border-radius: 24px; background: #fff; border: 2px solid var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; cursor: pointer; box-shadow: 0 20px 40px -26px rgba(6, 26, 58, .45); transition: transform .35s var(--ease), border-color .3s, box-shadow .3s, opacity .3s; font-family: inherit; }
+.gx-n img { height: 54px; max-width: 220px; object-fit: contain; }
+.gx-n small { font: 700 15px var(--fb); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.gx-n:hover { border-color: var(--teal); }
+.gx-n.on { border-color: var(--teal); box-shadow: 0 0 0 6px rgba(18, 179, 174, .16), 0 24px 44px -20px rgba(18, 179, 174, .6); transform: translate(-50%, -50%) scale(1.06); }
+.picked .gx-n:not(.on) { opacity: .45; }
+.gx-panel { border-radius: 30px; background: #fff; border: 2px solid var(--line); overflow: hidden; display: flex; flex-direction: column; min-height: 0; box-shadow: 0 30px 60px -40px rgba(6, 26, 58, .45); }
+.gx-empty { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: 44px 48px; background: radial-gradient(120% 90% at 100% 0%, #DFF2F7 0%, #fff 60%); }
+.picked .gx-empty { display: none; }
+.gx-big { font: 900 120px/1 var(--fd); letter-spacing: -.04em; background: linear-gradient(90deg, var(--blue), var(--teal)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.gx-empty h4 { font: 800 40px/1.15 var(--fd); color: var(--ink); }
+.gx-empty p { font: 400 23px/1.5 var(--fb); color: var(--muted); }
+.gx-empty .gx-tip { display: flex; gap: 12px; align-items: center; padding: 16px 20px; border-radius: 16px; background: var(--tsoft); color: #0B6F6B; font: 600 20px/1.4 var(--fb); }
+.gx-tip .i { font-size: 26px; flex: none; }
+.gx-d { display: none; flex: 1; flex-direction: column; min-height: 0; animation: fadeUp .45s var(--ease); }
+.gx-d.on { display: flex; }
+.gx-ph { position: relative; height: 250px; flex: none; background: linear-gradient(180deg, rgba(6, 26, 58, 0) 40%, rgba(6, 26, 58, .55) 100%), var(--img) center/cover; }
+.gx-ph img { position: absolute; left: 28px; bottom: -34px; height: 56px; max-width: 260px; padding: 12px 20px; border-radius: 16px; background: #fff; object-fit: contain; box-shadow: 0 14px 30px -14px rgba(6, 26, 58, .5); box-sizing: content-box; }
+.gx-ph.logo-only { background: radial-gradient(120% 120% at 20% 0%, #E7EFFA, #fff 70%); display: grid; place-items: center; }
+.gx-ph.logo-only img { position: static; height: 90px; box-shadow: none; background: none; }
+.gx-b { flex: 1; padding: 52px 40px 30px; display: flex; flex-direction: column; gap: 10px; }
+.gx-b small { font: 700 15px var(--fb); letter-spacing: .18em; text-transform: uppercase; color: var(--teal); }
+.gx-b p { font: 600 24px/1.4 var(--fb); color: var(--ink); margin-bottom: 12px; }
+.gx-b ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.gx-b li { position: relative; padding: 14px 18px 14px 58px; border-radius: 16px; background: var(--bg); font: 500 21px/1.4 var(--fb); color: var(--ink); }
+.gx-b li::before { content: "?"; position: absolute; left: 14px; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; background: var(--teal); color: #fff; font: 900 16px var(--fd); }
+
+/* PL.01 · núcleo con logo */
+.pl-logo { height: 60px; width: auto; filter: brightness(0) invert(1); }
+
+/* Bloque 06 · logos dorados */
+.rc-logo { display: block; margin: 34px auto 0; height: 58px; filter: brightness(0) invert(1) sepia(1) saturate(2.2) hue-rotate(5deg) brightness(.92); }
+.rc04-logos { margin-top: 56px; display: flex; justify-content: center; align-items: center; gap: 34px; }
+.rc04-logos img { height: 56px; filter: brightness(0) invert(1) sepia(1) saturate(2.2) hue-rotate(5deg) brightness(.92); }
+.rc04-logos i { width: 2px; height: 50px; background: rgba(217, 178, 107, .4); }
+
+/* =========================================================================
+   CUARTA PASADA · correcciones de bloque 01, isotipo y experiencia visual
+   ========================================================================= */
+/* M3.05 · la caja vuelve a su posición en el lienzo */
+.bx.m305 { position: absolute; }
+/* M3.06 · los íconos del ciclo no heredan el tamaño del anillo */
+.cyc4 .c4 svg.i { position: static; width: 1em; height: 1em; }
+
+/* Isotipo en portada */
+.cv-iso { opacity: .3; }
+
+/* ---------- Vistas oscuras con fotografía ---------- */
+.slide.dark.phbg { background: linear-gradient(110deg, rgba(4, 16, 38, .97) 0%, rgba(6, 26, 58, .9) 45%, rgba(6, 26, 58, .72) 100%), var(--img) center/cover; }
+.phbg .h2, .phbg .h3 { color: #fff; }
+.phbg .kicker { color: var(--teal2); }
+.phbg .h2 em { background: linear-gradient(90deg, #3FD6CB, #A3F0EA); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.phbg .ai-note { color: rgba(255, 255, 255, .6); }
+.phbg .obj-panel { background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .16); backdrop-filter: blur(12px); }
+.phbg .obj { border-color: transparent; }
+.phbg .pl-core { box-shadow: 0 0 0 22px rgba(63, 214, 203, .08), 0 0 0 44px rgba(63, 214, 203, .05), 0 0 80px -10px rgba(63, 214, 203, .4); border: 2px solid rgba(63, 214, 203, .4); }
+.phbg .fb .com, .phbg.fbx .com { background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .18); backdrop-filter: blur(12px); }
+.phbg .cvc-i { border-color: transparent; }
+
+/* VC.07 · núcleo con fotografía */
+.mot-core[style] { background: radial-gradient(circle at 50% 45%, rgba(6, 26, 58, .55) 0%, rgba(6, 26, 58, .9) 62%, rgba(6, 26, 58, .97) 100%), var(--img) center/cover; }
+
+/* VC.08 · cierre con fotografía */
+.notonly[style] { background: linear-gradient(100deg, rgba(6, 26, 58, .96) 30%, rgba(6, 26, 58, .7) 100%), var(--img) center/cover; padding: 34px 36px; }
+
+/* VC.15 y PL.04 · panel fotográfico con mensaje */
+.phpanel { position: relative; border-radius: 30px; overflow: hidden; padding: 44px 44px; color: #fff; display: flex; flex-direction: column; justify-content: flex-end; gap: 22px; background: linear-gradient(180deg, rgba(6, 26, 58, .05) 0%, rgba(6, 26, 58, .55) 42%, rgba(6, 26, 58, .96) 80%), var(--img) center/cover; box-shadow: 0 34px 60px -34px rgba(6, 26, 58, .7); }
+.phpanel .statement { color: #fff; }
+.phpanel .statement strong { color: var(--teal2); }
+.phpanel .lrn-t span { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .22); color: #fff; }
+.phpanel .pq4 { color: #fff; font-size: 50px; }
+.phpanel .pq4 em { background: linear-gradient(90deg, #3FD6CB, #A3F0EA); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.phpanel p { color: rgba(255, 255, 255, .82); }
