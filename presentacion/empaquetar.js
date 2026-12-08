@@ -35,14 +35,14 @@ html = html.replace(/<link rel="stylesheet" href="(css\/[^"]+)">/g, (m, href) =>
 });
 
 // Scripts locales → <script> en línea
-html = html.replace(/<script src="(js\/[^"]+)"><\/script>/g, (m, src) => {
+html = html.replace(/<script( type="text\/ws01")? src="(js\/[^"]+)"><\/script>/g, (m, type, src) => {
   let js = fs.readFileSync(path.join(ROOT, src), 'utf8').replace(/<\/script/gi, '<\\/script');
   // Rutas de imagen escritas como texto en JavaScript ('img/...')
   js = js.replace(/(['"])(img\/[^'"]+\.(?:png|jpe?g|webp|svg|gif))\1/gi, (m, q, p) => {
     const uri = dataUri(path.join(ROOT, p));
     return uri ? q + uri + q : m;
   });
-  return '<script>\n' + js + '\n</script>';
+  return '<script' + (type || '') + '>\n' + js + '\n</script>';
 });
 
 // Imágenes: src="img/..." y href="img/..." (incluye <image> de SVG)

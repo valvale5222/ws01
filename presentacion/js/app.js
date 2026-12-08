@@ -409,6 +409,10 @@
       if (store) UI.set(key, on);
     }
     items.forEach(function (i) { i.addEventListener('click', function () { i.classList.toggle('done'); upd(true); }); });
+    document.addEventListener('ws01:ui', function (e) {
+      if (e.detail.k !== key) return;
+      var s = e.detail.v || []; items.forEach(function (it, i) { it.classList.toggle('done', s.indexOf(i) > -1); }); upd(false);
+    });
     upd(false);
   });
 
@@ -429,6 +433,10 @@
         ch.dataset.st = order[(order.indexOf(ch.dataset.st) + 1) % order.length]; upd(true);
       });
     });
+    document.addEventListener('ws01:ui', function (e) {
+      if (e.detail.k !== key) return;
+      var s = e.detail.v || {}; chips.forEach(function (c, i) { c.dataset.st = s[i] || ''; }); upd(false);
+    });
     var rs = $('.lg-reset', v);
     if (rs) rs.addEventListener('click', function () { chips.forEach(function (c) { c.dataset.st = ''; }); upd(true); });
     upd(false);
@@ -444,6 +452,10 @@
     if (v) el.textContent = v;
     el.addEventListener('input', function () { UI.set(k, el.textContent.trim()); });
     el.addEventListener('blur', function () { if (!el.textContent.trim()) el.textContent = ''; });
+    /* Cambio recibido de otro participante (nube.js) */
+    document.addEventListener('ws01:ui', function (e) {
+      if (e.detail.k === k && document.activeElement !== el) el.textContent = e.detail.v || '';
+    });
   });
 
   /* ---------- Flujogramas oficiales ---------- */

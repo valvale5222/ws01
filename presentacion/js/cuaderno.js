@@ -101,7 +101,10 @@
      ALMACENAMIENTO
      --------------------------------------------------------------------- */
   function load(k, def) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? def : v; } catch (e) { return def; } }
-  function persist(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { toast('No se pudo guardar localmente: exporta un respaldo.'); return false; } }
+  function persist(k, v) {
+    if (window.NB && NB._onSave) NB._onSave(k);   // sesión compartida (nube.js)
+    try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { toast('No se pudo guardar localmente: exporta un respaldo.'); return false; }
+  }
   var st = load(KEY, null) || { v: 2, sec: {}, flags: {} };
   st.sec = st.sec || {}; st.flags = st.flags || {};
   S.forEach(function (s) { if (!Array.isArray(st.sec[s.k])) st.sec[s.k] = []; });
@@ -493,6 +496,7 @@
     edit: openEditor, del: askDelete, confirm: confirmDlg, toast: toast,
     open: openPanel, close: closePanel, isOpen: isOpen, handleKey: handleKey,
     ui: UI, flags: st.flags, saveFlags: save, esc: esc, ico: ico, summary: summary, fmtDate: fmtDate,
-    exportXlsx: exportXlsx, exportJson: exportJson
+    exportXlsx: exportXlsx, exportJson: exportJson,
+    _st: st, _ui: ui   // usados por nube.js para sincronizar
   };
 })();

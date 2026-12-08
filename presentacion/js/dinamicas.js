@@ -107,6 +107,7 @@ var CONFIG = {
       var i = e.target.closest('.crit-r'); if (!i) return;
       st.r[i.closest('.crit').dataset.q] = i.value; UI.set('prio', st);
     });
+    document.addEventListener('ws01:ui', function (e) { if (e.detail.k === 'prio' && e.detail.v) { st = e.detail.v; render(); } });
     render();
   })();
 
@@ -127,6 +128,7 @@ var CONFIG = {
     var inp = $('#vt-next');
     inp.value = UI.get('vt-next', '');
     inp.addEventListener('input', function () { UI.set('vt-next', inp.value); });
+    document.addEventListener('ws01:ui', function (e) { if (e.detail.k === 'vt-next' && document.activeElement !== inp) inp.value = e.detail.v || ''; });
   })();
 
   /* =====================================================================
@@ -564,6 +566,13 @@ var CONFIG = {
       $$('.rl-form textarea', box).forEach(function (t) { t.value = ''; });
       renderObj();
     });
+    /* Giro o sorteo hecho por otro participante (nube.js) */
+    document.addEventListener('ws01:ui', function (e) {
+      var k = e.detail.k; if (k.indexOf('rl-') !== 0 || spinning) return;
+      cur = UI.get('rl-cur', -1); n = UI.get('rl-n', 0);
+      if (k === 'rl-cur' && cur > -1) { rot = -cur * 60; rg.style.transform = 'rotate(' + rot + 'deg)'; }
+      renderUsed(); renderObj();
+    });
     if (cur > -1) rot = -cur * 60;
     rg.style.transition = 'none'; rg.style.transform = 'rotate(' + rot + 'deg)';
     requestAnimationFrame(function () { rg.style.transition = ''; });
@@ -702,6 +711,12 @@ var CONFIG = {
     $('.s2-sel', sl).addEventListener('change', function (e) { s2[ci] = e.target.value; UI.set('sm-s2', s2); render(); });
     sl.addEventListener('tabchange', function (e) { if (e.detail !== 2) { $('.sm-ev', sl).classList.remove('show'); } });
     NB.on(function (k) { if (k === 'roleplay') render(); });
+    /* Sorteo o evento hecho por otro participante (nube.js) */
+    document.addEventListener('ws01:ui', function (e) {
+      var k = e.detail.k, v = e.detail.v;
+      if (k === 'sm-roles') roles = v || {}; else if (k === 'sm-ev') evs = v || {}; else if (k === 'sm-s2') s2 = v || {}; else if (k === 'sm-done') done = v || {}; else return;
+      if (!$('.sm-roles', sl).classList.contains('rolling')) render();
+    });
     render();
   })();
 
