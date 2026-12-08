@@ -36,6 +36,7 @@ var CONFIG = {
     { n: 'Ernesto Barrera', c: 'Ernesto', z: 'México', f: 'img/equipo/ernesto.jpg' },
     { n: 'Jesús Chávez', c: 'Jesús', z: 'Jefe de Arquitectura', f: 'img/equipo/jesus.png' }
   ]);
+  function seedTs(i) { return new Date(Date.UTC(2026, 0, 1, 0, 0, i)).toISOString(); }
   function exe(n) { return EXE5.filter(function (e) { return e.n === n; })[0]; }
   /* Estado de una experiencia (los registros antiguos «Vigente» se leen como «En curso») */
   function estado(r) { return r.resultado === 'Vigente' || !r.resultado ? 'En curso' : r.resultado; }
@@ -300,7 +301,8 @@ var CONFIG = {
       ['Arquitectura e instalación', 'Protección contra ambientes salinos', 'Sí o no'], ['Arquitectura e instalación', 'Ambiente exterior', '¿Salino? Cercanía al mar o entorno industrial'], ['Arquitectura e instalación', 'Ambiente interior', '¿Ataque químico en los ambientes?']
     ];
     if (!NB.flags.mxSeed) {
-      if (!NB.list('matriz').length) SEED.forEach(function (s) { NB.add('matriz', { grupo: s[0], campo: s[1], ejemplo: s[2], clasif: '' }, true); });
+      /* id y fecha fijos: si dos equipos siembran a la vez en la sesión compartida, se fusionan en vez de duplicarse */
+      if (!NB.list('matriz').length) SEED.forEach(function (s, i) { NB.add('matriz', { id: 'seed-mx-' + i, ts: seedTs(i), grupo: s[0], campo: s[1], ejemplo: s[2], clasif: '' }, true); });
       NB.flags.mxSeed = true; NB.saveFlags();
     }
     var cur = UI.get('mx-g', G[0]);
@@ -340,8 +342,8 @@ var CONFIG = {
   (function () {
     var box = $('#dmap'); if (!box) return;
     if (!NB.flags.danSeed) {
-      if (!NB.list('dan').length) ['Gerencia', 'Finanzas', 'Operaciones', 'Mantenimiento', 'Calidad', 'Proyectos'].forEach(function (n) {
-        NB.add('dan', { interlocutor: n, roles: [], poder: '', interes: '', conocido: n === 'Mantenimiento' ? 'Es nuestro contacto: confía en nosotros y solicita una propuesta.' : '' }, true);
+      if (!NB.list('dan').length) ['Gerencia', 'Finanzas', 'Operaciones', 'Mantenimiento', 'Calidad', 'Proyectos'].forEach(function (n, i) {
+        NB.add('dan', { id: 'seed-dan-' + i, ts: seedTs(i), interlocutor: n, roles: [], poder: '', interes: '', conocido: n === 'Mantenimiento' ? 'Es nuestro contacto: confía en nosotros y solicita una propuesta.' : '' }, true);
       });
       NB.flags.danSeed = true; NB.saveFlags();
     }
