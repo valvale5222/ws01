@@ -1,0 +1,4 @@
+# Se usa cuando en Netlify el Base directory es "presentacion"
+[build]
+  publish = "."
+  command = ""
