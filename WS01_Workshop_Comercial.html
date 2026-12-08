@@ -7884,6 +7884,26 @@ var CONFIG = {
   go(start > -1 ? start : 0, 1);
   requestAnimationFrame(function () { deck.classList.add('ready'); });
 
+  /* ---------- Insignia del hosting (p. ej. «Powered by Netlify») ----------
+     Algunos hostings insertan un recuadro fijo abajo a la derecha que tapa los
+     botones de navegación: se corre la barra inferior lo justo para dejarlos libres. */
+  var chromeBar = $('#chrome'), chBtns = $('.ch-btns', chromeBar);
+  function avoidBadge() {
+    if (!chromeBar || !chBtns) return;
+    chromeBar.style.paddingRight = '';
+    var f = document.getElementById('nl-badge-frame'); if (!f) return;
+    var fr = f.getBoundingClientRect(), br = chBtns.getBoundingClientRect();
+    if (!fr.width || getComputedStyle(f).display === 'none' || getComputedStyle(f).visibility === 'hidden') return;
+    if (br.right > fr.left - 12 && br.bottom > fr.top) {
+      var k = chromeBar.getBoundingClientRect().width / chromeBar.offsetWidth || 1;
+      chromeBar.style.paddingRight = (36 + (br.right - fr.left + 16) / k) + 'px';
+    }
+  }
+  if (window.MutationObserver) new MutationObserver(avoidBadge).observe(document.body, { childList: true });
+  window.addEventListener('resize', function () { setTimeout(avoidBadge, 60); });
+  document.addEventListener('fullscreenchange', function () { setTimeout(avoidBadge, 120); });
+  avoidBadge(); setTimeout(avoidBadge, 1500);
+
   window.WS = { go: go, goId: goId, goBlock: goBlock, next: next, prev: prev, slides: slides, cur: function () { return slides[cur]; }, activateTab: activateTab, refresh: dotsChrome, redraw: redraw };
 })();
 
