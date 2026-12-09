@@ -207,6 +207,9 @@ var CONFIG_NUBE = {
   }
   function timeout(p, ms) { return Promise.race([p, new Promise(function (_, ko) { setTimeout(function () { ko(new Error('tiempo de espera agotado')); }, ms); })]); }
 
+  /* Mientras llega la sesión compartida, la portada ya se ve (sin pantalla en blanco) */
+  if (!location.hash || location.hash === '#portada') { var pt = document.getElementById('portada'); if (pt) pt.classList.add('active'); }
+
   switchSession();
   if (!C.SUPABASE_URL || !C.SUPABASE_ANON_KEY) { bootApp(); return; }
   status('wait');

@@ -36,6 +36,9 @@ var CONFIG = {
     { n: 'Ernesto Barrera', c: 'Ernesto', z: 'México', f: 'img/equipo/ernesto.jpg' },
     { n: 'Jesús Chávez', c: 'Jesús', z: 'Jefe de Arquitectura', f: 'img/equipo/jesus.png' }
   ]);
+  /* Imágenes que las dinámicas cargan por JavaScript: app.js las precarga */
+  var PRE = window.WS01_PRE = window.WS01_PRE || [];
+  EXE5.forEach(function (e) { PRE.push(e.f); });
   function seedTs(i) { return new Date(Date.UTC(2026, 0, 1, 0, 0, i)).toISOString(); }
   function exe(n) { return EXE5.filter(function (e) { return e.n === n; })[0]; }
   /* Estado de una experiencia (los registros antiguos «Vigente» se leen como «En curso») */
@@ -444,6 +447,7 @@ var CONFIG = {
       lac: { n: 'Lácteos y bebidas', ladder: { S: '¿En qué etapas requieren frío: proceso, almacenamiento o despacho?', P: '¿Hay picos de demanda que superan su capacidad de enfriamiento?', I: '¿Cómo impacta en la vida útil del producto o en las devoluciones?', N: '¿Qué valor tendría una solución más eficiente en energía y agua?' } },
       otr: { n: 'Otras industrias', ladder: { S: '¿En qué parte de su proceso la temperatura es crítica?', P: '¿Qué problemas operativos les genera hoy el control de temperatura?', I: '¿Cómo afecta a su productividad, calidad o seguridad?', N: '¿Qué resultado esperarían de una solución bien dimensionada?' } }
     };
+    Object.keys(L).forEach(function (k) { PRE.unshift(L[k].img); });
     var sec = UI.get('sp-s', 'gen'), ltr = UI.get('sp-l', 'S');
     function render() {
       $$('#sp-sect button').forEach(function (b) { b.classList.toggle('on', b.dataset.s === sec); });
@@ -611,6 +615,7 @@ var CONFIG = {
         ctx: 'Industria de alimentos con una instalación de refrigeración de unos 15 años y operación 24/7. Solicita cotizar el reemplazo de equipos existentes y compararlo con la propuesta de su proveedor habitual.',
         req: '«Nuestros equipos ya tienen varios años de operación. Tenemos una propuesta de nuestro proveedor habitual y queremos conocer qué alternativa nos pueden ofrecer.»' }
     ];
+    CASES.forEach(function (c) { if (c.img) PRE.push(c.img); });
     var EV = [
       { t: 'Recorte de CAPEX', d: 'El cliente informa que el presupuesto disponible se reduce. ¿Cómo sostenemos el valor sin perder la oportunidad?', i: 'dollar' },
       { t: 'Nuevo decisor', d: 'Se incorpora a la conversación alguien con poder de decisión y otras prioridades. ¿Cómo lo integramos?', i: 'users' },

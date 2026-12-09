@@ -70,19 +70,27 @@
   }
 
   /* ---------- Precarga y decodificación de imágenes (evita el retraso al entrar) ---------- */
-  var warmed = [];
+  var warmed = {}, keep = [];
   function warmImg(src) {
-    if (!src || warmed.indexOf(src) > -1) return;
-    warmed.push(src);
+    if (!src || warmed[src]) return;
+    warmed[src] = 1;
     var im = new Image(); im.decoding = 'async'; im.src = src;
+    keep.push(im);   // se conserva la referencia para que la imagen siga decodificada
     if (im.decode) im.decode().catch(function () { });
+  }
+  function bgUrls(el) {
+    var st = el.getAttribute('style') || '', out = [], m, re = /url\((['"]?)([^'")]+)\1\)/g;
+    while ((m = re.exec(st))) out.push(m[2].replace(/^\.\.\//, ''));
+    return out;
   }
   function warmSlide(k) {
     var s = slides[k]; if (!s || s._warm) return; s._warm = 1;
     $$('img', s).forEach(function (im) { warmImg(im.currentSrc || im.src); });
+    $$('[style*="url("]', s).forEach(function (el) { bgUrls(el).forEach(warmImg); });
   }
   function warmAround(i) { warmSlide(i + 1); warmSlide(i - 1); warmSlide(i + 2); }
   function warmAll() {
+    (window.WS01_PRE || []).forEach(warmImg);
     var k = 0, idle = window.requestIdleCallback || function (f) { return setTimeout(f, 120); };
     (function step() { if (k >= slides.length) return; warmSlide(k++); idle(step); })();
   }
@@ -571,7 +579,7 @@
   if (/[?&]all\b/.test(location.search)) document.documentElement.classList.add('show-all');
   var start = slides.findIndex(function (s) { return '#' + s.id === location.hash; });
   go(start > -1 ? start : 0, 1);
-  window.addEventListener('load', function () { setTimeout(warmAll, 1500); });
+  setTimeout(warmAll, 600);
   requestAnimationFrame(function () { deck.classList.add('ready'); });
 
   /* ---------- Insignia del hosting (p. ej. «Powered by Netlify») ----------
