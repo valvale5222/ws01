@@ -9,7 +9,7 @@
 <link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&family=Geist+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 <link rel="stylesheet" href="css/bloques.css">
 <link rel="stylesheet" href="css/identidad.css">
@@ -788,9 +788,43 @@
           <div class="refs rfx">
             <div class="ref nat" style="--img:url(../img/fotos/sala-maquinas.jpg);--d:.1s"><span class="ref-tag"><svg class="i"><use href="#i-leaf"/></svg>Natural</span><span class="ref-f">NH<sub>3</sub></span><h3>Amoníaco <small>NH₃ · R717</small></h3><p>Alta eficiencia energética; referente en grandes instalaciones industriales.</p><p class="ref-c"><b>A considerar:</b> exige diseño, operación, detección y gestión de seguridad adecuados.</p></div>
             <div class="ref nat" style="--img:url(../img/fotos/sala-co2.jpg);--d:.3s"><span class="ref-tag"><svg class="i"><use href="#i-leaf"/></svg>Natural</span><span class="ref-f">CO<sub>2</sub></span><h3>Dióxido de carbono <small>CO₂ · R744</small></h3><p>Mínimo impacto climático y buen desempeño en baja temperatura y sistemas en cascada.</p><p class="ref-c"><b>A considerar:</b> opera a altas presiones y requiere diseño y componentes específicos.</p></div>
-            <div class="ref syn" style="--img:url(../img/fotos/sala-freon.jpg);--d:.5s"><span class="ref-tag"><svg class="i"><use href="#i-flask"/></svg>Sintético</span><span class="ref-f">HFC<small>HFO</small></span><h3>Refrigerantes sintéticos <small>HFC · HFO · «freones»</small></h3><p>También tienen aplicaciones válidas; frecuentes en instalaciones de menor escala.</p><p class="ref-c"><b>A considerar:</b> comparar propiedades, seguridad y normativa creciente.</p></div>
+            <div class="ref syn rx-src" style="--img:url(../img/fotos/sala-freon.jpg);--d:.5s" title="Doble clic para ampliar"><span class="rx-hint" aria-hidden="true"><svg class="i"><use href="#i-maximize"/></svg></span><span class="ref-tag"><svg class="i"><use href="#i-flask"/></svg>Sintético</span><span class="ref-f">HFC<small>HFO</small></span><h3>Refrigerantes sintéticos <small>HFC · HFO · «freones»</small></h3><p>También tienen aplicaciones válidas; frecuentes en instalaciones de menor escala.</p><p class="ref-c"><b>A considerar:</b> comparar propiedades, seguridad y normativa creciente.</p></div>
           </div>
           <p class="band"><svg class="i"><use href="#i-leaf"/></svg>Nos orientamos a soluciones con&nbsp;<span>refrigerantes naturales.</span></p>
+          <!-- Vista ampliada de «Refrigerantes sintéticos» (doble clic en la tarjeta) -->
+          <div class="rx" aria-hidden="true">
+            <button class="rx-x" type="button" title="Cerrar (doble clic también vuelve)"><svg class="i"><use href="#i-x"/></svg></button>
+            <header class="rx-hd">
+              <span class="rx-k"><svg class="i"><use href="#i-flask"/></svg>Refrigerantes sintéticos</span>
+              <h3>Una transición <em>inevitable</em></h3>
+            </header>
+            <div class="rx-hist">
+              <div class="rx-m"><b>1987</b><strong>Protocolo de Montreal</strong><p>Eliminación progresiva de sustancias que deterioran la capa de ozono.</p></div>
+              <div class="rx-m"><b>2016</b><strong>Enmienda de Kigali</strong><p>Reducción de los HFC por su elevado impacto en el calentamiento global.</p></div>
+            </div>
+            <div class="rx-pe">
+              <p class="rx-lbl"><svg class="i"><use href="#i-flag"/></svg>Cronograma en Perú</p>
+              <div class="rx-r22">
+                <h4>R-22 <span>HCFC</span></h4>
+                <div class="rx-tl">
+                  <div class="rx-y"><b>2030</b><span>Fin del consumo regular</span></div>
+                  <div class="rx-ex"><span>Excepción limitada para mantenimiento</span></div>
+                  <div class="rx-y end"><b>2040</b><span>Eliminación del consumo regulado</span></div>
+                </div>
+              </div>
+              <div class="rx-hfc">
+                <h4>R-404A <i>y</i> R-507A <span>HFC</span></h4>
+                <p class="rx-sub">Reducción progresiva del consumo nacional de HFC</p>
+                <div class="rx-bars">
+                  <div class="rx-bar" style="--p:10;--i:0"><b>2029</b><span class="rx-tr"><i></i></span><em>−10%</em></div>
+                  <div class="rx-bar" style="--p:30;--i:1"><b>2035</b><span class="rx-tr"><i></i></span><em>−30%</em></div>
+                  <div class="rx-bar" style="--p:50;--i:2"><b>2040</b><span class="rx-tr"><i></i></span><em>−50%</em></div>
+                  <div class="rx-bar" style="--p:80;--i:3"><b>2045</b><span class="rx-tr"><i></i></span><em>−80%</em></div>
+                </div>
+              </div>
+            </div>
+            <p class="rx-end"><b>Diseñamos soluciones pensando en el futuro.</b><span><svg class="i"><use href="#i-leaf"/></svg>Nos orientamos a refrigerantes naturales: <strong>NH₃</strong> y <strong>CO₂</strong>.</span></p>
+          </div>
         </div>
       </div>
       <div class="tab-panel" data-panel="4">
@@ -1042,27 +1076,22 @@
   </section>
 
   <!-- ===================================================================
-       11 · KAHOOT!
+       11 · FRIZZ!
        =================================================================== -->
-  <section class="slide dark kahoot" id="kahoot" data-block="1" data-title="¡Pongamos a prueba nuestros conocimientos!">
-    <div class="kh-shapes" aria-hidden="true">
-      <svg class="kh s1" viewBox="0 0 100 100"><path d="M50 8L94 88H6z"/></svg>
-      <svg class="kh s2" viewBox="0 0 100 100"><path d="M50 4L96 50 50 96 4 50z"/></svg>
-      <svg class="kh s3" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/></svg>
-      <svg class="kh s4" viewBox="0 0 100 100"><rect x="10" y="10" width="80" height="80" rx="6"/></svg>
-    </div>
-    <div class="kh-glow" aria-hidden="true"></div>
-    <div class="kh-body">
-      <p class="kh-brand rv">Kahoot!</p>
-      <h2 class="kh-title rv">¡Pongamos a prueba<br>nuestros <span>conocimientos</span>!</h2>
-      <div class="kh-tiles rv">
-        <span class="t1"><svg viewBox="0 0 100 100"><path d="M50 12L90 84H10z"/></svg></span>
-        <span class="t2"><svg viewBox="0 0 100 100"><path d="M50 8L92 50 50 92 8 50z"/></svg></span>
-        <span class="t3"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40"/></svg></span>
-        <span class="t4"><svg viewBox="0 0 100 100"><rect x="14" y="14" width="72" height="72" rx="6"/></svg></span>
+  <section class="slide dark frizz" id="frizz" data-block="1" data-title="¡Pongamos a prueba nuestros conocimientos!">
+    <div class="fz-grid" aria-hidden="true"></div>
+    <div class="fz-body">
+      <div class="fz-copy">
+        <p class="fz-eyebrow rv"><i></i>Actividades en vivo · Grupo Friopacking</p>
+        <p class="fz-brand rv">Frizz!</p>
+        <h2 class="fz-title rv">¡Pongamos a prueba<br>nuestros <span>conocimientos</span>!</h2>
+        <p class="fz-sub rv">Ingresamos a <b>frizz-gfp.vercel.app</b> y escribimos el código que aparece en pantalla.</p>
+        <a class="fz-go rv" id="fz-link" href="https://frizz-gfp.vercel.app/" target="_blank" rel="noopener">Abrir Frizz!<svg class="i"><use href="#i-play"/></svg></a>
       </div>
-      <p class="kh-sub rv">Ingresamos a <b>kahoot.it</b> e introducimos el PIN del juego.</p>
-      <a class="kh-go rv" id="kh-link" href="https://kahoot.it" target="_blank" rel="noopener"><svg class="i"><use href="#i-play"/></svg>Abrir Kahoot!</a>
+      <figure class="fz-mascot rv">
+        <canvas id="fz-canvas" aria-label="Mascota de Frizz!"></canvas>
+        <figcaption>Frizz! te acompaña en cada sesión</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -1311,7 +1340,8 @@
       <div class="tabs rv" data-steps>
         <button data-tab="0" class="on"><svg class="i"><use href="#i-ear"/></svg>Tres preguntas</button>
         <button data-tab="1"><svg class="i"><use href="#i-user"/></svg>Tradicional vs consultivo</button>
-        <button data-tab="2"><svg class="i"><use href="#i-trend"/></svg>Metodología AIDA</button>
+        <button data-tab="2"><svg class="i"><use href="#i-trend"/></svg>Proceso de venta</button>
+        <button data-tab="3"><svg class="i"><use href="#i-wrench"/></svg>Herramientas de venta</button>
       </div>
     </div>
     <div class="stage">
@@ -1365,7 +1395,7 @@
         <div class="bx vc03 aidaw">
           <div class="aida">
             <div class="ai-row step"><span class="ai-l">A</span><span class="ai-t"><b>Atención</b><span>Contacto y presentación: abrimos la puerta.</span></span><span class="ai-ref"><strong>30</strong>cuentas</span></div>
-            <div class="ai-row step"><span class="ai-l">I</span><span class="ai-t"><b>Interés</b><span>Sondeo: preguntamos y escuchamos.</span></span><span class="ai-ref"><strong>10</strong>visitas</span></div>
+            <div class="ai-row step"><span class="ai-l">I</span><span class="ai-t"><b>Interés</b><span>Sondeo: preguntamos y escuchamos para entender la necesidad.</span></span><span class="ai-ref"><strong>10</strong>visitas</span></div>
             <div class="ai-row step"><span class="ai-l">D</span><span class="ai-t"><b>Deseo</b><span>Argumentos y apoyo técnico.</span></span><span class="ai-ref"><strong>4</strong>oportunidades</span></div>
             <div class="ai-row step"><span class="ai-l">A</span><span class="ai-t"><b>Acción</b><span>Objeciones y cierre.</span></span><span class="ai-ref"><strong>1.5</strong>ventas</span></div>
           </div>
@@ -1376,11 +1406,51 @@
           </div>
         </div>
       </div>
+      <div class="tab-panel" data-panel="3">
+        <div class="bx ht">
+          <div class="ht-m ht-s">
+            <div class="ht-h">
+              <span class="ht-tag"><svg class="i"><use href="#i-search"/></svg>Descubrimos la necesidad</span>
+              <p>Metodología de preguntas que nos permite comprender la situación del cliente, identificar sus problemas y desarrollar el valor de nuestra solución.</p>
+            </div>
+            <div class="ht-row">
+              <div class="ht-l" style="--k:0"><i><svg class="i"><use href="#i-search"/></svg></i><b>S</b><strong>Situación</strong><span>Comprendemos el contexto.</span></div>
+              <div class="ht-l" style="--k:1"><i><svg class="i"><use href="#i-alert"/></svg></i><b>P</b><strong>Problema</strong><span>Identificamos las dificultades.</span></div>
+              <div class="ht-l" style="--k:2"><i><svg class="i"><use href="#i-trend"/></svg></i><b>I</b><strong>Implicación</strong><span>Dimensionamos su impacto.</span></div>
+              <div class="ht-l" style="--k:3"><i><svg class="i"><use href="#i-sparkles"/></svg></i><b>N</b><strong>Necesidad de solución</strong><span>Hacemos visible el valor de resolver el problema.</span></div>
+            </div>
+          </div>
+          <div class="ht-link" aria-hidden="true"><span><svg class="i"><use href="#i-link"/></svg></span></div>
+          <div class="ht-m ht-d step">
+            <div class="ht-h">
+              <span class="ht-tag"><svg class="i"><use href="#i-target"/></svg>Calificamos la oportunidad</span>
+              <p>Herramienta que nos permite identificar las condiciones necesarias para avanzar hacia una decisión de compra.</p>
+            </div>
+            <div class="ht-row">
+              <div class="ht-l" style="--k:0"><i><svg class="i"><use href="#i-dollar"/></svg></i><b>D</b><strong>Dinero</strong><span>Capacidad y disponibilidad de inversión.</span></div>
+              <div class="ht-l" style="--k:1"><i><svg class="i"><use href="#i-user"/></svg></i><b>A</b><strong>Autoridad</strong><span>Quién decide y aprueba.</span></div>
+              <div class="ht-l" style="--k:2"><i><svg class="i"><use href="#i-help"/></svg></i><b>N</b><strong>Necesidad</strong><span>Qué problema requiere una solución.</span></div>
+            </div>
+          </div>
+          <p class="ht-msg step"><span><b class="s">SPIN</b> nos ayuda a <em>comprender</em>.</span><i></i><span><b class="d">DAN</b> nos ayuda a <em>calificar</em>.</span></p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- ===================================================================
-       19 · DINÁMICA · ¿QUIÉN DECIDE REALMENTE?
+       21 · EL ARTE DE PREGUNTAR · SPIN
+       =================================================================== -->
+  <section class="slide hero" id="spin" data-block="3" data-title="El arte de preguntar">
+    <div class="hd">
+      <span class="kicker rv"><span class="code"></span>Metodología SPIN</span>
+      <h2 class="h2 rv">El arte de <em>preguntar</em></h2>
+    </div>
+    <div class="bx sx rv" id="sx"></div>
+  </section>
+
+  <!-- ===================================================================
+       22 · DINÁMICA · ¿QUIÉN DECIDE REALMENTE?
        =================================================================== -->
   <section class="slide dark din tabbed" id="din-dan" data-block="3" data-din data-title="¿Quién decide realmente?">
     <div class="din-bg" aria-hidden="true"></div>
@@ -1419,36 +1489,6 @@
           <div class="ds-list"></div>
           <p class="ds-foot">Tener un buen contacto no significa tener asegurada una venta. <b>El resultado es un mapa accionable.</b></p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================
-       20 · EL ARTE DE PREGUNTAR · SPIN
-       =================================================================== -->
-  <section class="slide hero" id="spin" data-block="3" data-title="El arte de preguntar">
-    <div class="hd">
-      <span class="kicker rv"><span class="code"></span>Metodología SPIN</span>
-      <h2 class="h2 rv">El arte de <em>preguntar</em></h2>
-    </div>
-    <div class="sp-sect rv" id="sp-sect">
-      <button data-s="gen" class="on"><svg class="i"><use href="#i-snow"/></svg>Refrigeración industrial</button>
-      <button data-s="agro"><svg class="i"><use href="#i-sprout"/></svg>Agroexportación</button>
-      <button data-s="log"><svg class="i"><use href="#i-truck"/></svg>Centros logísticos</button>
-      <button data-s="car"><svg class="i"><use href="#i-thermo"/></svg>Cárnicos y avícolas</button>
-      <button data-s="lac"><svg class="i"><use href="#i-drop"/></svg>Lácteos y bebidas</button>
-      <button data-s="otr"><svg class="i"><use href="#i-factory"/></svg>Otras industrias</button>
-    </div>
-    <div class="bx sp" id="sp">
-      <div class="sp-rail">
-        <button data-l="S" class="on"><b>S</b><span><strong>Situación</strong><small>Comprender el contexto</small></span></button>
-        <button data-l="P"><b>P</b><span><strong>Problema</strong><small>Encontrar el punto de dolor</small></span></button>
-        <button data-l="I"><b>I</b><span><strong>Implicación</strong><small>Hacer visible el impacto</small></span></button>
-        <button data-l="N"><b>N</b><span><strong>Necesidad de solución</strong><small>Que el cliente vea el valor</small></span></button>
-      </div>
-      <div class="sp-main">
-        <div class="sp-card"><span class="lt"></span><small class="sp-k"></small><h3 class="sp-h"></h3><p class="sp-p"></p></div>
-        <div class="sp-qs"><small>Preguntas para profundizar</small><div class="sp-ql"></div><button class="sp-add"><svg class="i"><use href="#i-plus"/></svg>Agregar al banco SPIN</button></div>
       </div>
     </div>
   </section>
@@ -1925,6 +1965,7 @@
 <!-- nube.js trae la sesión compartida (Supabase) y luego arranca, en orden, los scripts marcados text/ws01 -->
 <script type="text/ws01" src="js/flujos.js"></script>
 <script type="text/ws01" src="js/cuaderno.js"></script>
+<script type="text/ws01" src="js/frizz.js"></script>
 <script type="text/ws01" src="js/dinamicas.js"></script>
 <script type="text/ws01" src="js/app.js"></script>
 <script src="js/nube.js"></script>

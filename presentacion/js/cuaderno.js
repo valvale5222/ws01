@@ -60,8 +60,7 @@
       { k: 'estrategia', l: 'Estrategia', t: 'area', main: 1, req: 1 },
       { k: 'decisor', l: 'Decisor al que nos acerca', t: 'text' },
       { k: 'aporte', l: 'Aporta', t: 'select', o: EXE.concat(['Misael Estrada', 'Valeria Rodríguez', 'Equipo']) }] },
-    { k: 'spin', t: 'SPIN: banco de preguntas', d: 'Preguntas del equipo por sector y tipo.', f: [
-      { k: 'sector', l: 'Sector', t: 'select', o: SECTORES },
+    { k: 'spin', t: 'SPIN: banco de preguntas', d: 'Preguntas del equipo por letra: Situación, Problema, Implicación y Necesidad de solución.', f: [
       { k: 'tipo', l: 'Tipo', t: 'seg', o: ['Situación', 'Problema', 'Implicación', 'Necesidad de solución'] },
       { k: 'pregunta', l: 'Pregunta', t: 'area', main: 1, req: 1 },
       { k: 'proposito', l: 'Propósito', t: 'text' }] },

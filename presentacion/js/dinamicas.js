@@ -10,8 +10,8 @@
 var CONFIG = {
   // 27 · Enlace a la plataforma comercial (también se puede configurar desde la pantalla)
   URL_PLATAFORMA: '',
-  // 11 · Enlace de Kahoot! (por defecto kahoot.it)
-  URL_KAHOOT: 'https://kahoot.it',
+  // 11 · Enlace de Frizz!
+  URL_FRIZZ: 'https://frizz-gfp.vercel.app/',
   // 29 · Reconocimientos: un objeto por categoría. Dejar vacío lo que aún no se defina.
   //      foto: ruta relativa, p. ej. 'img/equipo/victor.jpg'
   RECONOCIMIENTOS: [
@@ -79,8 +79,51 @@ var CONFIG = {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeSide);
   window.addEventListener('load', placeSide); placeSide();
 
-  /* 11 · Kahoot */
-  var kh = $('#kh-link'); if (kh && CONFIG.URL_KAHOOT) kh.href = CONFIG.URL_KAHOOT;
+  /* 11 · Frizz */
+  var fz = $('#fz-link'); if (fz && CONFIG.URL_FRIZZ) fz.href = CONFIG.URL_FRIZZ;
+  // Mascota animada: solo corre mientras la pantalla está visible
+  var fzSl = $('#frizz'), fzCv = $('#fz-canvas'), fzM = null;
+  function fzStart() { if (!fzM && fzCv && window.FrizzMascota) fzM = new window.FrizzMascota(fzCv, { mood: 'happy', pad: 1.12 }); }
+  function fzStop() { if (fzM) { fzM.destroy(); fzM = null; } }
+  if (fzSl) {
+    fzSl.addEventListener('enter', fzStart);
+    fzSl.addEventListener('leave', fzStop);
+    if (fzSl.classList.contains('active')) fzStart();
+  }
+
+  /* 08 · Refrigerantes sintéticos: vista ampliada con doble clic (solo esta tarjeta) */
+  (function () {
+    var src = $('.rx-src'); if (!src) return;
+    var box = src.closest('.refp'), rx = $('.rx', box), sl = src.closest('.slide');
+    // La vista ampliada parte del rectángulo exacto de la tarjeta y crece hasta llenar el panel
+    function fromCard() {
+      var W = box.clientWidth, H = box.clientHeight, l = src.offsetLeft, t = src.offsetTop;
+      rx.style.setProperty('--l', l + 'px'); rx.style.setProperty('--t', t + 'px');
+      rx.style.setProperty('--r', Math.max(0, W - l - src.offsetWidth) + 'px');
+      rx.style.setProperty('--b', Math.max(0, H - t - src.offsetHeight) + 'px');
+    }
+    function noSel() { try { window.getSelection().removeAllRanges(); } catch (e) { } }
+    function open() {
+      if (rx.classList.contains('open')) return;
+      rx.style.transition = 'none'; fromCard(); void rx.offsetWidth; rx.style.transition = '';
+      rx.classList.add('open'); rx.setAttribute('aria-hidden', 'false');
+    }
+    function close(instant) {
+      if (!rx.classList.contains('open')) return;
+      fromCard();
+      if (instant) rx.style.transition = 'none';
+      rx.classList.remove('open'); rx.setAttribute('aria-hidden', 'true');
+      if (instant) { void rx.offsetWidth; rx.style.transition = ''; }
+    }
+    src.addEventListener('dblclick', function () { noSel(); open(); });
+    rx.addEventListener('dblclick', function (e) { if (e.target.closest('.rx-x')) return; noSel(); close(); });
+    $('.rx-x', rx).addEventListener('click', function () { close(); });
+    // Al cambiar de pestaña o de pantalla vuelve a la vista general
+    if (sl) {
+      sl.addEventListener('tabchange', function () { close(true); });
+      sl.addEventListener('leave', function () { close(true); });
+    }
+  })();
 
   /* =====================================================================
      07 · PRIORIDAD DE OPORTUNIDADES
@@ -425,72 +468,202 @@ var CONFIG = {
   })();
 
   /* =====================================================================
-     20 · SPIN
+     21 · SPIN · el arte de preguntar
+     Concepto → preguntas → banco del equipo, guiado por el expositor.
+     Banco: «Balotario SPIN – Grupo Friopacking» (por letra y tema).
      ===================================================================== */
   (function () {
-    var box = $('#sp'); if (!box) return;
+    var box = $('#sx'); if (!box) return;
+    var sl = $('#spin'), ORD = ['S', 'P', 'I', 'N'];
     var L = {
-      S: { k: 'Situación', h: 'Comprender el contexto', p: 'Conocemos su operación antes de proponer. También nos ayuda a romper el hielo.', img: 'img/fotos/planta.jpg' },
-      P: { k: 'Problema', h: 'Identificar necesidades', p: 'Buscamos las necesidades no cubiertas que nuestra solución puede resolver.', img: 'img/fotos/procesos.jpg' },
-      I: { k: 'Implicación', h: 'Descubrir las consecuencias', p: 'Ayudamos al cliente a dimensionar lo que le cuesta no resolver el problema.', img: 'img/fotos/camaras-pt.jpg' },
-      N: { k: 'Necesidad de solución', h: 'Identificar el valor esperado', p: 'El cliente expresa, con sus palabras, el beneficio que busca. Ahí está nuestra propuesta.', img: 'img/fotos/tunel.jpg' }
+      S: { k: 'Situación', c: 'Comprendemos el contexto y la operación actual del cliente.', i: 'search', img: 'img/fotos/planta.jpg' },
+      P: { k: 'Problema', c: 'Identificamos las dificultades y necesidades del cliente.', i: 'alert', img: 'img/fotos/procesos.jpg' },
+      I: { k: 'Implicación', c: 'Dimensionamos las consecuencias de no resolver el problema.', i: 'trend', img: 'img/fotos/camaras-pt.jpg' },
+      N: { k: 'Necesidad de solución', c: 'Ayudamos al cliente a reconocer el valor de resolver su necesidad.', i: 'sparkles', img: 'img/fotos/tunel.jpg' }
     };
-    var Q = {
-      gen: { n: 'Refrigeración industrial', S: ['¿Cómo es hoy su proceso, desde la recepción hasta el despacho?', '¿Qué volumen manejan en el pico de campaña?', '¿Qué infraestructura de frío tienen y cuántos años tiene?', '¿Tercerizan hoy parte del servicio de frío?'],
-        P: ['¿En qué etapa se forman cuellos de botella: túneles, cámaras o despacho?', '¿Tienen rechazos o reclamos por temperatura o deshidratación?', '¿Cómo se comportan sus costos de energía y mantenimiento?', '¿Qué ocurre cuando un equipo falla en plena campaña?'],
-        I: ['¿Cómo afecta a la calidad de su producto un enfriamiento más lento?', '¿Cuánto le costaría seguir tercerizando frío si crece su producción?', '¿Qué arriesga comercialmente si no llega a la capacidad requerida?', '¿Cómo impacta una parada no programada en sus despachos?'],
-        N: ['Si redujéramos el tiempo de enfriamiento, ¿qué ganaría en calidad y en costo?', '¿Qué valor tendría ampliar capacidad por fases, sin detener la operación?', '¿Cuánto le aportaría una solución con menor consumo energético?', '¿Qué necesitaría ver para tomar la decisión?'],
-        ladder: { S: '¿Cuánto procesan hoy en el pico de campaña?', P: '¿En qué etapa se acumula producto esperando frío?', I: '¿Qué les costó tercerizar frío o perder calidad?', N: 'Si enfriaran a tiempo, ¿qué cambiaría en su campaña?' } },
-      agro: { n: 'Agroexportación', ladder: { S: '¿Cuántas toneladas por día procesan en el pico de campaña y con qué productos?', P: '¿En qué momento la fruta espera frío más de lo que debería?', I: '¿Cuánta vida poscosecha o precio pierde un lote que espera?', N: '¿Qué significaría para su campaña enfriar más rápido y despachar a tiempo?' } },
-      log: { n: 'Centros logísticos', ladder: { S: '¿Cuántas posiciones y qué rangos de temperatura manejan hoy?', P: '¿Tienen congestión en andenes o variaciones de temperatura al cargar?', I: '¿Qué costo tiene para ustedes un reclamo por ruptura de la cadena de frío?', N: '¿Qué valor tendría crecer en posiciones sin detener la operación?' } },
-      car: { n: 'Cárnicos y avícolas', ladder: { S: '¿Cómo es su flujo de beneficio, enfriamiento y congelado?', P: '¿Cumplen hoy los tiempos de enfriamiento que exige su proceso?', I: '¿Qué riesgo sanitario o de merma implica no cumplirlos?', N: '¿Qué ganarían con un sistema que asegure temperatura y trazabilidad?' } },
-      lac: { n: 'Lácteos y bebidas', ladder: { S: '¿En qué etapas requieren frío: proceso, almacenamiento o despacho?', P: '¿Hay picos de demanda que superan su capacidad de enfriamiento?', I: '¿Cómo impacta en la vida útil del producto o en las devoluciones?', N: '¿Qué valor tendría una solución más eficiente en energía y agua?' } },
-      otr: { n: 'Otras industrias', ladder: { S: '¿En qué parte de su proceso la temperatura es crítica?', P: '¿Qué problemas operativos les genera hoy el control de temperatura?', I: '¿Cómo afecta a su productividad, calidad o seguridad?', N: '¿Qué resultado esperarían de una solución bien dimensionada?' } }
+    var BANK = {
+      S: [
+        ['Negocio y mercado', ['¿Cómo va el negocio?', '¿Qué tal el precio del mercado esta temporada?', '¿Cuál es tu mayor fortaleza y cómo se diferencian de la competencia?', '¿A qué mercados destinas tu fruta (EE. UU., Europa, Asia)?', '¿Qué exigencias de calidad o certificación te piden tus compradores?']],
+        ['Campaña', ['¿Cuándo inicia tu campaña?', '¿Cómo fue la campaña pasada y cómo viene la próxima?', '¿Cuántas toneladas procesas por día en el pico?', '¿Cuántos días dura tu pico de cosecha?', '¿Qué cultivos manejas y en qué ventanas?']],
+        ['Operación actual', ['¿Tienes packing propio o tomas servicio de terceros?', '¿Cuántos túneles y cámaras tienes y de qué capacidad?', '¿Qué antigüedad tienen tus equipos de frío?', '¿Qué refrigerante usan (amoníaco, freón, CO₂)?', '¿Cómo es tu flujo desde campo hasta despacho?', '¿Cuánto demora la fruta desde la cosecha hasta el ingreso a frío?', '¿En qué parte de su proceso la temperatura es crítica?', '¿Cómo es hoy su proceso, desde la recepción hasta el despacho?', '¿Qué infraestructura de frío tienen y cuántos años tiene?']],
+        ['Infraestructura (Hermética)', ['¿Cuántas puertas y andenes de carga tienes?', '¿Qué tipo y marca de puertas usas (rápidas, seccionales, corredizas)?', '¿Cuántos contenedores despachas por día en el pico?']],
+        ['Servicio (Frioteam)', ['¿Quién te da hoy el mantenimiento?', '¿Son preventivos o correctivos?', '¿Tienes personal técnico propio en planta?', '¿Qué tal el servicio en la zona?']],
+        ['Proyectos y crecimiento', ['¿En qué fase está el proyecto (idea, ingeniería, licitación)?', '¿Deseas invertir en el corto plazo?', '¿Cuál es tu plan de crecimiento o siembra a 3–5 años?', '¿Cuántas hectáreas nuevas entran en producción?', '¿Ya tienes terreno, licencias y factibilidad eléctrica?']],
+        ['Riesgos', ['¿Qué planes de contingencia tienes frente al Niño?', '¿Cómo manejas los cortes de energía?', '¿Tienes grupo electrógeno con capacidad para el frío?']],
+        ['Decisión y relación', ['¿Quiénes participan en la decisión de compra?', '¿Cómo eligen proveedor: por precio, plazo o experiencia?', '¿Qué buscas en una relación con un proveedor?', '¿Con qué proveedores has trabajado y cómo te fue?']]
+      ],
+      P: [
+        ['Calidad de fruta', ['¿Tienes muchos rechazos de fruta por calidad?', '¿Has tenido reclamos en destino por deshidratación, condensación, pudrición o ablandamiento?', '¿Puedes controlar la calidad en el packing donde tomas servicio?', '¿Logras la temperatura de pulpa objetivo en el tiempo que necesitas?']],
+        ['Capacidad y cuellos de botella', ['¿Qué etapa de tu proceso es el cuello de botella: túneles, cámaras o despacho?', '¿Se te acumula fruta caliente esperando ingresar al túnel?', '¿En el pico te falta capacidad de almacenamiento?', '¿Has tenido que derivar fruta a otro packing?']],
+        ['Equipos y operación', ['¿Tienes muchos problemas operativos con tus equipos de frío?', '¿Cuántas paradas no programadas tuviste la campaña pasada?', '¿Tus equipos consumen más energía de lo esperado?', '¿Tienes problemas de hielo en evaporadores o de deshielo deficiente?', '¿Hay fugas de refrigerante recurrentes?']],
+        ['Infraestructura', ['¿Tus puertas pierden frío o se dañan por impacto de montacargas?', '¿Tienes condensación o escarcha en las zonas de carga?', '¿Tus andenes y niveladores generan demoras al cargar contenedores?']],
+        ['Servicio técnico', ['¿Estás satisfecho con los costos de tu servicio de mantenimiento?', '¿Cuánto demora tu proveedor en atender una emergencia?', '¿Tienes repuestos críticos en stock?', '¿Tu proveedor actual conoce a fondo tu instalación?', '¿Cómo se comportan sus costos de energía y mantenimiento?']],
+        ['Proyecto', ['¿Qué buscas con la construcción de tu packing?', '¿Qué te preocupa más del proyecto: plazo, costo o desempeño?', '¿Has tenido malas experiencias con contratistas que no cumplieron plazos?', '¿Tu proyecto llegará a tiempo para la campaña?']],
+        ['Gestión y finanzas', ['¿Cuáles son tus mayores retos en el área o la empresa?', '¿Qué te limita financieramente para tomar la decisión?', '¿Tienes presión de tus accionistas por el retorno de la inversión?', '¿Cumples con las auditorías de tus clientes (BRC, GlobalG.A.P., SMETA)?']]
+      ],
+      I: [
+        ['Enfriamiento lento', ['¿Cuánto peso pierde la fruta por cada hora de espera caliente?', 'Si la fruta se deshidrata, ¿cuánto dejas de facturar por caja?', '¿Cuánto te cuesta un contenedor rechazado o con descuento en destino?', '¿Cómo afecta a la calidad de su producto un enfriamiento más lento?']],
+        ['Condensación', ['¿Qué pasa con tu fruta cuando se condensa al salir de la cámara?', '¿Cuántos reclamos o descuentos te generó eso?', '¿Qué impacto tiene en tu relación con el comprador?']],
+        ['Falta de capacidad', ['Si derivas fruta a otro packing, ¿cuánto pagas por kilo y cuánto control pierdes?', '¿Cuánto tiempo extra implica el traslado?', '¿Qué ocurre si en el pico no tienes dónde guardar la fruta?']],
+        ['Tiempos de batch', ['Si el batch demora más, ¿cuántos ciclos menos haces por día?', '¿Cuántas toneladas dejas de procesar en la campaña?', 'Menos peso y menos calidad, ¿cuánto suman en ingresos perdidos?']],
+        ['Fallas de equipos', ['¿Cuánto te costó la última parada en plena campaña?', '¿Cuánta fruta estaba en riesgo durante esa falla?', '¿Cuánto pagaste por atención de emergencia fuera de horario?']],
+        ['Energía', ['¿Cuánto representa la energía en tu costo por caja?', 'Si tus equipos son ineficientes, ¿cuánto pagas de más al año?']],
+        ['Puertas y andenes', ['¿Cuánto frío pierdes por puertas abiertas o dañadas?', '¿Cuánto demora cargar un contenedor y cuánto cuesta esa demora en sobrestadía?']],
+        ['Proyecto tardío', ['Si la planta no está lista para la campaña, ¿cuánta fruta tendrías que maquilar afuera?', '¿Cuánto te cuesta un mes de retraso?', '¿Qué impacto tendría en tus contratos con compradores?']],
+        ['Visión de éxito', ['¿Qué te motivaría a trabajar con nosotros?', '¿Cuál sería el resultado final de la ampliación o la planta nueva?', '¿Cómo definirías el éxito si llegamos a trabajar juntos?']]
+      ],
+      N: [
+        ['Túnel rápido', ['¿Evitarías la deshidratación con menores tiempos de enfriamiento?', 'Si reduces el batch de X a Y horas, ¿cuántas toneladas más procesarías por día?', '¿Te ayudaría llegar a la temperatura de pulpa en la mitad del tiempo?']],
+        ['Ampliación o planta nueva', ['¿Con este diseño cumples con reducir tus cuellos de botella?', 'Si tuvieras capacidad propia en el pico, ¿cuánto ahorrarías en maquila?', '¿Te daría tranquilidad un contrato EPC con plazo y desempeño garantizados?', '¿Qué resultado esperarían de una solución bien dimensionada?']],
+        ['Antecámara y control de condensación', ['¿Eliminar la condensación reduciría tus reclamos en destino?', '¿Te sería útil un control de temperatura y humedad en tiempo real?']],
+        ['Eficiencia energética', ['Si bajas tu consumo un 15–20 %, ¿en qué reinvertirías ese ahorro?', '¿Te interesaría evaluar el retorno de cambiar a equipos más eficientes?', '¿Cuánto le aportaría una solución con menor consumo energético?']],
+        ['Hermética', ['¿Puertas rápidas y sellos de andén reducirían tu pérdida de frío y tus tiempos de carga?', '¿Te ayudaría acortar el tiempo de carga de cada contenedor?']],
+        ['Frioteam', ['¿Un mantenimiento preventivo con respuesta garantizada en X horas evitaría paradas en campaña?', '¿Te daría seguridad tener repuestos críticos en stock y técnicos en la zona?', '¿Te sería útil un contrato anual con costo fijo?']],
+        ['Financiamiento', ['¿Un esquema de pagos por hitos te facilitaría la decisión?', '¿Te ayudaría implementar por etapas, empezando por el cuello de botella?']],
+        ['Cierre', ['Si resolvemos X e Y, ¿estarías listo para avanzar?', '¿Qué necesitarías ver en la propuesta para tomar la decisión?', '¿Hay algo más que yo pueda hacer por ti?', '¿Cuál sería el siguiente paso para concretarlo?']]
+      ]
     };
-    Object.keys(L).forEach(function (k) { PRE.unshift(L[k].img); });
-    var sec = UI.get('sp-s', 'gen'), ltr = UI.get('sp-l', 'S');
-    function render() {
-      $$('#sp-sect button').forEach(function (b) { b.classList.toggle('on', b.dataset.s === sec); });
-      $$('.sp-rail button', box).forEach(function (b) { b.classList.toggle('on', b.dataset.l === ltr); });
-      var d = L[ltr], card = $('.sp-card', box);
-      card.style.backgroundImage = 'url(' + d.img + ')';
-      $('.lt', card).textContent = ltr; $('.sp-k', card).textContent = d.k; $('.sp-h', card).textContent = d.h; $('.sp-p', card).textContent = d.p;
-      card.classList.remove('in'); void card.offsetWidth; card.classList.add('in');
-      var qs = [], s = Q[sec], hid = UI.get('sp-hide', []);
-      function key(t) { return sec + '|' + ltr + '|' + t; }
-      if (sec !== 'gen') qs.push({ t: s.ladder[ltr], g: s.n, k: 'sec' });
-      Q.gen[ltr].forEach(function (t) { qs.push({ t: t, g: 'General', k: 'gen' }); });
-      qs = qs.filter(function (q) { return hid.indexOf(key(q.t)) < 0; });
-      NB.list('spin').filter(function (r) { var tl = (r.tipo || '').charAt(0); return (tl === ltr || !tl) && (r.sector === s.n || (!r.sector && sec === 'gen')); })
-        .forEach(function (r) { qs.push({ t: r.pregunta, g: 'Equipo', k: 'own', id: r.id }); });
-      $('.sp-ql', box).innerHTML = qs.length ? qs.map(function (q, i) {
-        return '<div class="spq ' + q.k + '" style="--d:' + (i * 60) + 'ms"' + (q.id ? ' data-id="' + q.id + '"' : ' data-q="' + esc(key(q.t)) + '"') + '>' +
-          '<div class="spq-h"><span>' + esc(q.g) + '</span><div class="spq-a">' + (q.id ? '<button data-a="e" title="Editar">' + ico('edit') + '</button>' : '') + '<button data-a="d" title="Eliminar pregunta">' + ico('trash') + '</button></div></div>' +
-          '<p>' + esc(q.t) + '</p></div>';
-      }).join('') : '<p class="spq-e">Sin preguntas en esta etapa. Agreguemos una al banco SPIN.</p>';
-      var ld = s.ladder;
-      if ($('.sp-steps', box)) $('.sp-steps', box).innerHTML = ['S', 'P', 'I', 'N'].map(function (l) { return '<div class="sps' + (l === ltr ? ' on' : '') + '" data-l="' + l + '"><b>' + l + '</b><p>' + esc(ld[l]) + '</p></div>'; }).join('<svg class="i sps-ar"><use href="#i-chevr"/></svg>');
+    ORD.forEach(function (k) { PRE.unshift(L[k].img); });
+
+    var ltr = UI.get('sp-l', 'S'); if (ORD.indexOf(ltr) < 0) ltr = 'S';
+    var shown = false, page = 0, pages = [[]], items = [], swT = 0, MAXP = 4;
+
+    /* Estructura fija: 4 paneles apilados (se funden), barra S·P·I·N y hoja de preguntas.
+       Las transiciones solo usan opacity, transform y clip-path: nada recalcula la composición. */
+    box.innerHTML = ORD.map(function (l) {
+      var d = L[l];
+      return '<div class="sx-p" data-l="' + l + '" style="--img:url(' + d.img + ')">' +
+        '<span class="sx-big" aria-hidden="true">' + l + '</span>' +
+        '<div class="sx-txt"><i class="sx-ic">' + ico(d.i) + '</i><h3>' + d.k + '</h3><p>' + d.c + '</p>' +
+          '<button class="sx-tg">' + ico('eye') + '<span>Mostrar preguntas</span><em class="sx-n"></em></button></div>' +
+        '<div class="sx-hi"><div class="sx-hn"><small>Banco de preguntas · SPIN</small><h4>' + d.k + '</h4></div>' +
+          '<span class="sx-cnt"></span><button class="sx-back">' + ico('chevl') + 'Volver al concepto</button></div>' +
+        '</div>';
+    }).join('') +
+      '<div class="sx-rail">' + ORD.map(function (l) {
+        return '<button class="sx-mini" data-l="' + l + '" title="' + L[l].k + '"><b>' + l + '</b><span>' + L[l].k + '</span></button>';
+      }).join('') + '</div>' +
+      '<div class="sx-qa"><div class="sx-ql"></div><div class="sx-qf"><div class="sx-pg"></div><button class="sx-add">' + ico('plus') + 'Agregar pregunta</button></div></div>';
+    var ql = $('.sx-ql', box);
+
+    function pnl(l) { return $('.sx-p[data-l="' + (l || ltr) + '"]', box); }
+    function norm(t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
+    function letterOf(r) { var t = (r.tipo || '').charAt(0).toUpperCase(); return ORD.indexOf(t) >= 0 ? t : 'S'; }
+    // Eliminaciones del banco: claves nuevas «v2|L|texto» y las anteriores «sector|L|texto»
+    function isHidden(l, t) { var suf = '|' + l + '|' + t; return UI.get('sp-hide', []).some(function (k) { return String(k).slice(-suf.length) === suf; }); }
+    function build(l) {
+      var out = [], seen = {};
+      BANK[l].forEach(function (g) {
+        g[1].forEach(function (t) { var n = norm(t); if (seen[n] || isHidden(l, t)) return; seen[n] = 1; out.push({ t: t, g: g[0] }); });
+      });
+      NB.list('spin').forEach(function (r) {
+        if (!r.pregunta || letterOf(r) !== l) return;
+        var n = norm(r.pregunta); if (seen[n]) return; seen[n] = 1;
+        out.push({ t: r.pregunta, g: 'Equipo', id: r.id });
+      });
+      return out;
     }
-    $('#sp-sect').addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; sec = b.dataset.s; UI.set('sp-s', sec); render(); });
+    function itemHTML(q, i, d) {
+      return '<div class="sxq' + (q.id ? ' own' : '') + '" data-i="' + i + '"' + (d != null ? ' style="--d:' + d + 'ms"' : '') + '>' +
+        '<span class="sxq-n">' + String(i + 1).padStart(2, '0') + '</span>' +
+        '<div class="sxq-b"><small>' + esc(q.g) + '</small><p>' + esc(q.t) + '</p></div>' +
+        '<div class="sxq-a">' + (q.id ? '<button data-a="e" title="Editar">' + ico('edit') + '</button>' : '') + '<button data-a="d" title="Eliminar pregunta">' + ico('trash') + '</button></div></div>';
+    }
+    /* Páginas de 3–4 preguntas según su altura real (la tipografía nunca se reduce) */
+    function paginate() {
+      var H = ql.clientHeight;
+      items = build(ltr);
+      var m = document.createElement('div'); m.className = 'sx-meas';
+      m.innerHTML = items.map(function (q, i) { return itemHTML(q, i); }).join('');
+      ql.appendChild(m);
+      var hs = Array.prototype.map.call(m.children, function (e) { return e.offsetHeight; });
+      ql.removeChild(m);
+      pages = []; var cur = [], h = 0;
+      items.forEach(function (q, i) {
+        if (cur.length && (h + hs[i] > H || cur.length >= MAXP)) { pages.push(cur); cur = []; h = 0; }
+        h += hs[i]; cur.push(i);
+      });
+      if (cur.length || !pages.length) pages.push(cur);
+      page = Math.max(0, Math.min(page, pages.length - 1));
+    }
+    // mode: 'reveal' (tras la transformación), 'page' (cambio de página) o nada (actualización sin animar)
+    function paint(mode) {
+      var n = items.length, p = pnl();
+      $('.sx-n', p).textContent = n; $('.sx-cnt', p).textContent = n + (n === 1 ? ' pregunta' : ' preguntas');
+      var base = mode === 'reveal' ? 380 : 0;
+      ql.innerHTML = n ? pages[page].map(function (i, k) { return itemHTML(items[i], i, mode ? base + k * 70 : null); }).join('')
+        : '<p class="sx-e">Sin preguntas en esta etapa. Agreguemos una al banco SPIN.</p>';
+      ql.classList.toggle('anim', !!mode);
+      var P = pages.length;
+      $('.sx-pg', box).innerHTML = P > 1 ? '<button data-p="-1" title="Anteriores"' + (page ? '' : ' disabled') + '>' + ico('chevl') + '</button>' +
+        '<span class="sx-dots">' + pages.map(function (_, k) { return '<i' + (k === page ? ' class="on"' : '') + '></i>'; }).join('') + '</span>' +
+        '<b>' + (page + 1) + ' / ' + P + '</b>' +
+        '<button data-p="1" title="Siguientes"' + (page < P - 1 ? '' : ' disabled') + '>' + ico('chevr') + '</button>' : '';
+    }
+    function counts() { var n = build(ltr).length, p = pnl(); $('.sx-n', p).textContent = n; $('.sx-cnt', p).textContent = n + (n === 1 ? ' pregunta' : ' preguntas'); }
+    function apply() {
+      box.dataset.l = ltr;
+      $$('.sx-p', box).forEach(function (p) { p.classList.toggle('on', p.dataset.l === ltr); });
+      $$('.sx-mini', box).forEach(function (b) { b.classList.toggle('on', b.dataset.l === ltr); });
+      box.classList.toggle('q', shown);
+    }
+    function setLetter(l) {
+      if (l === ltr && !shown) return;
+      clearTimeout(swT); ltr = l; UI.set('sp-l', l); shown = false; page = 0; apply(); counts();
+    }
+    function toggle(v) {
+      clearTimeout(swT); shown = v == null ? !shown : v; page = 0;
+      if (shown) { paginate(); paint('reveal'); }
+      apply();
+    }
+    // Cambio de página: solo la lista se funde y se reemplaza
+    function goPage(p) {
+      if (p < 0 || p >= pages.length || p === page) return false;
+      page = p; clearTimeout(swT); ql.classList.add('out');
+      swT = setTimeout(function () { paint('page'); ql.classList.remove('out'); }, 140);
+      return true;
+    }
+    function update() { if (shown) { paginate(); paint(); } else counts(); }
+
     box.addEventListener('click', function (e) {
-      var b = e.target.closest('.sp-rail button, .sps'); if (b) { ltr = b.dataset.l; UI.set('sp-l', ltr); render(); return; }
-      if (e.target.closest('.sp-add')) { NB.edit('spin', null, { sector: Q[sec].n, tipo: L[ltr].k }); return; }
-      var o = e.target.closest('.spq [data-a]'); if (!o) return;
-      var q = o.closest('.spq');
-      if (o.dataset.a === 'e') { NB.edit('spin', q.dataset.id); return; }
-      if (q.dataset.id) { NB.del('spin', q.dataset.id); return; }
-      NB.confirm({ title: 'Eliminar pregunta', msg: '¿Quitamos esta pregunta del banco SPIN de este sector?', ok: 'Eliminar' }).then(function (ok) {
+      var m = e.target.closest('.sx-mini'); if (m) { setLetter(m.dataset.l); return; }
+      if (e.target.closest('.sx-tg')) { toggle(true); return; }
+      if (e.target.closest('.sx-back')) { toggle(false); return; }
+      var pb = e.target.closest('.sx-pg button'); if (pb) { goPage(page + (+pb.dataset.p)); return; }
+      if (e.target.closest('.sx-add')) { NB.edit('spin', null, { tipo: L[ltr].k }); return; }
+      var a = e.target.closest('.sxq [data-a]'); if (!a) return;
+      var q = items[+a.closest('.sxq').dataset.i]; if (!q) return;
+      if (q.id) { if (a.dataset.a === 'e') NB.edit('spin', q.id); else NB.del('spin', q.id); return; }
+      NB.confirm({ title: 'Eliminar pregunta', msg: '¿Quitamos esta pregunta del banco SPIN?', ok: 'Eliminar' }).then(function (ok) {
         if (!ok) return;
-        var h = UI.get('sp-hide', []).slice(); h.push(q.dataset.q); UI.set('sp-hide', h); render();
+        var h = UI.get('sp-hide', []).slice(); h.push('v2|' + ltr + '|' + q.t); UI.set('sp-hide', h); update();
       });
     });
-    NB.on(function (k) { if (k === 'spin') render(); });
-    render();
-    /* Teclado: recorrer S → P → I → N antes de avanzar */
-    var sl = $('#spin');
-    sl._next = function () { var o = ['S', 'P', 'I', 'N'], i = o.indexOf(ltr); if (i < 3) { ltr = o[i + 1]; UI.set('sp-l', ltr); render(); return true; } return false; };
-    sl._prev = function () { var o = ['S', 'P', 'I', 'N'], i = o.indexOf(ltr); if (i > 0) { ltr = o[i - 1]; UI.set('sp-l', ltr); render(); return true; } return false; };
-    sl.addEventListener('enter', function (e) { ltr = e.detail < 0 ? 'N' : 'S'; render(); });
+    // Registros del equipo (local o en vivo): solo se actualiza la lista; si se agregó una pregunta, se muestra su página
+    NB.on(function (k) {
+      if (k !== 'spin') return;
+      if (!shown) { counts(); return; }
+      var before = items.length; paginate();
+      if (items.length > before && items[items.length - 1].id) page = pages.length - 1;
+      paint();
+    });
+    document.addEventListener('ws01:ui', function (e) { if (e.detail && e.detail.k === 'sp-hide') update(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
+
+    /* Teclado / rueda: el expositor guía concepto → preguntas → páginas → siguiente letra */
+    sl._next = function () {
+      if (!shown) { toggle(true); return true; }
+      if (goPage(page + 1)) return true;
+      var i = ORD.indexOf(ltr); if (i < 3) { setLetter(ORD[i + 1]); return true; }
+      return false;
+    };
+    sl._prev = function () {
+      if (shown) { if (goPage(page - 1)) return true; toggle(false); return true; }
+      var i = ORD.indexOf(ltr); if (i > 0) { setLetter(ORD[i - 1]); return true; }
+      return false;
+    };
+    sl.addEventListener('enter', function (e) { clearTimeout(swT); ltr = e.detail < 0 ? 'N' : 'S'; shown = false; page = 0; apply(); counts(); });
+    apply(); counts();
   })();
 
   /* Botones genéricos de registro: [data-nb-add] */
