@@ -66,6 +66,9 @@ kbd { display: inline-block; min-width: 26px; padding: 2px 8px; border-radius: 6
 
 /* ---------- Barra de control ---------- */
 #chrome { position: absolute; left: 0; right: 0; bottom: 0; height: 76px; z-index: 40; display: flex; align-items: center; gap: 30px; padding: 0 36px 0 120px; color: var(--muted); font: 600 16px var(--fb); transition: color .4s; }
+html:not(.ws-ready) #chrome { opacity: 0; visibility: hidden; }   /* la barra aparece cuando la presentación está lista */
+html.ws-ready #chrome { animation: chromeIn .5s ease both; }
+@keyframes chromeIn { from { opacity: 0; } }
 #chrome .blk { width: 430px; display: flex; align-items: center; gap: 12px; letter-spacing: .03em; white-space: nowrap; overflow: hidden; }
 #chrome .blk b { font: 800 16px var(--fd); color: var(--teal); }
 #progress { flex: 1; display: flex; gap: 6px; height: 22px; align-items: center; }

@@ -176,6 +176,7 @@ var CONFIG_NUBE = {
     })(0);
   }
   function afterBoot() {
+    document.documentElement.classList.add('ws-ready');
     document.body.appendChild(dot);
     if (document.readyState === 'complete') window.dispatchEvent(new Event('load'));
     if (!window.NB || !NB._st) return;
@@ -209,6 +210,11 @@ var CONFIG_NUBE = {
 
   /* Mientras llega la sesión compartida, la portada ya se ve (sin pantalla en blanco) */
   if (!location.hash || location.hash === '#portada') { var pt = document.getElementById('portada'); if (pt) pt.classList.add('active'); }
+
+  /* Los scripts de la presentación se descargan mientras llega la sesión compartida */
+  Array.prototype.forEach.call(document.querySelectorAll('script[type="text/ws01"][src]'), function (o) {
+    var l = document.createElement('link'); l.rel = 'preload'; l.as = 'script'; l.href = o.getAttribute('src'); document.head.appendChild(l);
+  });
 
   switchSession();
   if (!C.SUPABASE_URL || !C.SUPABASE_ANON_KEY) { bootApp(); return; }

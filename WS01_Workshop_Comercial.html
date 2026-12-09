@@ -81,6 +81,9 @@ kbd { display: inline-block; min-width: 26px; padding: 2px 8px; border-radius: 6
 
 /* ---------- Barra de control ---------- */
 #chrome { position: absolute; left: 0; right: 0; bottom: 0; height: 76px; z-index: 40; display: flex; align-items: center; gap: 30px; padding: 0 36px 0 120px; color: var(--muted); font: 600 16px var(--fb); transition: color .4s; }
+html:not(.ws-ready) #chrome { opacity: 0; visibility: hidden; }   /* la barra aparece cuando la presentación está lista */
+html.ws-ready #chrome { animation: chromeIn .5s ease both; }
+@keyframes chromeIn { from { opacity: 0; } }
 #chrome .blk { width: 430px; display: flex; align-items: center; gap: 12px; letter-spacing: .03em; white-space: nowrap; overflow: hidden; }
 #chrome .blk b { font: 800 16px var(--fd); color: var(--teal); }
 #progress { flex: 1; display: flex; gap: 6px; height: 22px; align-items: center; }
@@ -2985,6 +2988,10 @@ button.orbit-node { border: 0; cursor: pointer; font-family: var(--fd); }
 .dm-un { left: 0; bottom: -30px; transform: none; }
 .dm-ax.x { left: auto; right: 0; transform: none; }
 .sm-cases span { font-size: 15px; }
+/* Casos sin monto: número + nombre en una sola fila, centrados */
+.sm-cases button { grid-template-rows: 1fr; column-gap: 14px; }
+.sm-cases b { grid-row: auto; }
+.sm-cases span { font: 800 17px/1.2 var(--fd); letter-spacing: -.005em; }
 .cv-body { top: 104px; }
 .cv-eyebrow { margin-top: 40px; }
 .cv-year { font-size: 160px; }
@@ -9234,6 +9241,7 @@ var CONFIG_NUBE = {
     })(0);
   }
   function afterBoot() {
+    document.documentElement.classList.add('ws-ready');
     document.body.appendChild(dot);
     if (document.readyState === 'complete') window.dispatchEvent(new Event('load'));
     if (!window.NB || !NB._st) return;
@@ -9267,6 +9275,11 @@ var CONFIG_NUBE = {
 
   /* Mientras llega la sesión compartida, la portada ya se ve (sin pantalla en blanco) */
   if (!location.hash || location.hash === '#portada') { var pt = document.getElementById('portada'); if (pt) pt.classList.add('active'); }
+
+  /* Los scripts de la presentación se descargan mientras llega la sesión compartida */
+  Array.prototype.forEach.call(document.querySelectorAll('script[type="text/ws01"][src]'), function (o) {
+    var l = document.createElement('link'); l.rel = 'preload'; l.as = 'script'; l.href = o.getAttribute('src'); document.head.appendChild(l);
+  });
 
   switchSession();
   if (!C.SUPABASE_URL || !C.SUPABASE_ANON_KEY) { bootApp(); return; }

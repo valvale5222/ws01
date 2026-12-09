@@ -1338,6 +1338,10 @@ button.orbit-node { border: 0; cursor: pointer; font-family: var(--fd); }
 .dm-un { left: 0; bottom: -30px; transform: none; }
 .dm-ax.x { left: auto; right: 0; transform: none; }
 .sm-cases span { font-size: 15px; }
+/* Casos sin monto: número + nombre en una sola fila, centrados */
+.sm-cases button { grid-template-rows: 1fr; column-gap: 14px; }
+.sm-cases b { grid-row: auto; }
+.sm-cases span { font: 800 17px/1.2 var(--fd); letter-spacing: -.005em; }
 .cv-body { top: 104px; }
 .cv-eyebrow { margin-top: 40px; }
 .cv-year { font-size: 160px; }
