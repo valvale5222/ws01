@@ -207,14 +207,6 @@ var CONFIG_NUBE = {
   }
   function timeout(p, ms) { return Promise.race([p, new Promise(function (_, ko) { setTimeout(function () { ko(new Error('tiempo de espera agotado')); }, ms); })]); }
 
-  /* Escala 16:9 desde el primer cuadro: sin esto el deck se ve a 1920×1080 (como
-     maximizado) hasta que app.js arranca, que espera a la sesión compartida */
-  (function () {
-    var dk = document.getElementById('deck'); if (!dk) return;
-    function fit0() { dk.style.setProperty('--s', Math.min(window.innerWidth / 1920, window.innerHeight / 1080)); }
-    fit0(); window.addEventListener('resize', fit0);
-  })();
-
   /* Mientras llega la sesión compartida, la portada ya se ve (sin pantalla en blanco) */
   if (!location.hash || location.hash === '#portada') { var pt = document.getElementById('portada'); if (pt) pt.classList.add('active'); }
 

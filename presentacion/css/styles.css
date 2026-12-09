@@ -21,7 +21,6 @@ kbd { display: inline-block; min-width: 26px; padding: 2px 8px; border-radius: 6
 
 /* ---------- Lienzo ---------- */
 #deck { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform: translate(-50%, -50%) scale(var(--s, 1)); overflow: hidden; background: var(--bg); }
-#deck:not([style*="--s"]) { visibility: hidden; }   /* sin escala calculada aún: no se muestra a tamaño completo */
 #slides { position: absolute; inset: 0; }
 .slide { position: absolute; inset: 0; padding: 84px 120px 0; background: var(--bg); opacity: 0; visibility: hidden; transform: translateX(46px); transition: opacity .55s ease, transform .75s var(--ease), visibility 0s .75s; overflow: hidden; }
 .slide.past { transform: translateX(-46px); }

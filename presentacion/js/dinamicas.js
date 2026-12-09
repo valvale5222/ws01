@@ -778,13 +778,13 @@ var CONFIG = {
   (function () {
     var sl = $('#din-cliente'); if (!sl) return;
     var CASES = [
-      { sn: 'Ampliación agroexportadora', t: 'Ampliación de un complejo agroexportador', s: 'Crecer sin detener la operación', amt: '$4.5 MM', int: 'Gerente de Operaciones', img: 'img/fotos/agro-aerea.jpg',
+      { sn: 'Ampliación agroexportadora', t: 'Ampliación de un complejo agroexportador', s: 'Crecer sin detener la operación', int: 'Gerente de Operaciones', img: 'img/fotos/agro-aerea.jpg',
         ctx: 'Agroexportadora de arándanos y uvas con refrigeración industrial instalada. Proyecta aumentar su producción en 45 %, cuenta con un layout preliminar y debe iniciar campaña en diez meses. Solicita una propuesta integral de ampliación.',
         req: '«Necesitamos una propuesta llave en mano para ampliar nuestra planta. Ya tenemos un layout y queremos conocer el costo y el plazo de ejecución.»' },
-      { sn: 'Centro logístico multitemperatura', t: 'Nuevo centro logístico multitemperatura', s: 'Una inversión que depende del modelo de negocio', amt: '$8 MM', int: 'Gerente de Desarrollo de Negocios', img: 'img/fotos/centro-logistico.jpg',
+      { sn: 'Centro logístico multitemperatura', t: 'Nuevo centro logístico multitemperatura', s: 'Una inversión que depende del modelo de negocio', int: 'Gerente de Desarrollo de Negocios', img: 'img/fotos/centro-logistico.jpg',
         ctx: 'Operador de logística seca evalúa ingresar al negocio de frío. Dispone de un terreno de 12,000 m² y busca una propuesta integral de arquitectura, refrigeración, panelería, obras civiles, estructuras e instalaciones complementarias.',
         req: '«Estamos evaluando una inversión importante en almacenamiento de frío. Necesitamos que nos presenten una propuesta competitiva para llevarla a nuestros inversionistas.»' },
-      { sn: 'ByBlue', t: 'ByBlue · centro de acopio en campo', s: 'Nueva exportadora de arándanos', amt: 'USD 450K', int: 'Gerente General y Gerente de Fundo', img: 'img/fotos/arandanos.jpg',
+      { sn: 'ByBlue', t: 'ByBlue · centro de acopio en campo', s: 'Nueva exportadora de arándanos', int: 'Gerente General y Gerente de Fundo', img: 'img/fotos/arandanos.jpg',
         ctx: 'Nueva exportadora de arándanos que, a través de un asesor externo, recibió una propuesta de Friopacking para un centro de acopio en campo: 2 túneles de enfriamiento de 8 pallets (18 ton/día c/u), cámara de almacenamiento y área de despacho, por USD 450,000 + IGV. Diseñada para unas 35 ton/día (100 ha sembradas). Necesita una solución operativa para la próxima campaña, en unos cuatro meses. Ambos interlocutores participan en la decisión final.',
         req: '«Actualmente hemos sembrado 30 hectáreas de arándanos en un terreno alquilado en Ica. Nuestro plan es crecer progresivamente hasta llegar a 100 hectáreas durante los próximos 3 años. Probablemente compraremos un fundo cercano para consolidar nuestra operación, pero aún estamos evaluando esa inversión.»',
         mis: 'conducir una reunión comercial realista y consultiva: comprender el negocio, descubrir la mejor alternativa para el cliente y vender.' }
@@ -807,14 +807,13 @@ var CONFIG = {
     function sellers() { var o = {}; Object.keys(roles).forEach(function (k) { if (roles[k] && roles[k].v) o[roles[k].v] = +k; }); return o; }
     function render() {
       var c = CASES[ci], r = R();
-      $('#sm-cases').innerHTML = CASES.map(function (x, i) { return '<button class="' + (i === ci ? 'on' : '') + '" data-c="' + i + '"><b>' + String(i + 1).padStart(2, '0') + '</b><span>' + esc(x.sn) + '</span><em>' + x.amt + '</em>' + (roles[i] && roles[i].v ? '<i>' + ico('check') + '</i>' : '') + '</button>'; }).join('');
+      $('#sm-cases').innerHTML = CASES.map(function (x, i) { return '<button class="' + (i === ci ? 'on' : '') + '" data-c="' + i + '"><b>' + String(i + 1).padStart(2, '0') + '</b><span>' + esc(x.sn) + '</span>' + (roles[i] && roles[i].v ? '<i>' + ico('check') + '</i>' : '') + '</button>'; }).join('');
       $$('.sm-kk', sl).forEach(function (e) { e.textContent = 'Caso ' + String(ci + 1).padStart(2, '0') + ' · ' + c.s; });
       $$('.sm-ct', sl).forEach(function (e) { e.textContent = c.t; });
       $('.sm-ph', sl).style.backgroundImage = 'linear-gradient(180deg,rgba(6,26,58,0) 30%,rgba(6,26,58,.85)),url(' + c.img + ')';
       $('.sm-ctx', sl).textContent = c.ctx;
       $('.sm-req p', sl).textContent = c.req;
       $('.sm-int', sl).innerHTML = ico('user') + 'Interlocutor: <b>' + esc(c.int) + '</b>';
-      $('.sm-amt', sl).innerHTML = ico('dollar') + 'Inversión referencial: <b>' + c.amt + '</b>';
       var mi = $('.sm-mis', sl); if (mi) { if (mi._def == null) mi._def = mi.innerHTML; mi.innerHTML = c.mis ? ico('target') + 'Misión: ' + esc(c.mis) : mi._def; }
       [['v', 'v'], ['c', 'c'], ['o', 'o']].forEach(function (p) {
         var box = $('.sr[data-r="' + p[0] + '"]', sl), n = r && r[p[1]];

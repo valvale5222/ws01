@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- Escala 16:9 desde el primer cuadro (antes de cargar estilos e imágenes) -->
+<script>(function(){function f(){document.documentElement.style.setProperty("--s",Math.min(innerWidth/1920,innerHeight/1080))}f();addEventListener("resize",f)})();</script>
 <title>Alineamiento y Gestión Comercial 2027 · Friopacking</title>
 <link rel="preconnect" href="https://iqbiwuzzrbwjrqzavwkk.supabase.co" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
@@ -130,7 +132,7 @@
 
 <!-- ============================== PRESENTACIÓN ============================== -->
 <div id="deck">
-  <div id="brand" class="slot-logo"><img src="img/logos/comercial.png" alt="Comercial · Friopacking"></div>
+  <div id="brand" class="slot-logo"><img fetchpriority="low" src="img/logos/comercial.png" alt="Comercial · Friopacking"></div>
   <div id="fx-wipe" aria-hidden="true"></div>
 
   <main id="slides">
@@ -190,7 +192,7 @@
        BLOQUE 01 · UNIVERSIDAD DEL FRÍO · PORTADA
        =================================================================== -->
   <section class="slide dark divider dv-x dv-ph" id="b1" data-block="1" data-title="Universidad del Frío">
-    <div class="dv-photo dv-full slot-photo udf-photo" data-slot="foto-bloque-01"><img src="img/fotos/udf-portada.jpg" alt="Universidad del Frío"></div>
+    <div class="dv-photo dv-full slot-photo udf-photo" data-slot="foto-bloque-01"><img fetchpriority="low" src="img/fotos/udf-portada.jpg" alt="Universidad del Frío"></div>
     <div class="dv-num" aria-hidden="true">01</div>
     <div class="dv-body">
       <p class="dv-eyebrow rv">Bloque 01</p>
@@ -421,12 +423,12 @@
             <svg class="gx-lines" viewBox="0 0 860 718" aria-hidden="true">
               <path d="M430 370 L430 95"/><path d="M430 370 L722 300"/><path d="M430 370 L612 612"/><path d="M430 370 L248 612"/><path d="M430 370 L138 300"/>
             </svg>
-            <div class="gx-core"><img src="img/logos/grupo.png" alt="Grupo Friopacking"><b>Nuestro cliente</b><span>Una relación que el Grupo puede atender completa</span></div>
-            <button class="gx-n" data-pk="fp" data-k="fp" style="left:430px;top:95px"><img src="img/logos/friopacking.png" alt="Friopacking"><small>Refrigeración industrial</small></button>
-            <button class="gx-n" data-pk="he" data-k="he" style="left:722px;top:300px"><img src="img/logos/hermetica.png" alt="Hermética"><small>Puertas y andenes</small></button>
-            <button class="gx-n" data-pk="ft" data-k="ft" style="left:612px;top:612px"><img src="img/logos/frioteam.png" alt="Frioteam"><small>Servicio y mantenimiento</small></button>
-            <button class="gx-n" data-pk="sc" data-k="sc" style="left:248px;top:612px"><img src="img/logos/smartcold.png" alt="Smartcold"><small>Equipos de refrigeración</small></button>
-            <button class="gx-n" data-pk="ct" data-k="ct" style="left:138px;top:300px"><img class="lg-ct" src="img/logos/coldtainer.png" alt="Coldtainer"><small>Túneles en contenedor</small></button>
+            <div class="gx-core"><img fetchpriority="low" src="img/logos/grupo.png" alt="Grupo Friopacking"><b>Nuestro cliente</b><span>Una relación que el Grupo puede atender completa</span></div>
+            <button class="gx-n" data-pk="fp" data-k="fp" style="left:430px;top:95px"><img fetchpriority="low" src="img/logos/friopacking.png" alt="Friopacking"><small>Refrigeración industrial</small></button>
+            <button class="gx-n" data-pk="he" data-k="he" style="left:722px;top:300px"><img fetchpriority="low" src="img/logos/hermetica.png" alt="Hermética"><small>Puertas y andenes</small></button>
+            <button class="gx-n" data-pk="ft" data-k="ft" style="left:612px;top:612px"><img fetchpriority="low" src="img/logos/frioteam.png" alt="Frioteam"><small>Servicio y mantenimiento</small></button>
+            <button class="gx-n" data-pk="sc" data-k="sc" style="left:248px;top:612px"><img fetchpriority="low" src="img/logos/smartcold.png" alt="Smartcold"><small>Equipos de refrigeración</small></button>
+            <button class="gx-n" data-pk="ct" data-k="ct" style="left:138px;top:300px"><img fetchpriority="low" class="lg-ct" src="img/logos/coldtainer.png" alt="Coldtainer"><small>Túneles en contenedor</small></button>
           </div>
           <div class="gx-panel">
             <div class="gx-empty">
@@ -435,11 +437,11 @@
               <p>Cada visita puede abrir una oportunidad para el Grupo: cuando entendemos la operación completa del cliente, descubrimos necesidades que otras empresas del Grupo pueden resolver.</p>
               <p class="gx-tip"><svg class="i"><use href="#i-sparkles"/></svg>Elijamos una empresa para ver qué preguntas abren la conversación.</p>
             </div>
-            <div class="gx-d" data-k="fp"><div class="gx-ph" style="--img:url(../img/fotos/planta.jpg)"><img src="img/logos/friopacking.png" alt=""></div><div class="gx-b"><small>Lo que sumamos</small><p>Ingeniería, procura y construcción de soluciones de frío: proyectos nuevos y ampliaciones.</p><small>Preguntas que abren la conversación</small><ul><li>¿Qué capacidad de frío necesitará en su próxima campaña?</li><li>¿Qué parte de su operación quisiera ampliar?</li></ul></div></div>
-            <div class="gx-d" data-k="he"><div class="gx-ph" style="--img:url(../img/fotos/hermetica.jpg)"><img src="img/logos/hermetica.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Puertas, cerramientos y equipamiento de andenes que cuidan la temperatura en cada acceso.</p><small>Preguntas que abren la conversación</small><ul><li>¿Cómo están hoy sus puertas y andenes de carga?</li><li>¿Pierden frío en los accesos o al despachar?</li></ul></div></div>
-            <div class="gx-d" data-k="ft"><div class="gx-ph" style="--img:url(../img/fotos/frioteam.jpg)"><img src="img/logos/frioteam.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Servicio técnico y mantenimiento para que la operación no se detenga.</p><small>Preguntas que abren la conversación</small><ul><li>¿Cómo gestionan hoy el mantenimiento de su sistema de frío?</li><li>¿Qué pasa cuando tienen una falla en plena campaña?</li></ul></div></div>
-            <div class="gx-d" data-k="sc"><div class="gx-ph" style="--img:url(../img/fotos/smartcold.jpg)"><img src="img/logos/smartcold.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Equipos de refrigeración para nuevas instalaciones, reemplazos y ampliaciones.</p><small>Preguntas que abren la conversación</small><ul><li>¿Qué equipos requieren reemplazo o más capacidad?</li><li>¿Cuánta antigüedad tienen sus equipos actuales?</li></ul></div></div>
-            <div class="gx-d" data-k="ct"><div class="gx-ph" style="--img:url(../img/fotos/coldtainer.jpg)"><img class="lg-ct" src="img/logos/coldtainer.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Túneles de enfriamiento industrial en contenedores.</p><small>Preguntas que abren la conversación</small><ul><li>¿Necesita capacidad de frío adicional en poco tiempo o solo por campaña?</li><li>En postcosecha, ¿necesita darle un golpe de frío a su producto o contar con espacios de acopio refrigerado durante los picos de producción?</li></ul></div></div>
+            <div class="gx-d" data-k="fp"><div class="gx-ph" style="--img:url(../img/fotos/planta.jpg)"><img fetchpriority="low" src="img/logos/friopacking.png" alt=""></div><div class="gx-b"><small>Lo que sumamos</small><p>Ingeniería, procura y construcción de soluciones de frío: proyectos nuevos y ampliaciones.</p><small>Preguntas que abren la conversación</small><ul><li>¿Qué capacidad de frío necesitará en su próxima campaña?</li><li>¿Qué parte de su operación quisiera ampliar?</li></ul></div></div>
+            <div class="gx-d" data-k="he"><div class="gx-ph" style="--img:url(../img/fotos/hermetica.jpg)"><img fetchpriority="low" src="img/logos/hermetica.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Puertas, cerramientos y equipamiento de andenes que cuidan la temperatura en cada acceso.</p><small>Preguntas que abren la conversación</small><ul><li>¿Cómo están hoy sus puertas y andenes de carga?</li><li>¿Pierden frío en los accesos o al despachar?</li></ul></div></div>
+            <div class="gx-d" data-k="ft"><div class="gx-ph" style="--img:url(../img/fotos/frioteam.jpg)"><img fetchpriority="low" src="img/logos/frioteam.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Servicio técnico y mantenimiento para que la operación no se detenga.</p><small>Preguntas que abren la conversación</small><ul><li>¿Cómo gestionan hoy el mantenimiento de su sistema de frío?</li><li>¿Qué pasa cuando tienen una falla en plena campaña?</li></ul></div></div>
+            <div class="gx-d" data-k="sc"><div class="gx-ph" style="--img:url(../img/fotos/smartcold.jpg)"><img fetchpriority="low" src="img/logos/smartcold.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Equipos de refrigeración para nuevas instalaciones, reemplazos y ampliaciones.</p><small>Preguntas que abren la conversación</small><ul><li>¿Qué equipos requieren reemplazo o más capacidad?</li><li>¿Cuánta antigüedad tienen sus equipos actuales?</li></ul></div></div>
+            <div class="gx-d" data-k="ct"><div class="gx-ph" style="--img:url(../img/fotos/coldtainer.jpg)"><img fetchpriority="low" class="lg-ct" src="img/logos/coldtainer.png" alt=""></div><div class="gx-b"><small>Lo que suma al cliente</small><p>Túneles de enfriamiento industrial en contenedores.</p><small>Preguntas que abren la conversación</small><ul><li>¿Necesita capacidad de frío adicional en poco tiempo o solo por campaña?</li><li>En postcosecha, ¿necesita darle un golpe de frío a su producto o contar con espacios de acopio refrigerado durante los picos de producción?</li></ul></div></div>
           </div>
         </div>
       </div>
@@ -1014,7 +1016,7 @@
             <div class="rg r3"><span>Especialidades adicionales</span></div>
             <div class="rg r2"><span>Necesidades complementarias</span></div>
             <div class="rg r1"><span>Pedido<br>inicial</span></div>
-            <span class="rg-lg" style="left:620px;top:194px;--d:3.60s"><img src="img/logos/friopacking.png" alt="Friopacking"></span><span class="rg-lg" style="left:620px;top:506px;--d:3.75s"><img src="img/logos/frioteam.png" alt="Frioteam"></span><span class="rg-lg" style="left:350px;top:662px;--d:3.90s"><img src="img/logos/hermetica.png" alt="Hermética"></span><span class="rg-lg" style="left:80px;top:506px;--d:4.05s"><img src="img/logos/smartcold.png" alt="Smartcold"></span><span class="rg-lg" style="left:80px;top:194px;--d:4.20s"><img class="lg-ct" src="img/logos/coldtainer.png" alt="Coldtainer"></span>
+            <span class="rg-lg" style="left:620px;top:194px;--d:3.60s"><img fetchpriority="low" src="img/logos/friopacking.png" alt="Friopacking"></span><span class="rg-lg" style="left:620px;top:506px;--d:3.75s"><img fetchpriority="low" src="img/logos/frioteam.png" alt="Frioteam"></span><span class="rg-lg" style="left:350px;top:662px;--d:3.90s"><img fetchpriority="low" src="img/logos/hermetica.png" alt="Hermética"></span><span class="rg-lg" style="left:80px;top:506px;--d:4.05s"><img fetchpriority="low" src="img/logos/smartcold.png" alt="Smartcold"></span><span class="rg-lg" style="left:80px;top:194px;--d:4.20s"><img fetchpriority="low" class="lg-ct" src="img/logos/coldtainer.png" alt="Coldtainer"></span>
           </div>
           <div class="m308-r">
             <p class="statement">Escuchamos <strong>más allá del pedido inicial.</strong></p>
@@ -1315,7 +1317,7 @@
        BLOQUE 03 · VENTAS · PORTADA
        =================================================================== -->
   <section class="slide dark divider dv-x dv-ph" id="b3" data-block="3" data-title="Ventas">
-    <div class="dv-photo dv-full"><img src="img/fotos/portada-ventas.jpg" alt="Equipo comercial conversando con clientes en feria"></div>
+    <div class="dv-photo dv-full"><img fetchpriority="low" src="img/fotos/portada-ventas.jpg" alt="Equipo comercial conversando con clientes en feria"></div>
     <div class="dv-num" aria-hidden="true">03</div>
     <div class="dv-body">
       <p class="dv-eyebrow rv">Bloque 03 · Conversación estratégica</p>
@@ -1647,7 +1649,7 @@
               <small class="sm-kk"></small><h3 class="sm-ct"></h3>
               <p class="sm-ctx"></p>
               <div class="sm-req"><small>Solicitud inicial</small><p></p></div>
-              <div class="sm-meta"><span class="sm-int"></span><span class="sm-amt"></span></div>
+              <div class="sm-meta"><span class="sm-int"></span></div>
             </div>
           </div>
           <div class="sm-draw">
@@ -1739,7 +1741,7 @@
     <div class="bx eco eco3" data-picker>
       <div class="eco3-map">
         <svg class="eco3-lines" viewBox="0 0 1000 544" aria-hidden="true"><ellipse cx="500" cy="272" rx="338" ry="200" class="eco-ring"/><path d="M500 272 L500 52 M500 272 L838 150 M500 272 L838 392 M500 272 L162 392 M500 272 L162 150"/></svg>
-        <button class="eco-core" data-pk="ini" data-k="ini"><img src="img/logos/comercial.png" alt=""><b>Inicio</b><span>Todo en una vista</span></button>
+        <button class="eco-core" data-pk="ini" data-k="ini"><img fetchpriority="low" src="img/logos/comercial.png" alt=""><b>Inicio</b><span>Todo en una vista</span></button>
           <button class="eco-n" data-pk="mig" data-k="mig" style="left:500px;top:52px;--d:0.35s"><span class="ic"><svg class="i"><use href="#i-user"/></svg></span><b>Mi gestión</b></button>
           <button class="eco-n" data-pk="lea" data-k="lea" style="left:838px;top:150px;--d:0.45s"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><b>Leads y visitas</b></button>
           <button class="eco-n" data-pk="opo" data-k="opo" style="left:838px;top:392px;--d:0.55s"><span class="ic"><svg class="i"><use href="#i-target"/></svg></span><b>Oportunidades</b></button>
@@ -1837,26 +1839,26 @@
     <!-- Galería infinita: tres filas de fotos reales a proporción original (app.js duplica cada fila para el bucle) -->
     <div class="fx-wall fx-2" aria-hidden="true">
       <div class="fx-row"><div class="fx-track">
-        <figure class="fx-t"><img src="img/fotos/cierre-09.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-08.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-07.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-06.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-05.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-04.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-03.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-02.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-01.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-09.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-08.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-07.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-06.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-05.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-04.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-03.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-02.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-01.jpg" alt=""></figure>
       </div></div>
       <div class="fx-row"><div class="fx-track">
-        <figure class="fx-t"><img src="img/fotos/cierre-18.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-17.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-16.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-15.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-14.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-13.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-12.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-11.jpg" alt=""></figure>
-        <figure class="fx-t"><img src="img/fotos/cierre-10.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-18.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-17.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-16.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-15.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-14.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-13.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-12.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-11.jpg" alt=""></figure>
+        <figure class="fx-t"><img fetchpriority="low" src="img/fotos/cierre-10.jpg" alt=""></figure>
       </div></div>
     </div>
     <div class="fx-veil" aria-hidden="true"></div>
