@@ -16,7 +16,7 @@
   var EXE = ['Víctor Ramírez', 'Jhon Rojas', 'Hugo Escobar', 'Ernesto Barrera', 'Jesús Chávez'];
   var SECTORES = ['Refrigeración industrial', 'Agroexportación', 'Centros logísticos', 'Cárnicos y avícolas', 'Lácteos y bebidas', 'Otras industrias'];
   var GRUPOS = ['Datos generales', 'Alcances de Friopacking', 'Expectativas de marcas', 'Producto', 'Túneles de enfriamiento', 'Carga térmica', 'Arquitectura e instalación'];
-  var CASOS = ['Caso 01 · Ampliación agroexportadora', 'Caso 02 · Centro logístico multitemperatura', 'Caso 03 · Modernización industrial'];
+  var CASOS = ['Caso 01 · Ampliación agroexportadora', 'Caso 02 · Centro logístico multitemperatura', 'Caso 03 · ByBlue'];
   var MODULOS = ['General', 'Inicio', 'Mi gestión', 'Leads y visitas', 'Oportunidades', 'Revisión semanal', 'Carga laboral'];
 
   /* ---------------------------------------------------------------------
