@@ -452,12 +452,18 @@ var CONFIG = {
       card.style.backgroundImage = 'url(' + d.img + ')';
       $('.lt', card).textContent = ltr; $('.sp-k', card).textContent = d.k; $('.sp-h', card).textContent = d.h; $('.sp-p', card).textContent = d.p;
       card.classList.remove('in'); void card.offsetWidth; card.classList.add('in');
-      var qs = [], s = Q[sec];
+      var qs = [], s = Q[sec], hid = UI.get('sp-hide', []);
+      function key(t) { return sec + '|' + ltr + '|' + t; }
       if (sec !== 'gen') qs.push({ t: s.ladder[ltr], g: s.n, k: 'sec' });
       Q.gen[ltr].forEach(function (t) { qs.push({ t: t, g: 'General', k: 'gen' }); });
+      qs = qs.filter(function (q) { return hid.indexOf(key(q.t)) < 0; });
       NB.list('spin').filter(function (r) { var tl = (r.tipo || '').charAt(0); return (tl === ltr || !tl) && (r.sector === s.n || (!r.sector && sec === 'gen')); })
         .forEach(function (r) { qs.push({ t: r.pregunta, g: 'Equipo', k: 'own', id: r.id }); });
-      $('.sp-ql', box).innerHTML = qs.map(function (q, i) { return '<div class="spq ' + q.k + '" style="--d:' + (i * 60) + 'ms"' + (q.id ? ' data-id="' + q.id + '"' : '') + '><span>' + esc(q.g) + '</span><p>' + esc(q.t) + '</p>' + (q.id ? '<button title="Editar">' + ico('edit') + '</button>' : '') + '</div>'; }).join('');
+      $('.sp-ql', box).innerHTML = qs.length ? qs.map(function (q, i) {
+        return '<div class="spq ' + q.k + '" style="--d:' + (i * 60) + 'ms"' + (q.id ? ' data-id="' + q.id + '"' : ' data-q="' + esc(key(q.t)) + '"') + '>' +
+          '<div class="spq-h"><span>' + esc(q.g) + '</span><div class="spq-a">' + (q.id ? '<button data-a="e" title="Editar">' + ico('edit') + '</button>' : '') + '<button data-a="d" title="Eliminar pregunta">' + ico('trash') + '</button></div></div>' +
+          '<p>' + esc(q.t) + '</p></div>';
+      }).join('') : '<p class="spq-e">Sin preguntas en esta etapa. Agreguemos una al banco SPIN.</p>';
       var ld = s.ladder;
       if ($('.sp-steps', box)) $('.sp-steps', box).innerHTML = ['S', 'P', 'I', 'N'].map(function (l) { return '<div class="sps' + (l === ltr ? ' on' : '') + '" data-l="' + l + '"><b>' + l + '</b><p>' + esc(ld[l]) + '</p></div>'; }).join('<svg class="i sps-ar"><use href="#i-chevr"/></svg>');
     }
@@ -465,7 +471,14 @@ var CONFIG = {
     box.addEventListener('click', function (e) {
       var b = e.target.closest('.sp-rail button, .sps'); if (b) { ltr = b.dataset.l; UI.set('sp-l', ltr); render(); return; }
       if (e.target.closest('.sp-add')) { NB.edit('spin', null, { sector: Q[sec].n, tipo: L[ltr].k }); return; }
-      var o = e.target.closest('.spq.own button'); if (o) NB.edit('spin', o.closest('.spq').dataset.id);
+      var o = e.target.closest('.spq [data-a]'); if (!o) return;
+      var q = o.closest('.spq');
+      if (o.dataset.a === 'e') { NB.edit('spin', q.dataset.id); return; }
+      if (q.dataset.id) { NB.del('spin', q.dataset.id); return; }
+      NB.confirm({ title: 'Eliminar pregunta', msg: '¿Quitamos esta pregunta del banco SPIN de este sector?', ok: 'Eliminar' }).then(function (ok) {
+        if (!ok) return;
+        var h = UI.get('sp-hide', []).slice(); h.push(q.dataset.q); UI.set('sp-hide', h); render();
+      });
     });
     NB.on(function (k) { if (k === 'spin') render(); });
     render();
@@ -794,6 +807,7 @@ var CONFIG = {
     sync();
 
     var reg = $('#demo-reg'), type = 'Duda';
+    if (!reg) return; /* el panel de aportes ya no forma parte de la presentación */
     function render() {
       var L = NB.list('plataforma');
       $('.dr-n', reg).textContent = L.length;
@@ -820,7 +834,7 @@ var CONFIG = {
      29 · RECONOCIMIENTOS 2026 · revelación ceremonial
      ===================================================================== */
   (function () {
-    var sl = $('#reconocimientos'); if (!sl) return;
+    var sl = $('#reconocimientos'); if (!sl || !$('#rcx')) return; /* revelación anterior: ya no forma parte de la presentación */
     var RC = CONFIG.RECONOCIMIENTOS || [], stg = $('#rcx'), cats = $('#rcx-cats');
     var sel = -1, shown = {};
     $('.rcx-team', sl).innerHTML = EXE5.map(function (e) { return '<div><span><img src="' + e.f + '" alt=""></span><b>' + e.c + '</b></div>'; }).join('');

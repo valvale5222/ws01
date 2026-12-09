@@ -460,6 +460,7 @@
 
   /* ---------- Flujogramas oficiales ---------- */
   $$('.flow[data-flow]').forEach(function (f) { f.innerHTML = window.FLUJOS.render(f.dataset.flow); });
+  $$('.flow[data-flow-all]').forEach(function (f) { f.innerHTML = window.FLUJOS.renderAll(); });
 
   var zoom = $('#zoom'), zc = $('.zm-canvas', zoom), zs = $('.zm-stage', zoom);
   var zst = { k: 1, x: 0, y: 0 }, drag = null;
@@ -494,6 +495,33 @@
   zs.addEventListener('mousedown', function (e) { var p = local(e); drag = { x: p.x - zst.x, y: p.y - zst.y }; zs.classList.add('drag'); });
   window.addEventListener('mousemove', function (e) { if (!drag) return; var p = local(e); zst.x = p.x - drag.x; zst.y = p.y - drag.y; zApply(); });
   window.addEventListener('mouseup', function () { drag = null; zs.classList.remove('drag'); });
+
+  /* ---------- 14 · Dinámica del flujo: vista Dinámica / Flujograma completo ---------- */
+  $$('.cfx').forEach(function (sl) {
+    var vp = $('.cfx-vp', sl), cv = $('.cfx-cv', sl), st = { k: 1, x: 0, y: 0 }, dg = null;
+    function ap() { cv.style.transform = 'translate(' + st.x + 'px,' + st.y + 'px) scale(' + st.k + ')'; }
+    function fit() { st = { k: 1, x: 0, y: 0 }; ap(); }
+    function by(f, cx, cy) {
+      var W = vp.clientWidth, H = vp.clientHeight;
+      cx = cx == null ? W / 2 : cx; cy = cy == null ? H / 2 : cy;
+      var nk = Math.max(1, Math.min(8, st.k * f)); f = nk / st.k;
+      st.x = cx - (cx - st.x) * f; st.y = cy - (cy - st.y) * f; st.k = nk;
+      if (nk === 1) { st.x = 0; st.y = 0; }
+      ap();
+    }
+    function loc(e) { var r = vp.getBoundingClientRect(); return { x: (e.clientX - r.left) / scale, y: (e.clientY - r.top) / scale }; }
+    function view(map) { sl.classList.toggle('map', map); if (map) fit(); }
+    $('.cfx-open', sl).addEventListener('click', function () { view(true); });
+    $('.cfx-back', sl).addEventListener('click', function () { view(false); });
+    $$('[data-pz]', sl).forEach(function (b) {
+      b.addEventListener('click', function () { var z = b.dataset.pz; if (z === 'in') by(1.3); else if (z === 'out') by(0.77); else fit(); });
+    });
+    vp.addEventListener('wheel', function (e) { e.preventDefault(); var p = loc(e); by(e.deltaY < 0 ? 1.15 : 0.87, p.x, p.y); }, { passive: false });
+    vp.addEventListener('mousedown', function (e) { e.preventDefault(); var p = loc(e); dg = { x: p.x - st.x, y: p.y - st.y }; vp.classList.add('drag'); });
+    window.addEventListener('mousemove', function (e) { if (!dg) return; var p = loc(e); st.x = p.x - dg.x; st.y = p.y - dg.y; ap(); });
+    window.addEventListener('mouseup', function () { dg = null; vp.classList.remove('drag'); });
+    sl.addEventListener('enter', function () { view(false); });
+  });
 
   /* ---------- Partículas ---------- */
   function particles(el, n, gold) {

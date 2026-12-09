@@ -287,5 +287,51 @@
     return s;
   }
 
-  window.FLUJOS = { data: F, render: render };
+  /* Vista panorámica: las nueve partes oficiales (A → B1-B3 → C1-C5) en una
+     sola lámina, unidas en orden y diferenciadas por sección. */
+  var SEC = {
+    A: { c: '#1F6FD6', n: 'A · Calificación y conversión' },
+    B: { c: '#12B3AE', n: 'B · Desarrollo de la solución' },
+    C: { c: '#E59A1A', n: 'C · Presupuesto, propuesta y cierre' }
+  };
+  var ORDER = [
+    ['A', 'A', 'Calificación y conversión'], ['B1', 'B', 'Preparación y reunión'], ['B2', 'B', 'Admisión de Arquitectura'],
+    ['B3', 'B', 'Desarrollo y respuesta'], ['C1', 'C', 'Solicitud'], ['C2', 'C', 'Asignación'],
+    ['C3', 'C', 'Presupuesto'], ['C4', 'C', 'Oferta'], ['C5', 'C', 'Modificaciones']
+  ];
+  function renderAll() {
+    var W = 1540, H = 706, HB = 76, GX = 150, GY = 150, M = 90, P = 16;
+    var TW = 2 * M + 3 * W + 2 * GX, TH = 2 * M + 3 * (HB + H) + 2 * GY;
+    var s = '<svg class="flow-all-svg" viewBox="0 0 ' + TW + ' ' + TH + '" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><defs>';
+    Object.keys(SEC).forEach(function (k) {
+      s += '<marker id="fa-m' + k + '" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="' + SEC[k].c + '"/></marker>';
+    });
+    s += '</defs>';
+    function pos(i) { var c = i % 3, r = Math.floor(i / 3); return { x: M + c * (W + GX), y: M + r * (HB + H + GY) }; }
+    // conectores entre partes (debajo de las tarjetas)
+    for (var i = 0; i < ORDER.length - 1; i++) {
+      var a = pos(i), b = pos(i + 1), col = SEC[ORDER[i + 1][1]].c, k = ORDER[i + 1][1];
+      var ay = a.y + HB + H / 2, by = b.y + HB + H / 2, d;
+      if (i % 3 < 2) d = 'M' + (a.x + W + P) + ',' + ay + ' H' + (b.x - P - 4);
+      else {
+        var gy = a.y + HB + H + P + (GY - 2 * P) / 2;
+        d = 'M' + (a.x + W + P) + ',' + ay + ' H' + (TW - M / 2) + ' V' + gy + ' H' + (M / 2) + ' V' + by + ' H' + (b.x - P - 4);
+      }
+      s += '<path class="fa-ln" d="' + d + '" stroke="' + col + '" marker-end="url(#fa-m' + k + ')"/>';
+    }
+    ORDER.forEach(function (o, i) {
+      var p = pos(i), sc = SEC[o[1]];
+      s += '<g class="fa-card fa-' + o[1] + '">';
+      s += '<rect class="fa-fr" x="' + (p.x - P) + '" y="' + (p.y - P) + '" width="' + (W + 2 * P) + '" height="' + (HB + H + 2 * P) + '" rx="30" stroke="' + sc.c + '"/>';
+      s += '<rect x="' + p.x + '" y="' + p.y + '" width="' + W + '" height="' + (HB - 12) + '" rx="16" fill="' + sc.c + '"/>';
+      s += '<text class="fa-code" x="' + (p.x + 26) + '" y="' + (p.y + 47) + '">' + o[0] + '</text>';
+      s += '<text class="fa-name" x="' + (p.x + 26 + o[0].length * 30 + 22) + '" y="' + (p.y + 44) + '">' + o[2] + '</text>';
+      s += '<text class="fa-sec" x="' + (p.x + W - 26) + '" y="' + (p.y + 42) + '" text-anchor="end">' + sc.n + '</text>';
+      s += render(o[0]).replace('<svg class="flow-svg" ', '<svg x="' + p.x + '" y="' + (p.y + HB) + '" width="' + W + '" height="' + H + '" overflow="visible" ');
+      s += '</g>';
+    });
+    return s + '</svg>';
+  }
+
+  window.FLUJOS = { data: F, render: render, renderAll: renderAll };
 })();
