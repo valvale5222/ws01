@@ -69,6 +69,24 @@
     return $$('.step', sl).filter(function (e) { return !e.closest('.tab-panel:not(.on)') && !e.closest('[data-swp]:not(.on)'); });
   }
 
+  /* ---------- Precarga y decodificación de imágenes (evita el retraso al entrar) ---------- */
+  var warmed = [];
+  function warmImg(src) {
+    if (!src || warmed.indexOf(src) > -1) return;
+    warmed.push(src);
+    var im = new Image(); im.decoding = 'async'; im.src = src;
+    if (im.decode) im.decode().catch(function () { });
+  }
+  function warmSlide(k) {
+    var s = slides[k]; if (!s || s._warm) return; s._warm = 1;
+    $$('img', s).forEach(function (im) { warmImg(im.currentSrc || im.src); });
+  }
+  function warmAround(i) { warmSlide(i + 1); warmSlide(i - 1); warmSlide(i + 2); }
+  function warmAll() {
+    var k = 0, idle = window.requestIdleCallback || function (f) { return setTimeout(f, 120); };
+    (function step() { if (k >= slides.length) return; warmSlide(k++); idle(step); })();
+  }
+
   /* ---------- Navegación ---------- */
   var wipeT;
   function go(i, dir) {
@@ -91,6 +109,7 @@
     cur = i;
     updateChrome();
     try { history.replaceState(null, '', '#' + sl.id); } catch (e) { }
+    warmSlide(i); warmAround(i);
     sl.dispatchEvent(new CustomEvent('enter', { detail: dir }));
     if (prevSl) prevSl.dispatchEvent(new CustomEvent('leave'));
   }
@@ -552,6 +571,7 @@
   if (/[?&]all\b/.test(location.search)) document.documentElement.classList.add('show-all');
   var start = slides.findIndex(function (s) { return '#' + s.id === location.hash; });
   go(start > -1 ? start : 0, 1);
+  window.addEventListener('load', function () { setTimeout(warmAll, 1500); });
   requestAnimationFrame(function () { deck.classList.add('ready'); });
 
   /* ---------- Insignia del hosting (p. ej. «Powered by Netlify») ----------
